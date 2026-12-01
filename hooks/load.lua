@@ -83,6 +83,19 @@ class:bindHook("Entity:loadList", function(self, data)
             end
         end
     end
+
+    -- Object:getUseDesc formats use_simple.name into "It can be used to %s."
+    -- without translating it; some definitions give a bare literal
+    -- (data/zones/infinite-dungeon/objects.lua: "quaff the elixir").
+    -- Names without a translation are left unchanged by _t.
+    if type(data.res) == "table" then
+        for _, e in pairs(data.res) do
+            if type(e) == "table" and type(e.use_simple) == "table"
+                    and type(e.use_simple.name) == "string" then
+                e.use_simple.name = _t(e.use_simple.name)
+            end
+        end
+    end
 end)
 
 -- engine/Chat.lua addChat builds quick-reply nodes with a bare "[leave]"
@@ -130,6 +143,24 @@ class:bindHook("ToME:load", function(self, data)
             return res
         end
         bear.__chn_long_desc = true
+    end
+
+    -- Clarity (data/talents/psionic/solipsism.lua) appends a bare English
+    -- sentence after its formatted text, so the whole info never matches a
+    -- translation key; swap the sentence for its translation.
+    local ActorTalents = require("engine.interface.ActorTalents")
+    local clarity = ActorTalents.talents_def and ActorTalents.talents_def.T_CLARITY
+    if clarity and type(clarity.info) == "function" and not clarity.__chn_clarity then
+        local info = clarity.info
+        local tail = " Exceptional focus on this talent can suppress your solipsism threshold."
+        clarity.info = function(...)
+            local res = info(...)
+            if type(res) ~= "string" or #res < #tail or res:sub(-#tail) ~= tail then return res end
+            local tr = _t(tail)
+            if tr == tail then return res end
+            return res:sub(1, -#tail - 1)..tr
+        end
+        clarity.__chn_clarity = true
     end
 
     -- Embers PRESSURE_SUIT returns a plain English literal.
