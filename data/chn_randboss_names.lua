@@ -325,7 +325,7 @@ return {
 		undead = { "卢森", "莫迪", "索尔", "奥迪", "阿迪", "蒙德", "伊拉特", "弗里顿", "瑟洛特" },
 		eldritch = { "索尔", "亚索", "诺基", "亚齐", "祖格", "普莱库" },
 	},
-	-- Source counts: S1=927 S2=0 S3=2916 S4=695 S5=110 S6=845 (defs=712, en=699)
+	-- Original generation source counts: S1=927 S2=0 S3=2916 S4=695 S5=110 S6=845 (defs=712, en=699)
 	approved_chars = {
 		["丁"] = true, ["丝"] = true, ["丽"] = true, ["乌"] = true, ["亚"] = true, ["什"] = true, ["伊"] = true, ["伍"] = true,
 		["伦"] = true, ["伯"] = true, ["佐"] = true, ["佩"] = true, ["克"] = true, ["兰"] = true, ["兹"] = true, ["内"] = true,
@@ -514,5 +514,13 @@ return {
 		["托尼"] = true, ["杰森"] = true, ["皮卡"] = true, ["米奇"] = true, ["迪克"] = true, ["伊利"] = true, ["吉利"] = true,
 		["比克"] = true, ["卡比"] = true, ["巴洛克"] = true, ["塔罗"] = true, ["欧姆"] = true, ["奥特"] = true, ["扎克"] = true,
 		["库克"] = true, ["萨特"] = true, ["霍姆斯"] = true, ["纳达尔"] = true, ["博尔特"] = true, ["戈林"] = true, ["巴尔扎"] = true,
+		-- V0.3.19 fixed-name exclusions from the refreshed locale
+		["受排挤的克鲁克部族"] = true,
+		["棱彩巨龙乌瑞斯拉克"] = true,
+		["泰恩家门"] = true,
+		["深渊咆哮沃瑞钽锤"] = true,
+		["米诺陶扰心者"] = true,
+		["翻腾的瓦莎"] = true,
+		["黏滑的夏克斯"] = true,
 	},
 }

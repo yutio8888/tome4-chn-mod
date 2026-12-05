@@ -479,10 +479,10 @@ do
 	local baked_ex_count, live_ex_count = 0, 0
 	for _ in pairs(rules.excluded_exact) do baked_ex_count = baked_ex_count + 1 end
 	for _ in pairs(live_collision.excluded_exact) do live_ex_count = live_ex_count + 1 end
-	assert(baked_ex_count == 867 and live_ex_count == 817, string.format("expected 867 baked and 817 live excluded_exact entries, got %d and %d", baked_ex_count, live_ex_count))
+	assert(baked_ex_count == 874 and live_ex_count == 815, string.format("expected 874 baked and 815 live excluded_exact entries, got %d and %d", baked_ex_count, live_ex_count))
 
 	-- B4 verification: all-context translations included, unided_name excluded, missing/duplicate sources rejected
-	assert(D["炎华月"] and D["霜华月"] and D["种族灭绝"], "S6 must include all translation contexts from S1-S4")
+	assert(D["炎华月"] and D["霜华月"] and D["灭族之举"], "S6 must include all translation contexts from S1-S4")
 	assert(not D["光辉的精灵木长弓"], "S6 must not extract unided_name as entity name")
 	assert(D["部落高阶大地法师沃尔"] and rules.excluded_exact["部落高阶大地法师沃尔"] == true, "Vor full Chinese name must be in D and baked excluded_exact")
 
@@ -970,7 +970,7 @@ do
 		{ en = "#rng# the Caustic Terror", zh = "蚀毒灾星#rng#", base = "fire wyrm", expected_pre = "蚀毒灾星", expected_suf = "" },
 		{ en = "#rng# the Tortured Mass", zh = "受难肉团#rng#", base = "eldritch horror", expected_pre = "受难肉团", expected_suf = "" },
 		{ en = "Tortured Mass #rng#", zh = "受难肉团#rng#", base = "eldritch horror", expected_pre = "受难肉团", expected_suf = "" },
-		{ en = "#rng# the Bringer of Doom", zh = "末日招来者#rng#", base = "major demon", expected_pre = "末日招来者", expected_suf = "" },
+		{ en = "#rng# the Bringer of Doom", zh = "厄运使者·#rng#", base = "major demon", expected_pre = "厄运使者·", expected_suf = "" },
 		{ en = "#rng# the Spawn of Urh'Rok", zh = "#rng# 乌鲁洛克的子嗣", base = "major demon", expected_pre = "", expected_suf = " 乌鲁洛克的子嗣" },
 		{ en = "#rng# the Witherer", zh = "枯萎使者#rng#", base = "human", expected_pre = "枯萎使者", expected_suf = "" },
 		{ en = "#rng# the Flamebringer", zh = "火焰使者#rng#", base = "human", expected_pre = "火焰使者", expected_suf = "" },

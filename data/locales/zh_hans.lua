@@ -1076,13 +1076,13 @@ t("Disturbed an old battlefield and survived the consequences.", "惊扰了古�
 t("The Rat Lich", "鼠巫妖", "achievement name")
 t("Killed the terrible Rat Lich.", "杀死可怕的鼠巫妖。", "_t")
 t("Killed Shasshhiy'Kaish after letting her grow as powerful as possible.", "在莎西·凯希成长到尽可能强大之后杀死她。", "_t")
-t("Bringer of Doom", "末日招来者", "achievement name")
-t("Killed a Bringer of Doom.", "杀死一名末日招来者。", "_t")
-t("A living one!", "一个活着的！", "achievement name")
+t("Bringer of Doom", "厄运使者", "achievement name")
+t("Killed a Bringer of Doom.", "杀死一名厄运使者。", "_t")
+t("A living one!", "居然还有人活着！", "achievement name")
 t("Slimefest", "史莱姆狂欢节", "achievement name")
 t("Have 100 walls on the sludgenest turn into hostile creatures.", "让淤泥巢穴中的 100 面墙变成敌对生物。", "_t")
 t("Have 200 walls on the sludgenest turn into hostile creatures.", "让淤泥巢穴中的 200 面墙变成敌对生物。", "_t")
-t("Mad slime dash", "疯狂史莱姆冲刺", "achievement name")
+t("Mad slime dash", "史莱姆狂奔", "achievement name")
 t("Have 300 walls on the sludgenest turn into hostile creatures.", "让淤泥巢穴中的 300 面墙变成敌对生物。", "_t")
 t("Have 400 walls on the sludgenest turn into hostile creatures.", "让淤泥巢穴中的 400 面墙变成敌对生物。", "_t")
 t("Have 500 walls on the sludgenest turn into hostile creatures.", "让淤泥巢穴中的 500 面墙变成敌对生物。", "_t")
@@ -1099,8 +1099,8 @@ section "mod-tome/data/achievements/kills.lua"
 t("Did over 600 damage in one attack.", "在一次攻击中造成超过 600 点伤害。", "_t")
 t("Did over 1500 damage in one attack.", "在一次攻击中造成超过1500点伤害。", "_t")
 t("Did over 3000 damage in one attack.", "在一次攻击中造成超过 3000 点伤害。", "_t")
-t("Overpowered!", "过于强大！", "achievement name")
-t("Did over 6000 damage in one attack.", "在一次攻击中造成超过 6000 点伤害。", "_t")
+t("Overpowered!", "强到离谱！", "achievement name")
+t("Did over 6000 damage in one attack.", "单次伤害达到 6000 点。", "_t")
 t("Killed 1000 reproducing vermin.", "杀死1000个自行繁殖的害虫。", "_t")
 t("Killed 6 escorted adventurers while you were supposed to save them.", "杀死6名本该由你拯救的护送冒险者。", "_t")
 t("Killed Harkor'Zun.", "杀死哈卡祖。", "_t")
@@ -1112,13 +1112,13 @@ t("Headbanged 20 bosses to death.", "用头槌撞死了20个BOSS。", "_t")
 t("Are you out of your mind?!", "你疯了吗？！", "achievement name")
 t("Caught the attention of overpowered greater multi-hued wyrms in Vor Armoury. Perhaps fleeing is in order.", "在沃尔军械库引起了超强的七彩龙精英的注意。也许，离开是最好的主意。", "_t")
 t("Killed the seven overpowered wyrms in the \"Room of Death\" in Vor Armoury.", "在沃尔军械库的“死亡之屋”杀死7只超强的七彩龙精英。", "_t")
-t("Kickin' it old-school", "复古风格", "achievement name")
+t("Kickin' it old-school", "老派打法", "achievement name")
 t("Killed Urkis, the Tempest, causing him to drop the Rod of Recall.", "杀死暴风厄奇斯，使他掉落回归之杖。", "_t")
 t("Leave the big boys alone", "别惹大块头", "achievement name")
 t("Killed The Master, causing him to drop the Rod of Recall.", "杀死领主，使他掉落回归之杖。", "_t")
 t("Killed the Grand Corruptor, causing him to drop the Rod of Recall.", "杀死大腐化者，使他掉落回归之杖。", "_t")
 t("Killed Myssil, causing her to drop the Rod of Recall.", "杀死米歇尔，使她掉落回归之杖。", "_t")
-t("Now, this is impressive!", "这可真是令人印象深刻！", "achievement name")
+t("Now, this is impressive!", "了不起！", "achievement name")
 t("Fear of Fours", "恐四症", "achievement name")
 t("Killed all four bosses of the Slime Tunnels.", "杀死史莱姆通道的4个boss。", "_t")
 t("Deal one million damage to training dummies in a single training session.", "在一次训练中对训练假人造成一百万点伤害。", "_t")
@@ -1163,7 +1163,7 @@ t("Fought the two Sorcerers and closed four invocation portals.", "与两名巫�
 t("Win the game without ever setting foot on Maj'Eyal.", "在从未踏足马基·埃亚尔的情况下通关游戏。", "_t")
 t("Rescued the merchant from the assassin lord.", "从刺客领主手中救回商人。", "_t")
 t("Sided with the assassin lord.", "与刺客领主同流合污。", "_t")
-t("Destroyer of the creation", "造物的毁灭者", "achievement name")
+t("Destroyer of the creation", "造物终结者", "achievement name")
 t("Killed Slasul even though you sided with him to learn the Legacy of the Naloren prodigy.", "杀死萨拉苏尔，尽管你曾为习得觉醒技“纳鲁精灵的馈赠”而与他结盟。", "_t")
 t("Completed the Master Jeweler quest with Limmir.", "与利米尔一同完成了珠宝匠托付的任务。", "_t")
 t("Freed Derth from the onslaught of the mad Tempest, Urkis.", "从疯狂的风暴魔导师厄奇斯的猛攻中解救了德斯镇。", "_t")
@@ -1171,19 +1171,19 @@ t("Opened a portal to Maj'Eyal from the Far East.", "从远东打开回到马基
 t("Back and there again", "归而复往", "achievement name")
 t("Opened a portal to the Far East from Maj'Eyal.", "从马基·埃亚尔打开去远东的传送门。", "_t")
 t("Dispatched the Weirdling Beast and took possession of Yiilkgur, the Sher'Tul Fortress for your own usage.", "击败异形触手并占据了伊克格——夏·图尔堡垒，据为己用。", "_t")
-t("Genocide", "种族灭绝", "achievement name")
+t("Genocide", "灭族之举", "achievement name")
 t("Killed the Orc Greatmother in the breeding pits, thus dealing a terrible blow to the orc race.", "在兽人育种棚中杀死巨型兽人母体，给兽人一族带来了沉重打击。", "_t")
 t("Savior of the damsels in distress", "落难少女拯救者", "achievement name")
 t("Saved Melinda from her terrible fate in the Crypt of Kryl-Feijan.", "在卡洛·斐济地窖中把梅琳达从可怕的命运中拯救出来。", "_t")
 t("Both killed your future self and got killed by your future self.", "既杀死过未来的自己，也曾被未来的自己杀死。", "_t")
-t("Used the Sher'Tul fortress exploratory farportal at least 7 times with the same character.", "同一角色至少使用 7 次夏·图尔堡垒的探索用远行传送门。", "_t")
-t("Wibbly Wobbly Timey Wimey Stuff", "摇摇晃晃、时时空空的玩意儿", "achievement name")
+t("Used the Sher'Tul fortress exploratory farportal at least 7 times with the same character.", "同一角色至少使用 7 次夏·图尔堡垒的探索远行传送门。", "_t")
+t("Wibbly Wobbly Timey Wimey Stuff", "歪歪扭扭的时空玩意儿", "achievement name")
 t("Killed the weaver queen and the temporal defiler.", "杀死织网蛛后和时空污秽魔。", "_t")
 t("Finished the whole Abashed Expanse zone without being hit by a single void blast or manaworm. Dodging's fun!", "通关整个次元浮岛，全程未被任何一次虚空爆炸或法力蠕虫命中。闪避真有趣！", "_t")
 t("Did the righteous thing in the ring of blood and disposed of the Blood Master.", "你在鲜血之环做出了正确的选择，并消灭了血之领主。", "_t")
 t("Freed at least 30 enthralled slaves in the slavers' compound.", "在奴隶贩子的营地中解救了至少 30 名被控制心神的奴隶。", "_t")
 t("Destroyed the naga portal in the slazish fens and got caught in the after-effect.", "在斯拉伊什沼泽摧毁娜迦传送门，并被卷入了它的余波。", "_t")
-t("Dreaming my dreams", "做着我的梦", "achievement name")
+t("Dreaming my dreams", "梦中寻梦", "achievement name")
 t("Experienced and completed all the dreams in the Dogroth Caldera.", "经历并完成达格罗斯火山的全部梦境。", "_t")
 t("Destroyed the corrupted oozemancer.", "杀死堕落的软泥使。", "_t")
 t("Saved Melinda again and invited her to the Fortress to cure her.", "再次拯救梅琳达，并邀请她到堡垒去治愈她。", "_t")
@@ -1548,7 +1548,7 @@ t("Slow to shuffle, quick to bite, learn from master, rule the night!", "蹒跚�
 t("Ghouls are dumb, but resilient, rotting undead creatures, making good fighters.", "食尸鬼是愚钝但坚韧的腐烂不死生物，适合成为战士。", "_t")
 t("They have access to #GOLD#special ghoul talents#WHITE# and a wide range of undead abilities:", "他们能使用#GOLD#特殊的食尸鬼技能#WHITE#和种类繁多的不死系能力：", "_t")
 t("- great poison resistance", "- 极高的中毒免疫率", "_t")
-t("- special ghoul talents: ghoulish leap, gnaw and retch", "- 特殊食尸鬼技能：食尸鬼跳跃、啃噬和腐秽呕吐", "_t")
+t("- special ghoul talents: ghoulish leap, gnaw and retch", "- 特殊食尸鬼技能：食尸鬼跳跃、啃噬和腐秽喷吐", "_t")
 t("#LIGHT_BLUE# * +3 Strength, +1 Dexterity, +5 Constitution", "#LIGHT_BLUE# * +3 力量，+1 敏捷，+5 体质", "_t")
 t("#LIGHT_BLUE# * +0 Magic, -2 Willpower, -2 Cunning", "#LIGHT_BLUE# * +0 魔力，-2 意志，-2 灵巧", "_t")
 t("#GOLD#Life per level:#LIGHT_BLUE# 14", "#GOLD#每等级生命加值：#LIGHT_BLUE# 14", "_t")
@@ -1717,7 +1717,7 @@ Yes master.]], [[#LIGHT_GREEN#*傀儡用毫无起伏的声音说道*#WHITE#
 ------------------------------------------------
 section "mod-tome/data/chats/alchemist-hermit.lua"
 
-t("SON OF A RITCH! YOU SHOW UP TEN MINUTES AFTER I GET THE NEWS THAT SOME JACKASS ALREADY FINISHED THE ELIXIRS AND IS GETTING ACCEPTED BY THE BROTHERHOOD. WHAT THE HELL TOOK YOU SO LONG? MIRVENIA'S MAMMARIES, I'LL TAKE THESE AND MAKE YOU YOUR REWARD, BUT ONLY BECAUSE A CURSE WILL KILL ME IF I DON'T. AND IF IT TASTES LIKE PISS, THAT'S YOUR IMAGINATION, I'M SURE.", "见鬼！我刚收到消息说某个蠢货已经制成了药剂、要被兄弟会接纳了，十分钟后你才出现，到底什么该死的事情耽误了你这么久？！米尔维妮娅的奶子！把你那些该死的材料给我，我会给你做奖品——但这只是因为不做的话诅咒会要了我的命。要是药水味道尝上去像马尿一样的话那一定是你的错觉，我敢肯定。", "_t")
+t("SON OF A RITCH! YOU SHOW UP TEN MINUTES AFTER I GET THE NEWS THAT SOME JACKASS ALREADY FINISHED THE ELIXIRS AND IS GETTING ACCEPTED BY THE BROTHERHOOD. WHAT THE HELL TOOK YOU SO LONG? MIRVENIA'S MAMMARIES, I'LL TAKE THESE AND MAKE YOU YOUR REWARD, BUT ONLY BECAUSE A CURSE WILL KILL ME IF I DON'T. AND IF IT TASTES LIKE PISS, THAT'S YOUR IMAGINATION, I'M SURE.", "见鬼！我刚收到消息说某个蠢货已经制成了药剂、要被兄弟会接纳了，十分钟后你才出现，到底什么该死的事情耽误了你这么久？！米雯尼雅的奶子！把你那些该死的材料给我，我会给你做奖品——但这只是因为不做的话诅咒会要了我的命。要是药水味道尝上去像马尿一样的话那一定是你的错觉，我敢肯定。", "_t")
 t([[#LIGHT_GREEN#*The halfling hands you a note that says, 'Heard %s managed to make a %s while you've been loafing. Hurry the hell up next time.*#WHITE#
 		I STILL CAN'T HEAR A DAMNED THING. FORTUNATELY, YOU DON'T LOOK LIKE THE SORT THAT MAKES INTERESTING CONVERSATION.]], [[#LIGHT_GREEN#*那个半身人递给你一张纸条，上面写着：听说 %s 趁你磨洋工的工夫制造了 %s。下次给我快点。*#WHITE#
 		我还是什么都听不见。幸运的是，看你的样子，跟你聊天也没什么意思。]], "tformat")
@@ -3307,7 +3307,7 @@ It is also equiped with various facilities: exploratory farportal, emergency con
 However, the Fortress is badly damaged and has lain dormant for too long. Its energies are nearly depleted.
 Take this Transmogrification Chest. It is linked by a permanent farportal to the Fortress. Any item you put inside will be sent to the power core and dismantled for energy.
 There are, however, unwanted byproducts to this operation: the generation of a metal known as gold. It is of no use to the Fortress and thus will be sent back to you.]], [[这座堡垒被设计为弑神者的移动基地——它能够飞行。
-它还配备了各种设施：探索用远行传送门、紧急遏制力场、远程储藏……
+它还配备了各种设施：探索远行传送门、紧急遏制力场、远程储藏……
 然而，堡垒损毁严重，又休眠了太久，能量已近乎耗尽。
 拿着这个转化之盒。它通过一座永久远行传送门与堡垒相连。你放入其中的任何物品都会被送往能量核心，拆解成能量。
 不过，这个过程会产生一种不需要的副产物：名为黄金的金属。堡垒用不上它，因此会将它送还给你。]], "_t")
@@ -3320,8 +3320,8 @@ t([[Long ago the Sher'tuls used farportals not only for transportation to known 
 This Fortress is equipped with an exploratory farportal, and now has enough energy to allow one teleportation. Each teleportation will take you to a random part of the universe and use 45 energy.
 Beware that the return portal may not be nearby your arrival point; you will need to find it. You can use the rod of recall to try to force an emergency recall, but it has high chances of breaking the exploratory farportal forever.
 You may use the farportal; however, beware - I sense a strange presence in the farportal room.]], [[很久以前，夏·图尔使用远行传送门不仅是为了前往已知地点，还会用它探索世界的未知区域，甚至其他世界。
-这座堡垒配备了一座探索用远行传送门，现在已有足够能量进行一次传送。每次传送都会把你送往宇宙中的随机区域，并消耗 45 点能量。
-注意，返回传送门可能不在抵达点附近，你需要自行寻找。你可以用回归之杖尝试紧急强制返回，但这很可能会永久损坏探索用远行传送门。
+这座堡垒配备了一座探索远行传送门，现在已有足够能量进行一次传送。每次传送都会把你送往宇宙中的随机区域，并消耗 45 点能量。
+注意，返回传送门可能不在抵达点附近，你需要自行寻找。你可以用回归之杖尝试紧急强制返回，但这很可能会永久损坏探索远行传送门。
 你现在可以使用这座远行传送门；不过要小心——我感觉传送门房间里有某种异常存在。]], "_t")
 t([[The rod of recall you possess is not a Sher'tul artifact, but it is based on Sher'tul design.
 The Fortress now has enough energy to upgrade it. It can be changed to recall you to the Fortress.]], [[你所拥有的回归之杖并非夏·图尔造物，但它采用了夏·图尔的设计。
@@ -4003,7 +4003,7 @@ t("ice storm", "冰雪风暴", "damage type")
 t("glacial vapour", "寒霜冰雾", "damage type")
 t("Frozen!", "冻结！", "_t")
 t("Resist!", "抵抗！", "_t")
-t("sticky smoke", "粘性烟雾", "damage type")
+t("sticky smoke", "黏性烟雾", "damage type")
 t("fire repulsion", "火焰排斥", "damage type")
 t("darkness repulsion", "暗影排斥", "damage type")
 t("fear repulsion", "恐惧排斥", "damage type")
@@ -4018,13 +4018,13 @@ t("#LIGHT_STEEL_BLUE#%s can't gain any more energy this turn! ", "#LIGHT_STEEL_B
 t("item blight disease", "物品枯萎疾病", "damage type")
 t("item manaburn arcane", "物品奥术法力燃烧", "damage type")
 t("* #DARK_ORCHID#%d arcane resource#LAST# burn%s", "* 燃烧#DARK_ORCHID#%d点奥术资源#LAST#%s", "tformat")
-t("item antimagic scouring", "物品反魔清除", "damage type")
+t("item antimagic scouring", "物品反魔涤荡", "damage type")
 t("item lightning daze", "物品闪电眩晕", "damage type")
 t("* #LIGHT_GREEN#%d%%#LAST# chance to #ROYAL_BLUE#daze#LAST# at end of turn%s", "* #LIGHT_GREEN#%d%%#LAST#几率在回合结束时#ROYAL_BLUE#眩晕#LAST#%s", "tformat")
-t("item light blind", "物品光致盲", "damage type")
+t("item light blind", "物品光系致盲", "damage type")
 t("healing light", "治愈之光", "damage type")
 t("#DARK_ORCHID#Your damage shield cannot be extended any farther and has exploded.", "#DARK_ORCHID#你的伤害护盾无法再延长，已经爆炸了。", "logPlayer")
-t("hindering blight", "阻碍性枯萎", "damage type")
+t("hindering blight", "阻滞枯萎", "damage type")
 t("temporal darkness", "时空暗影", "damage type")
 t("prismatic repulsion", "棱镜排斥", "damage type")
 t("implosion", "内爆", "damage type")
@@ -4040,17 +4040,17 @@ t("orc spirit", "兽人灵魂", "_t")
 t("manaburn arcane", "奥术法力燃烧", "damage type")
 t("%s resists the forge bellow!", "%s抵抗了熔炉鼓风！", "logSeen")
 t("%s resists the dream forge!", "%s抵抗了梦之熔炉！", "logSeen")
+t("natural mucus", "自然黏液", "damage type")
 t("caustic mire", "腐蚀之地", "damage type")
-t("telekinetic shove", "念力推挤", "damage type")
+t("telekinetic shove", "念力推击", "damage type")
 t("%s resists pinning!", "%s抵抗了定身！", "logSeen")
 t("dimensional anchor", "空间之锚", "damage type")
-t("static net", "静电网络", "damage type")
 t("pestilent blight", "致命枯萎", "damage type")
 t("terror", "恐惧", "damage type")
 t("smokescreen", "烟雾弹", "damage type")
 t("%s<smoke>#LAST#", "%s<烟雾>#LAST#", "tformat")
 t("%s resists the blinding flare!", "%s抵抗了致盲闪光！", "logSeen")
-t("sticky pitch", "粘性沥青", "damage type")
+t("sticky pitch", "黏性沥青", "damage type")
 t("%s resists the gravity!", "%s抵抗了引力！", "logSeen")
 
 ------------------------------------------------
@@ -4184,7 +4184,7 @@ t("Stairs lead downwards into rubble.", "向下通往瓦砾之中的楼梯。", 
 ------------------------------------------------
 section "mod-tome/data/general/events/slimey-pool.lua"
 
-t("slimey pool", "史莱姆池", "_t")
+t("slimey pool", "黏液池", "_t")
 t("%s (slimey)", "%s（黏滑）", "tformat")
 
 ------------------------------------------------
@@ -4216,7 +4216,7 @@ t("Weird Pedestal", "奇怪的基座", "_t")
 t("He will consume all!", "他将吞噬一切！", "_t")
 t("Die intruder!", "去死吧，闯入者！", "_t")
 t("%s's soul is absorbed by the pedestal. A glowing orb appears.", "%s的灵魂被基座吸收了。一个发光的球体出现了。", "logSeen")
-t("#rng# the Bringer of Doom", "末日招来者#rng#", "_t")
+t("#rng# the Bringer of Doom", "厄运使者·#rng#", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/general/grids/burntland.lua"
@@ -4241,7 +4241,11 @@ t("dune", "沙丘", "entity type")
 ------------------------------------------------
 section "mod-tome/data/general/grids/slime.lua"
 
-t("slime", "烂泥", "entity subtype")
+t("slime", "黏液", "entity subtype")
+t("slime floor", "黏液地面", "entity name")
+t("slime wall", "黏液墙", "entity name")
+t("slime door", "黏液覆盖的门", "entity name")
+t("open slime door", "敞开的黏液覆盖的门", "entity name")
 
 ------------------------------------------------
 section "mod-tome/data/general/grids/slimy_walls.lua"
@@ -4286,7 +4290,7 @@ t("Darting its many tentacles toward you, it tries to blind you with its murky i
 ------------------------------------------------
 section "mod-tome/data/general/npcs/aquatic_demon.lua"
 
-t("water imp", "水小鬼", "entity name")
+t("water imp", "水波小鬼", "entity name")
 t("A small water demon, lobbing spells at you.", "水中的小恶魔，向你投出法术。", "_t")
 t("Walrog, the lord of Water, is fearsome to behold. The water writhes around him as if trying to escape, making his form indistinct. He does not seem surprised to see you.", "乌尔罗格，水之主，望之令人生畏。水在他周围蠕动，仿佛想要逃离，使他的身形模糊不清。他看到你似乎并不惊讶。", "_t")
 
@@ -4406,7 +4410,7 @@ t("A lanky humanoid shape composed of yellow light.", "一个身材瘦长的人�
 t("radiant horror", "光芒恐魔", "entity name")
 t("A lanky four-armed humanoid shape composed of bright golden light.  It's so bright it's hard to look at, and you can feel heat radiating outward from it.", "一个身材瘦长的四臂人形，由明亮的金色光芒组成。它亮得令人难以直视，你还能感受到它身上散发出的热量。", "_t")
 t("Blades whirl in the air around this thin, floating figure. The air around it swirls with force, threatening to tear apart anything that approches, if the blades don't do it first.", "刀锋环绕着这个瘦削漂浮的身影旋转。周围的空气猛烈涌动，威胁着要将任何靠近的东西撕成碎片——如果刀锋没有先做到的话。", "_t")
-t("A massive, amorphous blob of green slime crawls on the ground towards you. Eyes drift through the viscous mass, scanning for potential prey.", "一团巨大的、无定形的绿色粘液在地面上向你爬来。一只只眼睛在这团黏稠物质中游移，搜寻潜在的猎物。", "_t")
+t("A massive, amorphous blob of green slime crawls on the ground towards you. Eyes drift through the viscous mass, scanning for potential prey.", "一团巨大的、无定形的绿色黏液在地面上向你爬来。一只只眼睛在这团黏稠物质中游移，搜寻潜在的猎物。", "_t")
 t("A dark shifting shape stalks through the shadows, blending in seamlessly.", "一个暗色变换的身影在阴影中潜行，完美地融入其中。", "_t")
 t([[A vaguely tentacled yet constantly changing form rests here apparently oblivious to your existence.
 With each slow breath it takes reality distorts around it.  Blue twirls into red, green twists into yellow, and the air sings softly before bursting into a myriad of pastel shapes and colors.]], [[这是一个隐约长着触手、形态不断变化的生物，它在这里惬意地休息，显然无视了你的存在。
@@ -4525,7 +4529,7 @@ t("Steeped in fungal malevolence, this mold refused to die.  How a mold becomes 
 ------------------------------------------------
 section "mod-tome/data/general/npcs/multihued-drake.lua"
 
-t("Ureslak the Prismatic", "棱彩的乌瑞斯拉克", "entity name")
+t("Ureslak the Prismatic", "棱彩巨龙乌瑞斯拉克", "entity name")
 t("A huge multi-hued drake. It seems to shift color rapidly.", "一只巨大的七彩龙。它似乎在快速地变幻颜色。", "_t")
 t("#YELLOW#%s's skin turns %s!", "#YELLOW#%s的皮肤变成了 %s！", "logSeen")
 
@@ -4938,7 +4942,7 @@ t("Upon defeat, Ak'Gishil collapsed into this tiny rift. How it remains stable, 
 t("time-warped sword", "被时间扭曲的剑", "_t")
 t("The remnants of a damaged timeline, this blade shifts and fades at random.", "这把剑由一段损坏的时间线构成，剑身随机地变幻、隐现。", "_t")
 t("deals %d temporal damage and slows enemies in radius 6 of the target by %d%% based on Magic", "造成 %d 时空伤害，并使目标周围 6 格范围内的敌人减速 %d%%（基于魔力）。", "tformat")
-t("The Gaping Maw", "洞开巨口", "entity name")
+t("The Gaping Maw", "怒张巨口", "entity name")
 t("huge granite battleaxe", "巨大的花岗岩双手斧", "_t")
 t("This huge granite battleaxe is as much mace as it is axe.  The shaft is made of blackened wood tightly bound in drakeskin leather and the sharpened granite head glistens with a viscous green fluid.", "这柄巨大的花岗岩双手斧既是斧也是锤。它的柄由发黑的木材制成，紧紧包裹着龙皮，磨尖的花岗岩斧刃上闪烁着粘稠的绿色液体。", "_t")
 t("#DARK_GREEN#You feel like Nature's Wrath incarnate!", "#DARK_GREEN#你感觉自己就是自然之怒的化身！", "logPlayer")
@@ -5029,8 +5033,8 @@ t("natural_resilience", "自然坚韧", "entity keyword")
 section "mod-tome/data/general/objects/egos/belt.lua"
 
 t("create a temporary shield that absorbs %d damage", "制造一个临时护盾，吸收%d伤害", "tformat")
-t(" of containment", "容纳之", "entity name")
-t("containment", "容纳", "entity keyword")
+t(" of containment", "蓄能之", "entity name")
+t("containment", "蓄能", "entity keyword")
 
 ------------------------------------------------
 section "mod-tome/data/general/objects/egos/boots.lua"
@@ -5059,12 +5063,12 @@ t("resilient ", "坚韧的", "entity name")
 t("resilient", "坚韧", "entity keyword")
 t("restorative ", "疗愈的", "entity name")
 t("restorative", "疗愈", "entity keyword")
-t("wyrmwaxed ", "龙蜡的", "entity name")
-t("wyrmwaxed", "龙蜡", "entity keyword")
+t("wyrmwaxed ", "龙脂的", "entity name")
+t("wyrmwaxed", "龙脂", "entity keyword")
 t(" of sorcery", "咒术之", "entity name")
 t("sorcery", "咒术", "entity keyword")
-t("spellcowled ", "法术兜帽的", "entity name")
-t("spellcowled", "法术兜帽", "entity keyword")
+t("spellcowled ", "御法的", "entity name")
+t("spellcowled", "御法", "entity keyword")
 t("blink randomly (up to range 8) within 2 spaces of a target hostile creature", "随机传送到敌对目标周围 2 格以内的位置（距离最多 8 格）", "_t")
 
 ------------------------------------------------
@@ -5072,8 +5076,8 @@ section "mod-tome/data/general/objects/egos/digger.lua"
 
 t(" of delving", "挖掘之", "entity name")
 t("delving", "挖掘", "entity keyword")
-t("bloodhexed ", "血邪术的", "entity name")
-t("bloodhexed", "血邪术", "entity keyword")
+t("bloodhexed ", "血咒的", "entity name")
+t("bloodhexed", "血咒", "entity keyword")
 t("shattering ", "粉碎的", "entity name")
 t("shattering", "粉碎", "entity keyword")
 
@@ -5107,7 +5111,6 @@ t(" of the sneak", "潜行者的", "entity name")
 ------------------------------------------------
 section "mod-tome/data/general/objects/egos/light-armor.lua"
 
-t("troll-hide ", "巨魔皮革的", "entity name")
 t("duelist's ", "决斗者的", "entity name")
 t("duelist", "决斗者", "entity keyword")
 t("blink to a nearby random location (rad %d)", "随机传送至附近的某个位置（半径 %d）", "_t")
@@ -5115,8 +5118,8 @@ t("blink to a nearby random location (rad %d)", "随机传送至附近的某个�
 ------------------------------------------------
 section "mod-tome/data/general/objects/egos/lite.lua"
 
-t("preserving ", "保全的", "entity name")
-t("preserve", "保全", "entity keyword")
+t("preserving ", "护生的", "entity name")
+t("preserve", "护生", "entity keyword")
 t("guide", "向导", "entity keyword")
 t(" of the zealot", "狂热者之", "entity name")
 t("watchleader's ", "守望队长的", "entity name")
@@ -5125,8 +5128,8 @@ t("watchleader", "守望队长", "entity keyword")
 ------------------------------------------------
 section "mod-tome/data/general/objects/egos/massive-armor.lua"
 
-t("fearforged ", "惧铸的", "entity name")
-t("fearforged", "惧铸", "entity keyword")
+t("fearforged ", "恐惧熔铸的", "entity name")
+t("fearforged", "恐惧熔铸", "entity keyword")
 
 ------------------------------------------------
 section "mod-tome/data/general/objects/egos/mindstars.lua"
@@ -5142,7 +5145,7 @@ t("horrifying ", "骇人的", "entity name")
 t("horrifying", "骇人", "entity keyword")
 t(" of resolve", "坚定之", "entity name")
 t("resolve", "坚定", "entity keyword")
-t("dreamers", "梦者", "entity keyword")
+t("dreamers", "织梦", "entity keyword")
 t("%s feeds %s %s with psychic energy from %s!", "%s用%s%s吸收%s的精神力量！", "logSeen")
 
 ------------------------------------------------
@@ -5154,6 +5157,7 @@ t("giant ", "巨大的", "entity name")
 ------------------------------------------------
 section "mod-tome/data/general/objects/egos/ranged.lua"
 
+t(" of piercing", "穿透之", "entity name")
 t("piercing", "穿透", "entity keyword")
 t("penetrating ", "贯穿的", "entity name")
 t("penetrating", "贯穿", "entity keyword")
@@ -5161,18 +5165,18 @@ t("penetrating", "贯穿", "entity keyword")
 ------------------------------------------------
 section "mod-tome/data/general/objects/egos/rings.lua"
 
-t(" of tenacity", "不屈之", "entity name")
-t("tenacity", "不屈不挠", "entity keyword")
+t(" of tenacity", "坚毅之", "entity name")
+t("tenacity", "坚毅", "entity keyword")
 t("sneakthief's ", "窃贼的", "entity name")
 t("sneakthief", "窃贼", "entity keyword")
 
 ------------------------------------------------
 section "mod-tome/data/general/objects/egos/robe.lua"
 
-t("dreamer's ", "梦者的", "entity name")
-t("dreamer", "梦者", "entity keyword")
-t("sunsealed ", "太阳封印的", "entity name")
-t("sunseal", "太阳封印", "entity keyword")
+t("dreamer's ", "织梦的", "entity name")
+t("dreamer", "织梦", "entity keyword")
+t("sunsealed ", "曜印的", "entity name")
+t("sunseal", "曜印", "entity keyword")
 t("slimy ", "黏滑的", "entity name")
 t("slimy", "黏滑", "entity keyword")
 
@@ -5184,14 +5188,14 @@ t("fire-proof ", "耐火的", "entity name")
 ------------------------------------------------
 section "mod-tome/data/general/objects/egos/shield.lua"
 
-t("exposing ", "揭弱的", "entity name")
-t("exposing", "揭弱", "entity keyword")
+t("exposing ", "破势的", "entity name")
+t("exposing", "破势", "entity keyword")
 t("Deals #YELLOW#%d#LAST# cold damage and freezes enemies in radius 4 to the ground for 3 turns (1/turn)", "造成#YELLOW#%d#LAST#寒冷伤害，并将4格范围内敌人冻结到地面，持续3回合（1/回合）", "tformat")
 t(" of resilience", "坚韧之", "entity name")
 t("resilience", "坚韧", "entity keyword")
 t("living ", "生命的", "entity name")
-t("scouring ", "清除的", "entity name")
-t("scouring", "清除", "entity keyword")
+t("scouring ", "涤魔的", "entity name")
+t("scouring", "涤魔", "entity keyword")
 t("Deals #VIOLET#%d#LAST# light and fire damage to each enemy blocked", "对每个被你格挡的敌人造成#VIOLET#%d#LAST#光系和火焰伤害", "tformat")
 t("Cause enemies within radius 6 to bleed for #RED#%d#LAST# physical damage over 5 turns (1/turn)", "使6格范围内的敌人流血，在5回合内受到#RED#%d#LAST#物理伤害（1/回合）", "tformat")
 
@@ -5204,8 +5208,8 @@ t("surging ", "涌动的", "entity name")
 t("surging", "涌动", "entity keyword")
 t(" of might", "强力之", "entity name")
 t("might", "强力", "entity keyword")
-t(" of breaching", "破袭之", "entity name")
-t("breaching", "破袭", "entity keyword")
+t(" of breaching", "破抗之", "entity name")
+t("breaching", "破抗", "entity keyword")
 t("channel mana (increasing mana regeneration by 2000%% for 5 turns)", "法力回复（法力回复提升2000%%，持续5回合）", "_t")
 t("%s channels mana through %s %s!", "%s在%s%s中传导魔力！", "logSeen")
 t("Another mana surge is currently active.", "已有另一道法力潮汐正在生效。", "logPlayer")
@@ -5213,7 +5217,8 @@ t("Your nonexistant mana regeneration rate is unaffected by the staff.", "你的
 t("conjure elemental energy in a radius %d cone, dealing %0.2f to %0.2f %s damage", "在半径 %d 的锥形范围内召唤元素能量，造成 %0.2f 到 %0.2f %s 伤害。", "tformat")
 t("%s channels a cone of %s%s#LAST# energy through %s %s!", "%s从%s%s中传导出一股呈锥形的%s%s#LAST# 能量！", "logSeen", {1, 4, 5, 2, 3})
 t("bloodlich", "血巫妖", "entity keyword")
-t("magewarrior's short ", "魔战士的短", "entity name")
+t("magewarrior's short ", "魔战士短柄的", "entity name")
+t("magewarrior", "魔战士短柄", "entity keyword")
 
 ------------------------------------------------
 section "mod-tome/data/general/objects/egos/totems-powers.lua"
@@ -5249,8 +5254,8 @@ t("%s conjures a lightning storm from %s %s!", "%s从%s%s中召唤出闪电风�
 section "mod-tome/data/general/objects/egos/weapon.lua"
 
 t("Wound the target dealing #RED#%d#LAST# physical damage across 5 turns and reducing healing by %d%%", "使目标陷入重伤，在 5 回合内造成 #RED#%d#LAST# 点物理伤害，并降低目标治疗系数 %d%%", "tformat")
-t(" of shearing", "剪切之", "entity name")
-t("shearing", "剪切", "entity keyword")
+t(" of shearing", "斩裂之", "entity name")
+t("shearing", "斩裂", "entity keyword")
 t("Splash the target with acid dealing #VIOLET#%d#LAST# damage over 5 turns and reducing armor and accuracy by #VIOLET#%d#LAST#", "用酸液溅射目标，在 5 回合内造成 #VIOLET#%d#LAST# 点酸性伤害，并降低目标 #VIOLET#%d#LAST# 点护甲和命中", "tformat")
 t("chilling ", "冰冷的", "entity name")
 t("chilling", "冰冷", "entity keyword")
@@ -5288,6 +5293,7 @@ t("dirty root", "脏兮兮的树根", "_t")
 t("black liquid", "黑色液体", "_t")
 t("large, clawed paw", "巨大的、长有利爪的脚掌", "_t")
 t("dry, flesh-encrusted bone", "干枯、沾满碎肉的骨头", "_t")
+t("viscous slime", "黏稠的黏液", "_t")
 t("ash", "灰烬", "_t")
 
 ------------------------------------------------
@@ -5393,9 +5399,9 @@ t("alchemist", "炼金术士", "entity short_name")
 ------------------------------------------------
 section "mod-tome/data/general/objects/lore/fun.lua"
 
-t("A poem written by a... Necromancer?", "一首诗歌，作者是……死灵法师？", "_t")
+t("A poem written by a... Necromancer?", "一首……死灵法师写的诗？", "_t")
 t("rogues do it from behind", "盗贼从背后下手", "entity name")
-t("A poem written for a rogue?", "一首写给某个盗贼的诗歌？", "_t")
+t("A poem written for a rogue?", "写给盗贼的一首诗？", "_t")
 t("How to become a powerful Necromancer!", "如何成为强大的死灵法师！", "_t")
 t("\"Dust to Dust\", an undead hunter's guide, by Aslabor Borys", "“尘归尘”，亡灵猎手指南，作者：阿斯拉伯·波利斯", "entity name")
 t("An undead hunter's guide, by Aslabor Borys.", "亡灵猎手指南，作者：阿斯拉伯·波利斯。", "_t")
@@ -5410,7 +5416,7 @@ t("An old tale about the fear of magic.", "一则关于人们畏惧魔法的古�
 t("memories of Artelia Firstborn", "首生者亚特莱的记忆", "entity name")
 t("The memories of the first elf ever to awaken.", "第一个醒来的精灵的记忆。", "_t")
 t("Myth of creation of the humans.", "人类的创世传说。", "_t")
-t("a logical analysis of creation, by philosopher Smythen", "对创世的逻辑分析，哲学家斯迈森著", "entity name")
+t("a logical analysis of creation, by philosopher Smythen", "创世的逻辑分析，哲学家斯迈森著", "entity name")
 
 ------------------------------------------------
 section "mod-tome/data/general/objects/lore/spellhunt.lua"
@@ -5480,7 +5486,7 @@ t([[This rod is made entirely of voratun, infused with raw magical energies that
 You have heard of such items before. They are very useful to adventurers, allowing faster travel.]], [[这根魔杖通体用沃瑞钽打造，充满了可以扭曲空间的原始魔法能量。
 你以前曾听说过此类物品。它们对于冒险者的快速旅行非常有帮助。]], "_t")
 t("The rod emits a strange noise, glows briefly and returns to normal.", "魔杖发出奇怪的响声，闪了下光又恢复了正常。", "logPlayer")
-t("The Fortress Shadow warned you that trying to force a recall without finding the portal back could break the exploratory farportal forever.", "堡垒之影警告你，如果尚未找到返回传送门便尝试强制返回，可能会永久损坏探索用远行传送门。", "_t")
+t("The Fortress Shadow warned you that trying to force a recall without finding the portal back could break the exploratory farportal forever.", "堡垒之影警告你，如果尚未找到返回传送门便尝试强制返回，可能会永久损坏探索远行传送门。", "_t")
 t([[This chest is an extension of old Sher'tul places of power. Any items dropped inside are transported to an other place, processed and destroyed to extract energy.
 The byproduct of this effect is the creation of gold, which is useless to process, so it is sent back to you.
 
@@ -5588,7 +5594,6 @@ t("pouch of voratun shots", "沃瑞钽弹丸", "entity name")
 ------------------------------------------------
 section "mod-tome/data/general/objects/special-artifacts.lua"
 
-t("Telos Spire of Power", "泰勒斯之力尖塔", "entity name")
 t("Telos was an extremely powerful mage during the Age of Dusk, hated by his peers and feared by the common folk; he was hunted for a long while. He finally fell from his place of power, Telmur, but his spirit still lingers.", "泰勒斯是黄昏纪的一位极其强大的法师，为同侪所嫉恨，为平民所惧怕；他被追捕了很长时间。最终他陨落于他的力量之地——泰尔玛，但他的灵魂依然徘徊不去。", "_t")
 t("turn into a corrupted losgoroth (poison, disease, cut and confusion immune; converts half damage into life drain; does not require breath) for 10 turns", "转变为一只堕落的洛斯格罗斯，持续10回合（免疫毒素、疾病、流血和混乱；将一半伤害转化为生命吸收；无需呼吸）", "_t")
 
@@ -5712,7 +5717,6 @@ t("#DARK_GREEN#The armor molds comfortably to one of its caretakers.", "#DARK_GR
 ------------------------------------------------
 section "mod-tome/data/general/objects/world-artifacts.lua"
 
-t("Windborne Azurite", "风之蓝铜矿", "entity name")
 t("blue", "蓝色", "entity subtype")
 t("This wild infusion has evolved.", "这个野性纹身已经进化了。", "_t")
 t("pulsing infusion", "脉动的纹身", "_t")
@@ -5767,7 +5771,7 @@ t("This crown was worn by the Halfling king Roupar, who ruled over the Nargol la
 t("These gloves make you feel rock steady! These magical gloves feel really soft to the touch from the inside. On the outside, magical stones create a rough surface that is constantly shifting. When you brace yourself, a magical ray of earth energy seems to automatically bind them to the ground, granting you increased stability.", "这副手套令你感觉稳如磐石！这副魔法手套的内侧触感极其柔软，外侧则由不断变动的魔法石构成粗糙表面。当你稳住身体时，一道大地能量形成的魔法射线似乎会自动将它们固定在地面上，让你站得更稳。", "_t")
 t("expertly-crafted dwarven-steel gauntlets", "精工打造的矮人钢臂铠", "_t")
 t("Fashioned by Grand Smith Dakhtun in the Age of Allure, these dwarven-steel gauntlets have been etched with golden arcane runes and are said to grant the wearer unparalleled physical and magical might.", "这副矮人钢臂铠由大铁匠达克顿于厄流纪打造，镌刻着金色奥术符文，据说能赋予穿戴者无与伦比的体魄与魔法力量。", "_t")
-t("Voratun Hammer of the Deep Bellow", "沃瑞钽深渊咆哮之锤", "entity name")
+t("Voratun Hammer of the Deep Bellow", "深渊咆哮沃瑞钽锤", "entity name")
 t("The legendary hammer of the Dwarven master smiths. For ages it was used to forge powerful weapons with searing heat until it became highly powerful by itself.", "矮人神匠的传奇铁锤。它年复一年地在高温中锻造强大的武器，直到自身也变得相当强大。", "_t")
 t("Two large pieces of leather designed to be wrapped about the hands and the forearms.  This particular pair of wraps has been enchanted, imparting the wearer with great strength.", "两大块皮革，专为包裹手和前臂而设计。这副护手经过了附魔，可给予穿戴者巨大的力量。", "_t")
 t("massive, stained girdle", "硕大而肮脏的腰带", "_t")
@@ -5801,12 +5805,12 @@ t("Blood drips continuously from this fell suit of iron, and dark magics churn a
 t("perfectly-wrought suit of dragon scales", "锻造精良的龙鳞铠甲", "_t")
 t("A heavy shirt of scale mail constructed from the remains of Kroltar, whose armour was like tenfold shields.", "一件用库洛塔的遗骸打造的厚重鳞甲，他的护甲坚如十重盾牌。", "_t")
 t("Kroltar's head would turn up the heat.", "若再配上库洛塔的龙盔，火势会更旺。", "_t")
-t("Cuirass of the Thronesmen", "钢铁王座子民胸甲", "entity name")
+t("Cuirass of the Thronesmen", "钢铁王座胸甲", "entity name")
 t("This heavy dwarven-steel armour was created in the deepest forges of the Iron Throne. While it grants incomparable protection, it demands that you rely only on your own strength.", "这件沉重的矮人钢护甲打造于钢铁王座最深的熔炉。虽然它能提供举世无双的防护，但它要求你只依靠自身的力量。", "_t")
 t("The wise ones say that truth is a three-edged sword. And sometimes, the truth hurts.", "智者有云，真理是一把三棱剑。而有时，真理会伤人。", "_t")
 t("Ureslak's Femur", "乌瑞斯拉克的股骨", "entity name")
 t("a strangely colored bone", "一根颜色奇异的骨头", "_t")
-t("A shortened femur of the mighty prismatic dragon Ureslak, this erratic club still resonates with his volatile nature.", "强大的棱晶龙乌瑞斯拉克被截断的腿骨，这根反复无常的棍棒仍与他多变的天性相互共鸣。", "_t")
+t("A shortened femur of the mighty prismatic dragon Ureslak, this erratic club still resonates with his volatile nature.", "这根棍棒由强大的棱彩巨龙乌瑞斯拉克的一截股骨制成，仍带着他那变幻无常的力量。", "_t")
 t("10% chance to shimmer to a different hue and gain powers", "10% 几率闪烁变换成不同色调并获得相应能力", "_t")
 t("Ureslak's %s Femur", "乌瑞斯拉克的%s股骨", "tformat")
 t("#GOLD#Ureslak's Femur glows and shimmers!", "#GOLD#乌瑞斯拉克的股骨发出闪光！", "logSeen")
@@ -5823,11 +5827,11 @@ t("#YELLOW_GREEN#Ureslak's remains seem more unsettled.", "#YELLOW_GREEN#乌瑞�
 t([[This mighty axe can cleave through armour like the sharpest swords, yet hit with all the impact of a heavy club.
 It is said the wielder will slowly grow mad. This, however, has never been proven - no known possessor of this item has lived to tell the tale.]], [[这把强力的斧头能像最锋利的剑一样劈开护甲，却能造成如同钝器一般的重击。
 据说持有者会慢慢变得疯狂。不过，这种说法从未得到证实——已知的持有者无一活下来讲述此事。]], "_t")
-t("Sword of Potential Futures", "可能未来之剑", "entity name")
+t("Sword of Potential Futures", "万千未来之剑", "entity name")
 t("Legend has it this blade is one of a pair: twin blades forged in the earliest of days of the Wardens. To an untrained wielder it is less than perfect; to a Warden, it represents the untapped potential of time.", "传说这把长剑是一对兵器中的一把；这对兵器打造于时空守卫最初的年代。对于未经训练的持有者来说它还不是那么完善；对于时空守卫来说，它代表着时间尚未开发的潜能。", "_t")
 t("In the past there was a dagger with it.", "过去有柄匕首和它成套。", "_t")
 t("#CRIMSON#The echoes of time resound as the blades are reunited once more.", "#CRIMSON#双刃再度重聚，时间的回响随之激荡。", "logSeen")
-t("#CRIMSON#Time seems less perfect in your eyes as the blades are separated.", "#CRIMSON#双剑分离之时，在你眼中时间似乎不再那么完美。", "logPlayer")
+t("#CRIMSON#Time seems less perfect in your eyes as the blades are separated.", "#CRIMSON#双刃分离之时，在你眼中时间似乎不再那么完美。", "logPlayer")
 t("Dagger of the Past", "往昔之匕", "entity name")
 t("Legend has it this blade is one of a pair: twin blades forged in the earliest of days of the Wardens. To an untrained wielder it is less than perfect; to a Warden, it represents the opportunity to learn from the mistakes of the past.", "传说这把匕首是一对兵器中的一个；这对兵器打造于时空守卫最初的年代。对于未经训练的持有者来说它还不是那么完善；对于时空守卫来说，它代表着从过去的失误中吸取教训的机会。", "_t")
 t("Potentially it would go with a sword in the future.", "未来可能有把剑和它成套。", "_t")
@@ -5835,7 +5839,7 @@ t("10% chance to return the target to a much younger state", "有 10% 几率使�
 t("Stone Gauntlets of Harkor'Zun", "哈卡祖的岩石臂铠", "entity name")
 t("dark stone gauntlets", "黑石臂铠", "_t")
 t("Fashioned in ancient times by cultists of Harkor'Zun, these heavy granite gauntlets were designed to protect the wearer from the wrath of their dark master.", "古时候由哈卡祖的狂热崇拜者制作，这副花岗岩臂铠被设计为可以保护穿戴者免于遭受黑暗之主的暴怒。", "_t")
-t("Unflinching Eye", "坚定之眼", "entity name")
+t("Unflinching Eye", "凝视之眼", "entity name")
 t("Someone has strung a thick black cord through this large bloodshot eyeball, allowing it to be worn around the neck, should you so choose.", "有人用一条粗黑线穿过这颗充血的眼球，如果你愿意，可以把它挂在脖子上。", "_t")
 t("This ancient pickaxe was used to pass down dwarven legends from one generation to the next. Every bit of the head and shaft is covered in runes that recount the stories of the dwarven people.", "这把古老的十字镐曾被用来将矮人的传奇一代代传承下去。从镐头到镐把每一寸都覆盖着记述矮人故事的符文。", "_t")
 t("#LIGHT_BLUE#You feel the whisper of your ancestors as you wield this pickaxe!", "#LIGHT_BLUE#当你挥舞这把十字镐时，你仿佛听到了先祖的低语！", "logPlayer")
@@ -5930,8 +5934,9 @@ t("ethereal blue lantern", "飘渺的蓝色灯笼", "_t")
 t("This ancient, weathered lantern glows with a pale blue light emanating from several ghostly forms trapped within.  The metal is icy cold to the touch.", "这个古老、风化的灯笼放射出淡蓝色的光芒，光芒来自被困在其中的几个幽灵形体。它的金属表面摸上去像冰一样冷。", "_t")
 t("release a will o' the wisp that will explode against your foes for %d cold damage (based on your Magic)", "释放一团鬼火，在命中敌人时爆炸并造成 %d 点寒冷伤害（基于魔力）", "tformat")
 t("#Source# releases an icy whisp from %s %s!", "#Source#从%s%s中放出寒冷鬼火！", "logCombat")
+t("This totem of ancient stone oozes a thick slime from myriad cracks. Nonetheless, you sense great power within it.", "这个古老的石制图腾的石缝里不断涌出黏液。尽管如此，你仍能感受到它的巨大能量。", "_t")
 t("call forth an immobile antimagic pillar for 10 turns.  (It spits slime, pulls in, stuns, and burns the arcane resources of your foes, while emitting an aura of silence against them within range 5, and will silence you for 5 turns when first summoned.)", "召唤一个无法移动的反魔石柱 10 回合。（它可以喷吐史莱姆、拉拽、震慑并燃烧敌人的奥术资源，同时在5格范围内对它们施放沉默光环，并且首次召唤时会沉默你5回合。）", "_t")
-t("This massive stone pillar drips with a viscous slime. Nature's power flows through it, obliterating magic all around it...", "这根巨大的石柱滴落着粘稠的粘液。自然之力在其中奔涌，湮灭周围的一切魔法……", "_t")
+t("This massive stone pillar drips with a viscous slime. Nature's power flows through it, obliterating magic all around it...", "这根巨大的石柱滴落着黏稠的黏液。自然之力在其中奔涌，湮灭周围的一切魔法……", "_t")
 t("#Source# uses %s to summon a natural guardian!", "#Source#使用%s召唤自然守卫者！", "logCombat")
 t("Cloth of Dreams", "梦幻披风", "entity name")
 t("Touching this cloak of otherworldly fabric makes you feel both drowsy yet completely aware.", "这件披风由异界的织物制成，触摸它时你会既昏昏欲睡又十分清醒。", "_t")
@@ -5998,7 +6003,7 @@ t("This white cap is plain and dull, but as the light reflects off of its surfac
 t("reveal the surrounding area (range 20)", "展露周围20格的地形", "_t")
 t("This is a string of ancient, hardened clay beads, cracked and faded with age. It was used by Wilders in ancient times, in an attempt to enhance their connection with Nature.", "这是一串古朴而坚硬的陶制串珠，年代久远，已经开裂褪色。远古时代，野性系的人们曾佩戴它来加强与自然的联系。", "_t")
 t("These heavy stone gauntlets make the very ground beneath you bend and warp as they move.", "这双沉重的石质手套移动时，会使你脚下的大地随之扭曲变形。", "_t")
-t("Guise of the Hated", "被憎恨者的伪装", "entity name")
+t("Guise of the Hated", "怨影斗篷", "entity name")
 t("gloomy black cloak", "阴郁的黑色斗篷", "_t")
 t([[Forget the moons, the starry sky,
 The warm and greeting sheen of sun,
@@ -6023,6 +6028,7 @@ t("wispy purple cloak", "缥缈的紫色斗篷", "_t")
 t("This cloak waves and bends with shimmering light, reflecting the depths of space and the heart of the Aether.", "这件斗篷随着闪烁的光芒飘动、弯折，映照出空间的深处与以太的核心。", "_t")
 t("These cracked boots are caked with a thick layer of mud. It isn't clear who they previously belonged to, but they've clearly seen extensive use.", "这双裂纹遍布的靴子上糊着厚厚一层泥浆。不清楚它以前属于谁，但显然经历过大量的使用。", "_t")
 t("boost movement speed by 300% for up to 5 turns (or until you perform a non-movement action)", "增加移动速度300%，最多持续五回合。（任何非移动行动会打断这个效果）", "_t")
+t("slimy gloves", "黏液覆盖的手套", "_t")
 t("dusty, cracked ring", "布满尘土且有裂纹的戒指", "_t")
 t([[This ring is filled with an overwhelming, yet restrained, power. It lashes, grasps from its metal prison, searching for life to snuff out. You alone are unharmed.
 Perhaps it feels all the death you will bring to others in the near future.]], [[这枚戒指充满了强大而克制的力量。它从自己的金属牢笼中挥舞、攫取，搜寻着可以扼杀的生命。唯独你安然无恙。
@@ -6227,7 +6233,7 @@ t("vial of squid ink", "一瓶乌贼墨汁", "ingredient name")
 t("bear paw", "熊掌", "ingredient name")
 t("ice wyrm tooth", "冰霜巨龙的牙齿", "ingredient name")
 t("red crystal shard", "红色水晶碎片", "ingredient name")
-t("vial of fire wyrm saliva", "一瓶火焰巨龙的唾液", "ingredient name")
+t("vial of fire wyrm saliva", "一瓶火龙涎", "ingredient name")
 t("chunk of ghoul flesh", "腐烂的食尸鬼肉块", "ingredient name")
 t("mummified bone", "木乃伊骨头", "ingredient name")
 t("sandworm tooth", "沙虫之牙", "ingredient name")
@@ -6283,7 +6289,6 @@ t("This tooth has been blunted with age, but still looks more than capable of do
 t("Ice Wyrms lose teeth fairly often, so you might get lucky and not have to do battle with one. But dress warm just in case.", "冰霜巨龙经常掉牙，所以你运气好的话，可以捡到几颗而不必和它战斗。不过保险起见，还是穿得暖和点。", "_t")
 t("Tiny flames still dance ethereally inside this transparent crystal, though its heat seems to have faded... you hope.", "小巧的火焰依然在这颗透明的水晶里轻盈舞动，尽管它的热量似乎已经消退……你希望如此。", "_t")
 t("I hear these can be found in a cave near Elvala. I also hear that they can cause you to spontaneously combust, so no need to explain if you come back hideously scarred.", "我听说这些东西可以在埃尔瓦拉附近的洞穴里找到。我还听说它们会使你自燃，所以要是你回来时遍体伤疤，也用不着解释了。", "_t")
-t("vial of fire wyrm saliva", "一瓶火焰巨龙的唾液", "entity name")
 t("Clear and slightly thicker than water. It froths when shaken.", "清澈，比水稍稠一些。摇晃时会起泡沫。", "_t")
 t("Keep this stuff well away from your campfire unless you want me to have to find a new, more alive adventurer.", "让这瓶东西远离你的篝火，除非你想让我再去找一个新的、活着的冒险家。", "_t")
 t("Rotten and reeking. It still twitches occasionally.", "这块肉腐烂且散发着恶臭，偶尔还会抽搐。", "_t")
@@ -8969,7 +8974,7 @@ And they can feel it now. Each in turn grabs a weapon and begins to head your wa
 他们曾经想杀死你，但最终却选择抛弃你，让你自生自灭。他们当时能察觉你变成了什么。
 如今，他们又感觉到了。他们一个接一个拿起武器，开始朝你走来……
 ]], "_t")
-t("The Dream's End", "梦的终结", "_t")
+t("The Dream's End", "梦境终结", "_t")
 t([[You wake up in the tranquil meadow, feeling refreshed. The dream seemed to release you from a burden you've been carrying.
 As you lie there you notice yourself turning something around in your hand. It is the small acorn from the dream.
 You open your hand and see that it has been stained with someone else's blood. You grip the acorn tighter until you can feel the pain of the biting iron.
@@ -9174,7 +9179,7 @@ You rise and prepare to kill again.
 ------------------------------------------------
 section "mod-tome/data/lore/kor-pul.lua"
 
-t("journal page (kor'pul)", "日记书页（卡·普尔）", "_t")
+t("journal page (kor'pul)", "日记残页（卡·普尔）", "_t")
 t([[Damn that Zemekkys! Damn his insane experiments!! Why in the blackest night did I ever agree to take part in them?!
 
 Oh yeah, because I was broke. Bah...
@@ -9316,7 +9321,7 @@ Quoth King Toknor: "I have lived for the future, a future of peace and prosperit
 
 万王之王，最后的希望创始人，兽人清剿者，卓越纪的缔造者。这位为和平而战并赢得胜利的战士，值得世人永远铭记。
 图库纳国王曾言：“我为未来而活——一个和平繁荣、人人自由的未来。如今能亲眼见到这个未来，我何其欣慰……是啊，它比任何刀剑更明亮，比任何护甲更坚固，比任何战争更长久。纵然我在肉体与思想上都是一名战士，我的心却属于和平。”]], "_t")
-t("All Hail Queen Mirvenia the Inspirer!", "鼓舞者米雯尼雅女王万岁！", "_t")
+t("All Hail Queen Mirvenia the Inspirer!", "启迪者米雯尼雅女王万岁！", "_t")
 t([[Born the 5th Flare, Year of Pyre 688
 Died the 2th Summertide, Year of Ascendancy 113
 
@@ -10184,7 +10189,7 @@ But Human did not cry, for the coal in his heart burned hot, and he knew he was 
 盖里克十分难过，他看着人类说：“对不起，现在已不是创世者的时代了，我也必须离开。”
 于是盖里克缓缓步入了黑暗。
 人类并未因此哭泣，因为他胸中的煤炭炽热地燃烧着，而他知道自己并非真正孤单。]], "_t")
-t("a logical analysis of creation, by philosopher Smythen", "对创世的逻辑分析，哲学家斯迈森著", "_t")
+t("a logical analysis of creation, by philosopher Smythen", "创世的逻辑分析，哲学家斯迈森著", "_t")
 t([[Many are the tales of how our world was made, from the absurd to the romantic to the horrific. But they are all mere myths, with no more than seeds of truth to even the most reliable. The history of our race goes back far, but it is tantalisingly scant in details from before we met the other races. Indeed, it is only through our battles with the others that we halflings have any ancient records at all.
 
 The elves one would suspect of having the greatest knowledge of elder times, but they are aloof and silent. One must judge from this that either they do not know, or that the truth ashames them. The latter would certainly not surprise me.
@@ -10714,7 +10719,7 @@ Now to Nature you are dust"]], [[厄流纪崛起一位大法师
 未曾信赖自然的恩赐
 你却信奉奥术之器
 如今你已化为尘土，归于自然”]], "_t")
-t("If I Should Die Before I Wake", "若我死于醒来之前", "_t")
+t("If I Should Die Before I Wake", "若我在醒来前死去", "_t")
 t([[You wake suddenly from your unexpected slumber and attempt to quickly regain your bearings. However, you are not prepared for the bizarre vision that greets you: instead of land and sky you see only amorphous shapes and varying degrees of light. A strange psychedelic haze permeates the air and otherworldly colors and shadows flicker in and out of your peripheral vision. 
 As you begin to come to grips with this strange environment, you realize with horror that you cannot move! Your body feels as if it is completely without weight and try as you may you cannot budge an inch. You experience a sense of Déjà Vu as you recall past nightmares of being paralyzed. That's when it strikes you: you never woke up at all, you're still asleep! This epiphany is only reinforced when you notice a strange phenomenon: mirror copies of yourself are being slowly projected from where you stand and are moving about of their own volition.
 They all seem to be focused on something in particular, but what? Just as soon as you set your mind to discerning what your dreamselves are focusing on, you feel it. With horror, you realize that you are not alone here. 
@@ -10769,7 +10774,7 @@ Take 2 vials fire wyrm saliva and dissolve 2 pouches faeros ash in each. Be sure
 #{italic}#The remainder of the scroll has been singed into a pile of char, illegible and scattering into a cloud of ash as you grasp it#{normal}#
 	]], [[#{bold}#如何召唤凤凰#{normal}#
 	  10袋法罗的灰烬
-	  5瓶火焰巨龙的唾液
+	  5瓶火龙涎
 	  3块红色水晶碎片
 	  3袋骨巨人骨灰
 	  1瓶大恶魔胆汁
@@ -10780,7 +10785,7 @@ Take 2 vials fire wyrm saliva and dissolve 2 pouches faeros ash in each. Be sure
 
 仪式首先需要一个容器，随便哪个人都可以充当。用耐火的束缚物把他绑住，塞住他的嘴巴。虽然塞住嘴巴这一步不是必须的，但是那个人痛苦的惨叫会让人相当分心，几天下来容易让你在仪式中出错。
 
-取2瓶火焰巨龙的唾液，每瓶各溶入2袋法罗的灰烬。一定要充分溶解。如果难以溶解，朝瓶子打几发火球就能解决。取其中一瓶配好的唾液溶液，在作为容器的那个人皮肤上蚀刻，同时加热，烙出的形状应为——
+取2瓶火龙涎，每瓶各溶入2袋法罗的灰烬。一定要充分溶解。如果难以溶解，朝瓶子打几发火球就能解决。取其中一瓶配好的火龙涎，在作为容器的那个人皮肤上蚀刻，同时加热，烙出的形状应为——
 
 #{italic}#卷轴的剩余部分已经被烧焦了，无法辨认。当你抓到这份卷轴的时候，那些残存的纸页就化为了灰烬#{normal}#
 	]], "_t")
@@ -10984,7 +10989,7 @@ And what I think is what is real.]], [[破碎的土地，破碎的思绪。我�
 ------------------------------------------------
 section "mod-tome/data/lore/old-forest.lua"
 
-t("journal entry (old forest)", "日志条目（古老森林）", "_t")
+t("journal entry (old forest)", "日志一则（古老森林）", "_t")
 t([[#{italic}#From the notes of Darwood Oakton, explorer:
 #{bold}#CHAPTER ONE: THE SHER'TUL
 
@@ -12183,7 +12188,7 @@ Actually...  You fight in a more subtle way than most, do you not?  It is a poin
 section "mod-tome/data/maps/towns/last-hope.lua"
 
 t("Statue of King Toknor the Brave", "勇者图库纳国王的雕像", "_t")
-t("Statue of Queen Mirvenia the Inspirer", "鼓舞者米雯尼雅女王的雕像", "_t")
+t("Statue of Queen Mirvenia the Inspirer", "启迪者米雯尼雅女王的雕像", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/maps/vaults/auto/greater/living-weapons.lua"
@@ -12345,7 +12350,6 @@ t("Escort: %s (level %s)", "护送：%s（%s）", "tformat")
 ------------------------------------------------
 section "mod-tome/data/quests/grave-necromancer.lua"
 
-t("And now for a grave", "接下来，是一座坟墓", "_t")
 t("Ungrol of Last Hope asked you to look for his wife's friend Celia, who has been reported missing. She frequently visits her late husband's mausoleum, in the graveyard near Last Hope.", "最后的希望城的温格洛请你寻找他妻子的朋友赛利亚；据说她失踪了。赛利亚常去最后的希望附近墓地中她亡夫的陵墓。", "_t")
 t("You searched for Celia in the graveyard near Last Hope, and found a note. In it, Celia reveals that she has been conducting experiments in the dark arts, in an attempt to extend her life... also, she is pregnant.", "你在最后的希望附近的墓地寻找赛利亚，并发现了一张字条。字条中，赛利亚透露自己一直在研究黑暗法术，试图延长寿命……而且她怀孕了。", "_t")
 t("You have tracked Celia to her husband's mausoleum in the graveyard near Last Hope. It seems she has taken some liberties with the corpses there.", "你跟踪赛利亚，找到了她亡夫位于最后的希望附近墓地中的陵墓。看来她对那里的尸体做了些出格的事。", "_t")
@@ -12355,7 +12359,7 @@ t("You have laid Celia to rest, putting an end to her failed experiments. You ha
 ------------------------------------------------
 section "mod-tome/data/quests/high-peak.lua"
 
-t("Falling Toward Apotheosis", "坠向神化", "_t")
+t("Falling Toward Apotheosis", "坠向神位", "_t")
 t("You have vanquished the masters of the Orc Pride. Now you must venture inside the most dangerous place of this world: the High Peak.", "你击败了兽人部落的首领们，现在你必须向这个世界最危险的地方挺进：巅峰。", "_t")
 t("Seek the Sorcerers and stop them before they bend the world to their will.", "找到那些巫师，在他们让世界屈从于自己的意志之前阻止他们。", "_t")
 t("To enter, you will need the four orbs of command to remove the shield over the peak.", "想要进去的话，你必须找到那四个指令水晶球来移除峰顶的防护罩。", "_t")
@@ -12558,7 +12562,6 @@ t([[You must find a way to Maj'Eyal through the tunnel to the north of the islan
 ------------------------------------------------
 section "mod-tome/data/quests/ring-of-blood.lua"
 
-t("Till the Blood Runs Clear", "直到鲜血流清", "_t")
 t("You have found a slavers' compound and entered it.", "你发现了一处奴隶贩子的营地，并走了进去。", "_t")
 t("You decided to join the slavers and take part in their game. You won the ring of blood!", "你决定加入奴隶贩子，参与他们的游戏。你赢得了鲜血之环！", "_t")
 t("You decided you cannot let slavers continue their dirty work and destroyed them!", "你认定不能任由奴隶贩子继续干这种肮脏勾当，于是消灭了他们！", "_t")
@@ -12578,12 +12581,12 @@ t("#LIGHT_GREEN#* You have activated what seems to be a ... butler? with your ro
 t("#LIGHT_GREEN#* You have upgraded the transmogrification chest to automatically transmute metallic items into gems before transmogrifying them.#WHITE#", "#LIGHT_GREEN#* 你升级了转化之盒，现在它会在转化之前自动把金属物品变成宝石了。#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have unlocked the hall of reflections.#WHITE#", "#LIGHT_GREEN#* 你解锁了反射之间。#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have upgraded your rod of recall to transport you to the fortress.#WHITE#", "#LIGHT_GREEN#* 你升级了回归之杖，现在可以用它传送到堡垒。#WHITE#", "_t")
-t("#RED#* You have forced a recall while in an exploratory farportal zone. The farportal was rendered unusable in the process.#WHITE#", "#RED#* 你在探索用远行传送门区域内强制启动了回归之杖，导致这座远行传送门彻底无法使用。#WHITE#", "_t")
-t("#LIGHT_GREEN#* You have entered the exploratory farportal room and defeated the horror lurking there. You can now use the farportal.#WHITE#", "#LIGHT_GREEN#* 你进入了探索用远行传送门所在的房间，并消灭了潜伏其中的恐魔。现在你可以使用这座远行传送门了。#WHITE#", "_t")
+t("#RED#* You have forced a recall while in an exploratory farportal zone. The farportal was rendered unusable in the process.#WHITE#", "#RED#* 你在探索远行传送门区域内强制启动了回归之杖，导致这座远行传送门彻底无法使用。#WHITE#", "_t")
+t("#LIGHT_GREEN#* You have entered the exploratory farportal room and defeated the horror lurking there. You can now use the farportal.#WHITE#", "#LIGHT_GREEN#* 你进入了探索远行传送门所在的房间，并消灭了潜伏其中的恐魔。现在你可以使用这座远行传送门了。#WHITE#", "_t")
 t("#SLATE#* The fortress shadow has asked that you find an Ancient Storm Sapphire, along with at least 250 energy, to re-enable the fortress flight systems.#WHITE#", "#SLATE#* 堡垒之影需要你找到远古风暴蓝宝石，并准备至少 250 点能量，才能重启堡垒飞行系统。#WHITE#", "_t")
 t("\nThe fortress's current energy level is: #LIGHT_GREEN#%d#WHITE#.", "\n堡垒当前能量：#LIGHT_GREEN#%d#WHITE#。", "tformat")
 t([[Master, you have sent enough energy to activate the exploratory farportal.
-However, there seems to be a disturbance in that room. Please return as soon as possible.]], [[主人，你已经注入了足够启动探索用远行传送门的能量。
+However, there seems to be a disturbance in that room. Please return as soon as possible.]], [[主人，你已经注入了足够启动探索远行传送门的能量。
 然而，那个房间里似乎有些异动。请尽快回来。]], "_t")
 t("#VIOLET#Your rod of recall glows brightly for a moment.", "#VIOLET#你的回归之杖短暂地闪耀起来。", "log")
 t("The fortress is not found!", "找不到堡垒！", "log")
@@ -12735,7 +12738,7 @@ t("A portal opens to the flooded cave.", "一道通往被淹没洞穴的传送�
 ------------------------------------------------
 section "mod-tome/data/quests/temporal-rift.lua"
 
-t("Back and Back and Back to the Future", "回到、回到、回到未来", "_t")
+t("Back and Back and Back to the Future", "一再回到未来", "_t")
 t([[After passing through some kind of time anomaly you met a temporal warden who told you to destroy the abominations of this alternate timeline.
 ]], [[穿过某种时间异常后，你碰到了一个时空守卫，他告诉你去摧毁另一条时间线里的怪物。
 ]], "_t")
@@ -13442,7 +13445,7 @@ t("Manipulate raw energy by addition or subtraction.", "通过增加或减少来
 t("Weave the threads of fate.", "编织命运之丝。", "_t")
 t("Weave the threads of spacetime.", "编织时空线。", "_t")
 t("Manifold", "多重效应", "talent type")
-t("Age Manipulation", "年龄操纵", "talent type")
+t("Age Manipulation", "岁月操纵", "talent type")
 t("Manipulate the age of creatures you encounter.", "操纵你所遇生物的年龄。", "_t")
 t("paradox", "紊乱", "talent type")
 t("Spacetime anomalies that can randomly occur when paradox is to high.", "紊乱值过高时可能随机发生的时空异常。", "_t")
@@ -13931,8 +13934,8 @@ t([[Your hounds can now survive for up to %d turns after their hit points are re
 		Command Blink will now regenerate your hounds for %d life per turn and increase their global speed by %d%% for five turns.  Hounds below 1 life when this effect occurs will have the bonuses doubled.
 		When you learn this talent, your hounds gain %d%% stun, blind, confusion, and pin resistance.
 		The regeneration scales with your Spellpower.]], [[你的猎犬现在在生命值降至 1 以下后还能生存至多 %d 回合，免疫所有伤害但造成的伤害减少 50%%。
-		闪烁命令将能让猎犬每回合回复 %d 生命并整体速度提升 %d%%， 持续 5 回合。生命 1 以下的猎犬将加倍该效果。
-		当你学会该技能后，你的猎犬获得 %d%% 震慑致盲混乱定身免疫。
+		闪烁命令可使猎犬每回合回复 %d 点生命，并为其提供 %d%% 的整体速度加成，持续 5 回合。生命值低于 1 的猎犬会获得双倍加成。
+		当你学会该技能后，你的猎犬获得 %d%% 的震慑、致盲、混乱和定身免疫。
 		生命回复受法术强度加成。]], "tformat")
 t("You must have temporal hounds to use this talent.", "你必须拥有时空猎犬来使用该技能。", "logPlayer")
 t([[Command your Temporal Hounds to breathe time, dealing %0.2f temporal damage and reducing the three highest stats of all targets in a radius %d cone.
@@ -14097,7 +14100,7 @@ t("Become one with rot and decay.", "与腐烂和衰败融为一体。", "_t")
 ------------------------------------------------
 section "mod-tome/data/talents/corruptions/curses.lua"
 
-t("Curse of Defenselessness", "无防备诅咒", "talent name")
+t("Curse of Defenselessness", "失防诅咒", "talent name")
 t([[Curses your target, decreasing all damage it does by %d%% for 10 turns.
 		The effects will improve with your Spellpower.]], [[诅咒目标，使其造成的所有伤害减少 %d%%， 持续 10 回合。
 		效果受法术强度加成。]], "tformat")
@@ -14519,7 +14522,7 @@ The chance to further disable the target increases with your Accuracy.]], [[你�
 t([[Throw a cloud of blinding dust in a radius %d cone. Enemies within will be blinded, as well as having their accuracy reduced by %d and movement speed decreased by %d%% for %d turns.
 		The chance to inflict these effects increase with your Accuracy.]], [[撒出致盲粉，致盲前方 %d 格锥形范围内的敌人。受影响的敌人命中减少 %d， 移动速度减少 %d%%， 持续 %d 回合。
 		效果成功率受命中加成。]], "tformat")
-t("Twist the Knife", "伤口拧刀", "talent name")
+t("Twist the Knife", "绞刃", "talent name")
 t("#CRIMSON#%s's %s was extended!#LAST#", "#CRIMSON#%s的%s被延长了！#LAST#", "logSeen")
 t("#CRIMSON#%s's %s was stripped!#LAST#", "#CRIMSON#%s的%s被解除了！#LAST#", "logSeen")
 t("#CRIMSON#%s's %s was disrupted!#LAST#", "#CRIMSON#%s的%s被干扰了！#LAST#", "logSeen")
@@ -15678,7 +15681,7 @@ t([[Merge your target (within range %d) with one of your stone vines that has se
 ------------------------------------------------
 section "mod-tome/data/talents/gifts/eyals-fury.lua"
 
-t("Reclaim", "自然回收", "talent name")
+t("Reclaim", "归于自然", "talent name")
 t([[You focus the inexorable pull of nature against a single creature, eroding it and allowing it to be reclaimed by the cycle of life.
 		This deals %0.1f Nature and %0.1f Acid damage to the target, and is particularly devastating against undead and constructs, dealing %d%% more damage to them.
 		The damage increases with your Mindpower.]], [[你将自然无情的力量集中于某个目标上，腐蚀他并让他重归生命轮回。
@@ -15786,7 +15789,8 @@ t("Take on the defining aspects of a Storm Drake.", "获得雷龙的标志性特
 t("Take on the defining aspects of a Venom Drake.", "获得毒龙的标志性特质。", "_t")
 t("Take on the aspects of aged and powerful dragons.", "继承远古真龙的力量使你能使用强大的龙族技能。", "_t")
 t("Learn to channel your mental power through mindstars, forming powerful psionic blades.", "学会将你的精神能量灌注于灵晶中，产生心灵利刃。", "_t")
-t("Cover the floor with natural mucus.", "用自然粘液覆盖地面。", "_t")
+t("mucus", "黏液", "talent type")
+t("Cover the floor with natural mucus.", "用自然黏液覆盖地面。", "_t")
 t("Your body and internal organs are becoming more ooze-like in nature, allowing you to spawn more of you.", "你的身体和内脏正变得越来越像软泥怪，使你能够分裂出更多的自己。", "_t")
 t("You learn to control moss, making it grow at will to help you on the battlefield.", "你学会控制苔藓生长，帮助战斗。", "_t")
 t("You channel ooze through your psiblades.", "你向心灵利刃里灌注软泥能量。", "_t")
@@ -15884,9 +15888,9 @@ t([[Both of you swap place in an instant, creatures attacking one will target th
 		Damage and healing increase with Mindpower.]], [[你和分裂体相互交换位置，误导敌人，使敌人的目标锁定为另一个分身。
 		当你和分裂体交换位置时，双方会短暂融合，使你的自然和酸性伤害增加 %d%%， 持续6回合，同时治疗你 %d 点生命值。
 		伤害和治疗量受精神强度加成。]], "tformat")
-t("Indiscernible Anatomyblabla", "难以辨认的解剖结构", "talent name")
+t("Indiscernible Anatomyblabla", "无定形躯体", "talent name")
 t([[Your body's internal organs are melted together, making it much harder to suffer critical hits.
-		All direct critical hits (physical, mental, spells) against you have a %d%% chance to instead do their normal damage.]], [[你身体的内部器官融化在一起，使你更难遭受暴击。
+		All direct critical hits (physical, mental, spells) against you have a %d%% chance to instead do their normal damage.]], [[你体内的器官融合在一起，削弱了暴击对你的伤害。
 		所有对你产生的直接暴击（物理、精神、法术）的额外暴击伤害都会减少 %d%%。]], "tformat")
 
 ------------------------------------------------
@@ -15968,48 +15972,53 @@ t([[Instantly grow a moss circle of radius %d at your feet.
 ------------------------------------------------
 section "mod-tome/data/talents/gifts/mucus.lua"
 
+t("Mucus", "黏液", "talent name")
 t([[For %d turns, you lay down mucus where you walk or stand.
 		The mucus is placed automatically every turn and lasts %d turns.
 		At talent level 4 or greater, the mucus will expand to a radius 1 area from where it is placed.
 		Your mucus will poison all foes crossing it, dealing %0.1f nature damage every turn for 5 turns (stacking).
 		In addition, each turn, you will restore %0.1f Equilibrium while in your own mucus, and other friendly creatures in your mucus will restore 1 Equilibrium both for you and for themselves.
-		The Poison damage and Equilibrium regeneration increase with your Mindpower, and laying down more mucus in the same spot will intensify its effects and refresh its duration.]], [[你开始在你经过或站立的地方滴落粘液，持续 %d 回合。
-		粘液每回合自动放置，持续 %d 回合。
-		技能等级达到 4 级或以上时，粘液会从放置位置扩展到半径 1 的范围。
-		粘液会使所有经过的敌人中毒，每回合造成 %0.1f 自然伤害，持续 5 回合（可叠加）。
-		站在自己的粘液上时，你每回合降低 %0.1f 点失衡值；每个处在你粘液中的其他友方单位，每回合都会为你和其自身各降低 1 点失衡值。
-		毒素伤害和失衡值降低量受精神强度加成；在同一位置铺设更多粘液会强化其效果，并刷新持续时间。]], "tformat")
+		The Poison damage and Equilibrium regeneration increase with your Mindpower, and laying down more mucus in the same spot will intensify its effects and refresh its duration.]], [[你开始在你经过或站立的地方滴落黏液，持续 %d 回合。
+		黏液每回合自动放置，持续 %d 回合。
+		技能等级达到 4 级或以上时，黏液会从放置位置扩展到半径 1 的范围。
+		黏液会使所有经过的敌人中毒，每回合造成 %0.1f 自然伤害，持续 5 回合（可叠加）。
+		站在自己的黏液上时，你每回合降低 %0.1f 点失衡值；每个处在你黏液中的其他友方单位，每回合都会为你和其自身各降低 1 点失衡值。
+		毒素伤害和失衡值降低量受精神强度加成；在同一位置铺设更多黏液会强化其效果，并刷新持续时间。]], "tformat")
 t([[Calling upon nature, you cause the ground to erupt in an radius %d acidic explosion, dealing %0.1f acid damage to all creatures and creating mucus in the area.
 		Any Mucus Oozes you have active will, if in line of sight, instantly spit slime (at reduced power) at one of the targets hit by the splash.
-		The damage increases with your Mindpower.]], [[你召唤大自然的力量，引发半径 %d 格的酸液爆炸，对所有目标造成 %0.1f 酸性伤害，并在区域内制造粘液。
-		你现有的粘液软泥怪若在视线内，会立即以较低威力向一个被酸液飞溅命中的目标喷吐粘液。
+		The damage increases with your Mindpower.]], [[你召唤大自然的力量，引发半径 %d 格的酸液爆炸，对所有目标造成 %0.1f 酸性伤害，并在区域内制造黏液。
+		你现有的黏液软泥怪若在视线内，会立即以较低威力向一个被酸液飞溅命中的目标喷吐黏液。
 		伤害受精神强度加成。]], "tformat")
 t([[Spits a beam of slime doing %0.2f slime damage.
 		The damage will increase with mindpower.]], [[喷射一道射线造成 %0.2f 史莱姆伤害。
 		伤害受精神强度加成。]], "tformat")
-t("It's made from mucus and it's oozing.", "它由粘液构成，还在不断往外渗。", "_t")
+t("Living Mucus", "黏液伙伴", "talent name")
+t("%s's mucus ooze", "%s的黏液软泥怪", "tformat")
+t("It's made from mucus and it's oozing.", "它由黏液构成，还在不断往外渗。", "_t")
 t([[Your mucus is brought to near sentience.
 		Each turn, there is a %d%% chance that a random spot of your mucus will spawn a Mucus Ooze.
 		Mucus Oozes last %d turns and will attack any of your foes by spitting slime at them.
 		You may have up to %d Mucus Oozes active at any time (based on your Cunning).
 		Any time you deal a mental critical, the remaining time on all of your Mucus Oozes will increase by 2.
-		The spawn chance increases with your Mindpower.]], [[你的粘液有了自己的感知。
-		每回合有 %d%% 几率，随机一个滴有你的粘液的格子会产生一只粘液软泥怪。
-		粘液软泥怪会存在 %d 回合，会向你的任何敌人释放史莱姆喷吐。
-		同时场上最多可存在 %d 只粘液软泥怪（基于你的灵巧值）。
-		每当你造成一次精神暴击，你的所有粘液软泥怪的存在时间会延长 2 回合。
+		The spawn chance increases with your Mindpower.]], [[你的黏液有了自己的感知。
+		每回合有 %d%% 几率，随机一个滴有你的黏液的格子会产生一只黏液软泥怪。
+		黏液软泥怪会存在 %d 回合，会向你的任何敌人释放史莱姆喷吐。
+		同时场上最多可存在 %d 只黏液软泥怪（基于你的灵巧值）。
+		每当你造成一次精神暴击，你的所有黏液软泥怪的存在时间会延长 2 回合。
 		生成概率受精神强度加成。]], "tformat")
+t("Oozewalk", "黏液探戈", "talent name")
+t("You can only Oozewalk from one area of mucus to another.", "你只能从黏液传送到另一处黏液。", "logPlayer")
 t([[You temporarily merge with your mucus, cleansing yourself of %d physical or magical detrimental effects.
 		You can then reemerge on any tile within sight and range that is also covered by mucus.
-		This is quick, performed in only %d%% of the normal time, but you must be in contact with your mucus.]], [[你暂时性的和粘液融为一体，净化你身上 %d 物理或魔法负面效果。
-		然后，你可以闪现到视野且射程内任何有粘液覆盖的区域。
-		此技能使用速度很快，只消耗一般技能使用时间的 %d%%， 但只有当你站在粘液区时才能使用。]], "tformat")
+		This is quick, performed in only %d%% of the normal time, but you must be in contact with your mucus.]], [[你暂时与自己的黏液融为一体，清除身上 %d 个物理或魔法负面效果。
+		然后，你可以闪现到能看到、在射程内且被黏液覆盖的格子。
+		你必须站在自己的黏液上才能使用，行动耗时仅为通常的 %d%%。]], "tformat")
 
 ------------------------------------------------
 section "mod-tome/data/talents/gifts/ooze.lua"
 
 t("bloated ooze", "浮肿软泥怪", "_t")
-t("It's made from your own flesh and it's oozing.", "它由你自己的血肉构成，还在不断渗出粘液。", "_t")
+t("It's made from your own flesh and it's oozing.", "它由你自己的血肉构成，还在不断渗出黏液。", "_t")
 t([[In addition, you restore %0.1f Equilibrium per turn while this talent is active.
 		]], [[同时，当这个技能开启时，每回合降低 %0.1f 点失衡值。
 		]], "tformat")
@@ -16041,7 +16050,7 @@ t([[Instantly call all of your bloated oozes to your aid.
 		如果当前软泥怪数量低于“有丝分裂”技能允许的上限，最多会生成 %d 只，每只拥有 %d 点生命（相当于“有丝分裂”所允许最大生命值的 %d%%）。
 		每只软泥怪会移动到视野内某个随机敌人附近（每个目标最多一只），并吸引其注意。
 		随后，你会通过软泥怪对其目标发动一次近战攻击，造成 %d%% 武器伤害（转化为酸性伤害）。]], "tformat")
-t("Indiscernible Anatomy", "难以辨认的解剖结构", "talent name")
+t("Indiscernible Anatomy", "无定形躯体", "talent name")
 t([[Your body's internal organs are indistinct, disguising your vital areas.
 		You have a %d%% chance to shrug off all direct critical hits (physical, mental, spell).
 		In addition you gain %d%% resistance to disease, poison, wounds and blindness.]], [[你体内的器官模糊难辨，掩盖了你的要害部位。
@@ -16068,7 +16077,10 @@ t([[You use your psiblades to fire a small worm at a foe.
 		当攻击击中时，它会进入目标大脑，并在那里待 6 回合，干扰对方使用技能的能力。
 		每次对方使用技能时，有 %d%% 概率 %d 个技能被打入 %d 个回合的冷却。
 		概率受精神强度加成。]], "tformat")
-t("Unstoppable Nature", "势不可挡的自然", "talent name")
+t("Unstoppable Nature", "自然无阻", "talent name")
+t([[Surround yourself with natural forces, ignoring %d%% nature resistance of your targets.
+		In addition, any time you deal damage with a wild gift there is a %d%% chance that one of your mucus oozes will spit at the target as a free action.]], [[你的周围充满了自然力量，忽略目标 %d%% 的自然伤害抗性。
+		同时，每次你使用自然力量造成伤害时，有 %d%% 概率你的一个黏液软泥怪会向目标释放喷吐，这个攻击不消耗时间。]], "tformat")
 
 ------------------------------------------------
 section "mod-tome/data/talents/gifts/sand-drake.lua"
@@ -16129,8 +16141,8 @@ section "mod-tome/data/talents/gifts/slime.lua"
 t([[Spit slime at your target doing %0.1f nature damage and slowing it down by 30%% for 3 turns.
 		The slime can bounce from foe to foe, hitting up to a total of %d target(s).
 		Additional targets must be within 6 tiles of each other and the slime loses %0.1f%% damage per bounce.
-		The damage will increase with your Mindpower]], [[向目标喷吐粘液，造成 %0.1f 自然伤害，并使其减速 30%%，持续 3 回合。
-		粘液会在敌人之间弹射，最多命中总计 %d 个目标。
+		The damage will increase with your Mindpower]], [[向目标喷吐黏液，造成 %0.1f 自然伤害，并使其减速 30%%，持续 3 回合。
+		黏液会在敌人之间弹射，最多命中总计 %d 个目标。
 		后续目标彼此之间必须相距不超过 6 格，每次弹射都会损失 %0.1f%% 伤害。
 		伤害随精神强度提高。]], "tformat")
 t([[Releases poisonous spores at an area of radius %d, infecting the foes inside with a random poison doing %0.1f Nature damage over 10 turns.
@@ -16359,8 +16371,8 @@ t([[Summon a Fire Drake for %d turns to burn and crush your foes to death. Fire 
 ------------------------------------------------
 section "mod-tome/data/talents/gifts/summon-melee.lua"
 
-t("@source@ oozes over the ground!!", "@source@在地上散布粘液！！", "_t")
-t("Ooze over the floor, spreading caustic jelly in a radius of 1 lasting %d turns and dealing %d nature damage per turn to hostile creatures caught within.", "在 1 格范围内的地板上散布腐蚀性的粘液，持续 %d 回合，每回合对范围内所有敌对生物造成 %d 自然伤害。", "tformat")
+t("@source@ oozes over the ground!!", "@source@在地上散布黏液！！", "_t")
+t("Ooze over the floor, spreading caustic jelly in a radius of 1 lasting %d turns and dealing %d nature damage per turn to hostile creatures caught within.", "在 1 格范围内的地板上散布腐蚀性的黏液，持续 %d 回合，每回合对范围内所有敌对生物造成 %d 自然伤害。", "tformat")
 t("Mitotic Split", "受创裂变", "talent name")
 t("%d%% chance to split upon taking a single hit dealing at least %d%% of your maximum life.", "有 %d%% 的几率在受到至少相当于最大生命值 %d%% 的单次伤害时分裂。", "tformat")
 t("War Hound", "召唤：战争猎犬", "talent name")
@@ -16491,7 +16503,7 @@ t([[Bites the target for %d%% weapon damage, potentially causing it to bleed for
 		The frenzy will increase global speed by %d%%, physical crit chance by %d%%, and prevent death until -%d%% life.]], [[咬伤目标，造成 %d%% 武器伤害，可能让目标进入流血状态，在五回合内造成 %d%% 武器伤害。
 		如果咬中且目标未免疫流血，吞噬者就会进入狂热状态 %d 回合（也会让周围的其他吞噬者进入狂热状态）。
 		狂热状态会增加整体速度 %d%%， 物理暴击率 %d%%， 并使其在生命值降至 -%d%% 时才会死亡。]], "tformat")
-t("Abyssal Shroud", "深渊裹幕", "talent name")
+t("Abyssal Shroud", "深渊帷幕", "talent name")
 t("Creates a shroud of darkness over a radius 3 area that lasts %d turns.  The shroud causes %0.2f darkness damage each turn, reduces light radius by %d, and darkness resistance by %d%% of those within.", "在半径 3 格区域制造一片持续 %d 回合的暗影帷幕。帷幕每回合造成 %0.2f 点暗影伤害，使区域内生物的光照范围降低 %d、 暗影抗性降低 %d%%。", "tformat")
 t("@Source@ shows @Target@ the madness of the void.", "@Source@向@Target@展示了虚空的疯狂。", "_t")
 t("Shows the target the madness of the void.  Each turn for 6 turns the target must make a mental save or suffer %0.2f mind damage as well as resource damage (based off the mind damage and nature of the resource).", "向目标展示虚空的疯狂。在接下来的 6 回合中，目标每回合都要进行一次精神豁免：失败则受到 %0.2f 点精神伤害，成功则伤害减半；同时按实际受到的精神伤害损失一定资源值，损失量取决于资源类型。", "tformat")
@@ -16702,7 +16714,7 @@ t([[Not the Master himself, nor all the orcs in fallen Reknor, nor even the terr
 t([[Use the onboard short-range teleport of the Fortress to beam down to the surface.
 	Requires being in flight above the ground of a planet.]], [[使用堡垒自带的短程传送装置回到地面。
 	需要在某个星球的空中飞行。]], "_t")
-t("Fire a blast of energy", "发射能量冲击", "talent name")
+t("Fire a blast of energy", "能量轰击", "talent name")
 t([[Use 10 Fortress energy to send a powerful blast to the ground, directly below the Fortress, heavily damaging any creatures caught inside.
 	Requires being in flight above the ground of a planet.]], [[消耗 10 点堡垒能量，向堡垒正下方的地面发出一道强力冲击，重创被波及的任何生物。
 	需要在某个星球的空中飞行。]], "_t")
@@ -16862,7 +16874,7 @@ t([[Grapples the target and inflicts %0.2f physical damage. If the target is alr
 		抓取效果取决于你已有的抓取技能，伤害受物理强度加成。]], "tformat")
 t("Each time one of your foes bites the dust, you feel a surge of power, increasing your strength by 2 (stacking up to a maximum of %d) for %d turns.", "每当你让一个敌人扑街，你会感到一股力量涌起，增加你 2 点力量，上限 %d， 持续 %d 回合。", "tformat")
 t("Designate a target as a martyr for 10 turns. When the martyr deals damage, it also damages itself for %d%% of the damage dealt.", "将目标标记为殉难者，持续10回合。当殉难者造成伤害时，自身也会受到相当于该伤害 %d%% 的伤害。", "tformat")
-t("Overpower", "强力压倒", "talent name")
+t("Overpower", "强力压制", "talent name")
 t([[Hits the target with your weapon doing %d%% damage and two shield strikes doing %d%% damage each, trying to overpower your target.
 		If the last attack hits, the target is knocked back 4 grids. The chance for knockback increases with your Accuracy.]], [[用武器攻击目标，造成 %d%% 武器伤害，再用盾牌攻击两次，每次造成 %d%% 伤害，试图压倒目标。
 		若最后一次攻击命中，目标会被击退 4 格。击退概率受命中加成。]], "tformat")
@@ -16893,9 +16905,10 @@ t([[Reduces the duration of all poisons on the target by 50%%, but increases the
 		The effect increases with your Cunning.]], [[将目标身上所有毒素的持续时间缩短 50%%，但使其伤害变为原来的 %d%%。
 		效果受你的灵巧值加成。]], "tformat")
 t("Deadly Strikes", "致命破击", "talent name")
+t("Sticky Smoke", "黏性烟雾", "talent name")
 t([[Throws a vial of sticky smoke that explodes in radius %d on your foes, reducing their vision range by %d for 5 turns.
 		Creatures affected by smoke bomb can never prevent you from stealthing, even if their proximity would normally forbid it.
-		Use of this will not break stealth.]], [[向你的敌人投掷一小瓶在半径 %d 格范围内爆炸的粘性烟雾，使他们的视野范围减少 %d， 持续5回合。
+		Use of this will not break stealth.]], [[你向敌人投掷一小瓶黏性烟雾，烟雾在半径 %d 格内爆开，使敌人的视野范围减少 %d 格，效果持续 5 回合。
 		受烟雾弹影响的生物永远不会阻止你潜行，即使通常情况下接近它们会导致无法潜行。
 		使用这个技能不会打破潜行。]], "tformat")
 t([[Using a series of tricks and maneuvers, you switch places with your target.
@@ -17046,7 +17059,7 @@ t([[Highers were originally created during the Age of Allure by the human Concla
 		Also, when you cast a spell dealing damage, you gain a 20%% bonus to the damage type for 5 turns. (This effect has a cooldown.)]], [[高等人类们最初是在厄流纪由孔克雷夫创造的。他们天生具有魔法天赋。
 		提高 %d 点法术豁免和 %d%% 奥术抗性。
 		每次释放伤害法术时，5 回合内该伤害类型获得 20%% 伤害加成。（该效果有冷却时间。）]], "tformat")
-t("Highborn's Bloom", "高等人类之绽放", "talent name")
+t("Highborn's Bloom", "高裔绽放", "talent name")
 t([[Activate some of your inner magic, using it to power your abilities.  For the next %d turns all active talents will be used without resource cost.
 		Your resources must still be high enough to initially power the talent and failure rates (etc.) still apply.
 		]], [[激活你的一部分内在魔力，用它来驱动你的能力。在接下来 %d 回合中，所有主动技能的使用都不消耗资源。
@@ -17054,7 +17067,7 @@ t([[Activate some of your inner magic, using it to power your abilities.  For th
 		]], "tformat")
 t([[Call upon the grace of the Eternals to increase your global speed by %d%% for 5 turns.
 		The speed bonus will increase with your Dexterity or Magic (whichever is higher).]], [[召唤不朽的恩赐之力来增加你 %d%% 的整体速度，持续 5 回合。
-		受敏捷和魔力中较高一项影响，速度会有额外的提升。]], "tformat")
+		速度加成受敏捷和魔力中较高一项影响。]], "tformat")
 t([[Reality bends slightly in the presence of a Shaloren due to their inherent magical nature.
 		Increases critical chance by %d%% and critical strike power by %d%%.]], [[永恒精灵与生俱来的魔法本性，使其身边的现实发生轻微的扭曲。
 		提高 %d%% 的暴击概率和 %d%% 暴击伤害。]], "tformat")
@@ -17322,6 +17335,7 @@ t([[Detect the mental activity of creatures in a radius of %d for %d turns.
 		The defense scales with you Mindpower and the range with your Willpower.]], [[感知半径 %d 范围内生物的精神活动，持续 %d 回合。
 		这会揭示它们的位置，并使你的闪避提高 %d 点。
 		闪避受精神强度加成，范围受意志加成。]], "tformat")
+t("Static Net", "静电网", "talent name")
 t([[Cast a net of static electricity in a radius of %d for %d turns.
 		Enemies standing in the net will take %0.1f Lightning damage and be slowed by %d%%.
 		When you move through the net, a static charge will accumulate on your weapon which will add %0.1f additional Lightning damage to your next attack for each turn you spend within its area.
@@ -17343,7 +17357,7 @@ t([[Unleash your subconscious on the world around you.  While active, you fire u
 		This effect is a psionic channel, increasing the range of Mind Sear, Psychic Lobotomy, and Sunder Mind to 10 but will break if you move.
 		The damage will scale with your Mindpower.]], [[将你的潜意识释放到周围的世界。当此技能激活时，每回合你最多射出 %d 枚心灵飞弹（每个敌方目标一枚），造成 %0.2f 精神伤害。每枚飞弹消耗 5 点反馈值。
 		当获得的反馈值超出最大值时，每超出 %d 点反馈值可能产生 1 枚额外飞弹；这些额外飞弹会再分配给敌方目标，每个目标至多 1 枚，且每回合总数不超过 %d 枚。
-		此效果是一种灵能通道，可将心灵灼烧、心灵脑叶切除和碾碎心灵的射程提升至 10，但你一旦移动便会中断。
+		此效果是一种灵能通道，可将心灵灼烧、心智切除和碾碎心灵的射程提升至 10，但你一旦移动便会中断。
 		受精神强度影响，伤害按比例加成。]], "tformat")
 t("Feedback Loop", "反馈循环", "talent name")
 t([[Activate to invert your Feedback decay for %d turns.  This effect can be a critical hit, increasing the duration even further.
@@ -17890,8 +17904,8 @@ t("Mind Sear", "心灵灼烧", "talent name")
 t([[Sends a telepathic attack, trying to destroy the brains of any target in the beam, doing %0.2f mind damage.
 		The damage will increase with your Mindpower.]], [[向前方发出一道心灵光束，摧毁范围内所有目标的神经系统，造成 %0.2f 精神伤害。
 		伤害受精神强度加成。]], "tformat")
-t("Psychic Lobotomy", "心灵脑叶切除", "talent name")
-t("%s resists the lobotomy!", "%s抵抗了脑叶切除！", "logSeen")
+t("Psychic Lobotomy", "心智切除", "talent name")
+t("%s resists the lobotomy!", "%s抵抗了心智切除！", "logSeen")
 t([[Inflicts %0.2f mind damage and cripples the target's higher mental functions, reducing cunning by %d and confusing (%d%% power) the target for %d turns.
 		The damage, cunning penalty, and confusion power will scale with your Mindpower.]], [[造成 %0.2f 精神伤害，并严重损害目标的高级心智功能，降低 %d 灵巧并混乱目标 （%d%% 强度），持续 %d 回合。
 		受精神强度影响，伤害、灵巧降幅和混乱强度按比例加成。]], "tformat")
@@ -18060,7 +18074,7 @@ t([[Activate to purge negative status effects (100%% chance for the first effect
 		Only one trance may be active at a time.]], [[激活以清除负面状态（第一个状态 100%% 清除，此后每清除一个，几率再降低 %d%%）。 当此技能激活时，你的所有豁免值增加 %d。
 		受精神强度影响，净化几率和豁免增益按比例加成。
 		同一时间只能维持一种入定。]], "tformat")
-t("Trance of Well-Being", "康健入定", "talent name")
+t("Trance of Well-Being", "调息入定", "talent name")
 t([[Activate to heal yourself for %0.2f life.  While this talent is sustained your healing modifier will be increased by %d%% and your life regen by %0.2f.
 		The effects will scale with your mindpower.
 		Only one trance may be active at a time.]], [[激活以治疗你 %0.2f 生命值。当此技能激活时，你的治疗量会增加 %d%%， 同时你的生命回复会提高 %0.2f 点。
@@ -20096,7 +20110,7 @@ Incendiary - Fire a shot that deals %d%% weapon damage as fire and covers target
 Venomous - Fire a shot that deals %d%% weapon damage as nature and explodes into a radius %d cloud of crippling poison for %d turns, dealing %0.2f nature damage each turn and giving affected targets a %d%% chance to fail talent usage.
 Piercing - Fire a shot that explodes into a radius %d burst of shredding shrapnel, dealing %d%% weapon damage as physical and removing %d beneficial physical effects or sustains.
 The poison damage dealt increases with your Physical Power, and status chance increases with your Accuracy.]], [[根据当前装填的弹药进行一次特殊的射击：
-燃烧弹- %d%% 火焰武器伤害。在半径 %d 格范围内用粘稠的沥青包裹目标 %d 回合，减少 %d%% 整体速度并降低其火焰抗性 %d%%。
+燃烧弹- %d%% 火焰武器伤害。在半径 %d 格范围内用黏性沥青包裹目标 %d 回合，减少 %d%% 整体速度并降低其火焰抗性 %d%%。
 剧毒弹- %d%% 自然武器伤害。爆炸会形成半径 %d 的致残毒气云，持续 %d 回合，每回合造成 %0.2f 自然伤害并使目标使用技能有 %d%% 几率失败。
 穿甲弹- 在半径 %d 格范围内爆炸，造成 %d%% 物理武器伤害，并移除 %d 个有益的物理效果或持续技能。
 毒素伤害受物理强度加成，状态触发几率受命中加成。]], "tformat")
@@ -20723,7 +20737,7 @@ t([[You infuse blighted energies into all of your summons, granting them Bone Sh
 		你的自然召唤和死灵随从将会得到特殊的腐化技能（等级 3），其他的召唤物将会获得 10%% 枯萎伤害转换，并获得剧毒瘟疫（等级 3）。
 		#GREEN#自然召唤：#LAST#
 		- 战争猎犬：啃噬
-		- 果冻怪：无防备诅咒
+		- 果冻怪：失防诅咒
 		- 米诺陶：毁伤
 		- 岩石傀儡：酸性血液
 		- 喷火里奇：生命分流
@@ -20963,7 +20977,7 @@ t("Ghoulish Leap", "食尸鬼跳跃", "talent name")
 t([[Leap toward your target.
 		When you land your global speed is increased by %d%% for 4 turns.]], [[跳向你的目标。
 		落地后你的整体速度增加 %d%%， 持续 4 回合。]], "tformat")
-t("Retch", "腐秽呕吐", "talent name")
+t("Retch", "腐秽喷吐", "talent name")
 t("%s #YELLOW_GREEN#VOMITS#LAST# on the ground!", "%s在地上#YELLOW_GREEN#呕吐#LAST#！", "logSeen")
 t([[Vomit on the ground around you, healing any undead in the area and damaging anyone else.
 		Lasts %d turns and deals %d blight damage or heals %d life.
@@ -23579,7 +23593,7 @@ Race features:#YELLOW#
 - 流血免疫
 - 震慑抵抗
 - 恐惧免疫
-- 特殊的食尸鬼技能：食尸鬼跳跃、啃噬和腐秽呕吐#WHITE#
+- 特殊的食尸鬼技能：食尸鬼跳跃、啃噬和腐秽喷吐#WHITE#
 ]], "_t")
 
 ------------------------------------------------
@@ -23682,7 +23696,7 @@ The higher it gets the more off-balance they are with it. A high Equilibrium mak
 - 远距离的自然与酸性攻击
 - 天生反魔
 - 短暂召唤各种软泥怪到你身边
-- 使用软泥、史莱姆、粘液和苔藓来对抗自然的敌人#WHITE#
+- 使用软泥、史莱姆、黏液和苔藓来对抗自然的敌人#WHITE#
 
 所有野性系职业使用自然失衡值作为其能量，它代表着他们与自然之间的联系。
 失衡值越高，他们与自然越不平衡。失衡值过高可能导致能力使用失败并损失一个回合。
@@ -23825,8 +23839,8 @@ t("Antimagic Bush", "反魔灌木", "floorEffect desc")
 t("The target is near an antimagic bush, granting +20%% nature damage, +20%% nature resistance penetration and -%d spellpower.", "目标靠近反魔灌木，增加 20%% 自然伤害，20%% 自然抗性穿透。同时 -%d 法术强度。", "tformat")
 t("The target is in a zone of necrotic air, granting -40% healing mod. Undead creatures also get +15% to all resistances.", "目标位于死灵瘴气中，受到的治疗效果降低 40%。不死生物还会获得 15% 所有伤害抗性。", "_t")
 t("The target is in a whistling vortex, granting +%d ranged defense, -%d ranged accuracy and incoming projectiles are 30%% slower.", "目标处于尖啸漩涡中，获得 +%d 远程闪避、-%d 远程命中，向其飞来的抛射物速度降低 30%%。", "tformat")
-t("Slimey Pool", "史莱姆池", "floorEffect desc")
-t("The target is walking on slime. Decreasing movement speed by 20% and dealing 20 slime damage to any creatures attacking it.", "目标行走在史莱姆上。减少 20% 移动速度并对任何近战命中它的生物造成 20 点史莱姆伤害。", "_t")
+t("Slimey Pool", "黏液池", "floorEffect desc")
+t("The target is walking on slime. Decreasing movement speed by 20% and dealing 20 slime damage to any creatures attacking it.", "目标行走在黏液上。减少 20% 移动速度并对任何近战命中它的生物造成 20 点史莱姆伤害。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/timed_effects/magical.lua"
@@ -23875,7 +23889,7 @@ t("You have expended the power of your Radiance temporarily reducing its radius 
 t("The target is cursed, reducing all resistances by %d%%.", "目标被诅咒，全体伤害抗性降低 %d%%。", "tformat")
 t("#Target# is no longer cursed.", "#Target#不再被诅咒。", "_t")
 t("The target is cursed, reducing all damage done by %d%%.", "目标被诅咒，造成的所有伤害降低 %d%%。", "tformat")
-t("Curse of Defenselessness", "无防备诅咒", "_t")
+t("Curse of Defenselessness", "失防诅咒", "_t")
 t("The target is cursed, reducing defence and all saves by %d.", "目标被诅咒，降低闪避和所有豁免 %d。", "tformat")
 t("The target is cursed, force all foes in a radius of 5 to attack it.", "目标受到诅咒，迫使半径 5 格内的所有敌人攻击它。", "_t")
 t("Corrupting Strike", "腐化打击", "_t")
@@ -23934,12 +23948,12 @@ t("#CRIMSON#A piece of the soul of %s is torn apart by Impending Doom!", "#CRIMS
 t("The target is slowed by %d%%.", "目标被减速 %d%%。", "tformat")
 t("#Target# is invogorated by death!", "#Target#被死亡加速！", "_t")
 t("#Target# is less fast.", "#Target#不再被加速。", "_t")
-t("Abyssal Shroud", "深渊裹幕", "_t")
+t("Abyssal Shroud", "深渊帷幕", "_t")
 t("The target's lite radius has been reduced by %d, and its darkness resistance by %d%%.", "目标光照范围减少 %d，暗影抗性下降 %d%%。", "tformat")
 t("#Target# feels closer to the abyss!", "#Target#感到深渊更近了！", "_t")
-t("+Abyssal Shroud", "+深渊裹幕", "_t")
+t("+Abyssal Shroud", "+深渊帷幕", "_t")
 t("#Target# is free from the abyss.", "#Target#逃离了深渊。", "_t")
-t("-Abyssal Shroud", "-深渊裹幕", "_t")
+t("-Abyssal Shroud", "-深渊帷幕", "_t")
 t("The target's defense and saves have been increased by %d.", "目标的闪避与豁免增加 %d。", "tformat")
 t("#Target# spins fate.", "#Target#编织命运。", "_t")
 t("Overwhelming magic has temporarily interfered with all damage resistances, lowering them by %d%%.", "强大的法力暂时干扰了目标的伤害抗性，使其全体抗性降低%d%%。", "tformat")
@@ -24084,12 +24098,12 @@ t("The target is hexed, creating an empathic bond with its victims. It takes %d%
 t("The target is hexed, temporarily changing its faction to %s.", "目标受邪术影响，暂时改变阵营至 %s。", "tformat")
 t("#Target#'s can be afflicted again.", "#Target#又会受到异常状态的影响了。", "_t")
 t("The target is enveloped in shadows gaining %d spellpower and defense.", "目标被阴影笼罩，获得 %d 法术强度和闪避。", "tformat")
-t("Retched", "腐秽呕吐", "_t")
+t("Retched", "腐秽喷吐", "_t")
 t("The target is walking in its own retch, negating the natural ghoul's speed penalty.", "目标站在自己的呕吐物中，抵消了食尸鬼天生的速度惩罚。", "tformat")
 t("#Target# speeds up in the retch.", "#Target#站在呕吐物中，速度恢复了。", "_t")
-t("+Retched", "+腐秽呕吐", "_t")
+t("+Retched", "+腐秽喷吐", "_t")
 t("#Target# speeds down outside of the retch.", "#Target#离开呕吐物后，速度降低了。", "_t")
-t("-Retched", "-腐秽呕吐", "_t")
+t("-Retched", "-腐秽喷吐", "_t")
 t("Huge shadow cut that bleeds, doing %0.2f darkness damage per turn. Anytime you hit it you get healed for %d.", "巨大的暗影伤口不断流血，每回合造成 %0.2f×5 点暗影伤害。你每次近战击中目标都会恢复 %d 点生命值。", "tformat")
 t("The target has been drained by a glyph, all damage it does is reduced by %d%%.", "目标被圣印汲取能量，造成的所有伤害降低 %d%%。", "tformat")
 t("Physical damage increased by %d%%.", "物理伤害增加 %d%%。", "tformat")
@@ -24183,12 +24197,12 @@ t("-Beckoned", "-受召", "_t")
 t("#F53CBE#%s struggles against the beckoning.", "#F53CBE#%s挣扎着抵抗召唤。", "logSeen")
 t("#F53CBE#%s is jolted to attention by the damage and is no longer being beckoned.", "#F53CBE#%s受到伤害后猛然清醒，不再受召唤。", "logSeen")
 t("The cursed miasma around #target# dissipates.", "#target#周围的诅咒瘴气消失了。", "_t")
-t("Harassed", "被骚扰", "_t")
-t("The target has been harassed by its stalker, reducing damage by %d%%.", "目标受到追踪者骚扰，伤害降低 %d%%。", "tformat")
-t("#Target# has been harassed.", "#Target#受到骚扰。", "_t")
-t("+Harassed", "+被骚扰", "_t")
-t("#Target# is no longer harassed.", "#Target#不再受到骚扰。", "_t")
-t("-Harassed", "-被骚扰", "_t")
+t("Harassed", "遭袭扰", "_t")
+t("The target has been harassed by its stalker, reducing damage by %d%%.", "目标遭到追踪者袭扰，造成的伤害降低 %d%%。", "tformat")
+t("#Target# has been harassed.", "#Target#遭到袭扰。", "_t")
+t("+Harassed", "+遭袭扰", "_t")
+t("#Target# is no longer harassed.", "#Target#不再遭到袭扰。", "_t")
+t("-Harassed", "-遭袭扰", "_t")
 t("The target has been dominated.  It is unable to move and has lost %d armor and %d defense. Attacks from %s gain %d%% damage penetration.", "目标已被支配，无法移动，并失去 %d 点护甲和 %d 点闪避。来自 %s 的攻击获得 %d%% 抗性穿透。", "tformat")
 t("%s is writhing in agony, suffering from %d to %d damage over %d turns.", "%s 陷入极度痛苦，承受的伤害从 %d 逐步升至 %d，持续 %d 回合。", "tformat")
 t("Madness reduces the target's global speed by %d%% and lowers mind resistance by %d%%.", "疯狂使目标的整体速度降低 %d%%，精神抗性降低 %d%%。", "tformat")
@@ -24259,9 +24273,11 @@ t("Inspired by a recent kill increasing all resistance by %d%%.", "受最近一�
 t("#Target# roars triumphantly.", "#Target#得意地咆哮。", "_t")
 t("Reduces the time taken for summoning by %d%%.", "降低召唤耗时 %d%%。", "tformat")
 t("%d%% chance to get a more powerful summon.", "%d%% 几率召唤出更强大的召唤物。", "tformat")
-t("Lobotomized (confused)", "脑叶切除（混乱）", "_t")
+t("Lobotomized (confused)", "心智受损（混乱）", "_t")
 t("The target's mental faculties have been severely impaired, making it act randomly each turn (%d%% chance) and reducing its cunning by %d.", "目标的精神判断力严重受损，每回合有 %d%% 概率随机行动，并且灵巧降低 %d。", "tformat")
+t("+Lobotomized", "+心智受损", "_t")
 t("#Target#'s regains its senses.", "#Target#恢复了神智。", "_t")
+t("-Lobotomized", "-心智受损", "_t")
 t("Reduces all incoming %s damage by %d.", "减少受到的 %s 伤害 %d。", "tformat")
 t("Nullifies the next %d detrimental mental effects.", "使接下来的 %d 次负面精神效果无效。", "tformat")
 t("The target is surrounded by a psychic field, absorbing 50%% of all damage (up to %d/%d).", "目标被灵能领域包围，吸收所有伤害的 50%%（最多 %d/%d）。", "tformat")
@@ -24364,7 +24380,7 @@ t("#Target# is firmly planted in reality.", "#Target#重新稳固于现实之中
 t("-Destabilized", "-失稳", "_t")
 t("Summoning Destabilization", "召唤失稳", "_t")
 t("The more the target summons creatures the longer it will take to summon more (+%d turns).", "目标召唤的生物越多，召唤技能的冷却时间越长（+%d 回合）。", "tformat")
-t("was smeared across all space and time", "被涂抹到所有时空之中", "_t")
+t("was smeared across all space and time", "被抹散至无尽时空之中", "_t")
 t("You walk three different timelines, choosing the one you prefer at the end (current timeline: %d).", "你经历三条不同的时间线，最后选择你偏好的一条(当前时间线：%d)。", "tformat")
 t("#LIGHT_BLUE#You unfold the space time continuum to the start of the time threads!", "#LIGHT_BLUE#你展开了时空连续体，回到了时间线的起点！", "logPlayer")
 t("Imminent Paradox Clone", "悖论分身将至", "_t")
@@ -24384,7 +24400,7 @@ t([[An aura of death surrounds you.
 #CRIMSON# 惩罚：#WHITE# 死亡恐惧：%+d%% 对亡灵的伤害抗性。
 #CRIMSON# 强度 1+：%s 死亡力量：%+d%% 对亡灵的伤害加成。
 #CRIMSON# 强度 2+：%s%+d 幸运，%+d 力量，%+d 魔力
-#CRIMSON# 强度 3+：%s 活死人之躯：腐秽呕吐能治疗你。每 %d 回合一次，当你生命值降至 %d%% 以下时，释放一次等级 %d 的腐秽呕吐。
+#CRIMSON# 强度 3+：%s 活死人之躯：腐秽喷吐能治疗你。每 %d 回合一次，当你生命值降至 %d%% 以下时，释放一次等级 %d 的腐秽喷吐。
 #CRIMSON# 强度 4+：%s 死缓：你杀死的人形生物有 %d%% 几率变成食尸鬼并替你作战 6 回合。]], "tformat", {1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 10, 12, 13})
 t("This corpse was recently alive but moves as though it is just learning to use its body.", "这具尸体不久前还活着，它活动起来就像刚刚学会使用自己的身体一样。", "_t")
 t([[You feel your grip on reality slipping.
@@ -24449,7 +24465,7 @@ t("The target's unnatural body has responded to damage taken.", "目标的诅咒
 t(" All damage that the target inflicts is increased by %d%%.", " 目标造成的所有伤害增加 %d%%。", "tformat")
 t(" Strength and Willpower are increased by %d. Poisons and diseases have a %d%% chance of being neutralized each turn.", " 力量和意志增加 %d。毒素和疾病每回合有 %d%% 几率被净化。", "tformat")
 t("\n%d%% Received damage reduction against:", "\n从以下目标受到的伤害降低 %d%%：", "tformat")
-t("Highborn's Bloom", "高等人类之绽放", "_t")
+t("Highborn's Bloom", "高裔绽放", "_t")
 t("The target is using talents without consuming resources.", "目标使用技能时不消耗资源。", "_t")
 t("Victory Rush", "胜利的狂喜", "_t")
 t("This creature has fallen into a solipsistic state and is caught up in its own egoic thoughts (-%d%% global speed).", "目标进入唯我状态并且被自己的思维所干扰 (-%d%% 整体速度)。", "tformat")
@@ -24465,7 +24481,7 @@ t("Zone-wide effect: +10% cold damage, -10% cold resistance, -10% physical save,
 t("Zone-wide effect: +10% lightning damage, -10% lightning resistance, -10% physical power, -20% stun immunity.", "区域效果：+10% 闪电伤害，-10% 闪电抗性，-10% 物理强度，-20% 震慑免疫。", "_t")
 t("Zone-wide effect: +10% acid damage, -10% acid resistance, -10% defense, -20% disarm immunity.", "区域效果：+10% 酸性伤害，-10% 酸性抗性，-10% 闪避，-20% 缴械免疫。", "_t")
 t("Zone-wide effect: +10% darkness damage, -10% darkness resistance, -10% mental save, -20% fear immunity.", "区域效果：+10% 暗影伤害，-10% 暗影抗性，-10% 精神豁免，-20% 恐惧免疫。", "_t")
-t("Eerie silence", "诡异的寂静", "_t")
+t("Eerie silence", "诡异寂静", "_t")
 t("Zone-wide effect: +10% mind damage, -10% mind resistance, -10% spellpower, -20% silence immunity.", "区域效果：+10% 精神伤害，-10% 精神抗性，-10% 法术强度，-20% 沉默免疫。", "_t")
 t("Zone-wide effect: +10% light damage, -10% light resistance, -10% accuracy, -20% blind immunity.", "区域效果：+10% 光系伤害，-10% 光系抗性，-10% 命中，-20% 致盲免疫。", "_t")
 t("Zone-wide effect: +10% arcane damage, -10% arcane resistance, -10% armour hardiness, -20% stoning immunity.", "区域效果：+10% 奥术伤害，-10% 奥术抗性，-10% 护甲强度，-20% 石化免疫。", "_t")
@@ -24701,6 +24717,11 @@ t("The target is so fast it may blink throught obstacles if moving in the same d
 t("Immune to physical effects.", "对物理负面效果免疫。", "_t")
 t("#Target# become impervious to physical effects.", "#Target#对物理负面效果免疫。", "_t")
 t("#Target# is less impervious to physical effects.", "#Target#不再对物理负面效果免疫。", "_t")
+t("mucus", "黏液", "effect subtype")
+t("Mucus", "黏液", "_t")
+t("You lay mucus where you walk.", "在你行走过的地方留下黏液。", "tformat")
+t("+Mucus", "+黏液", "_t")
+t("-Mucus", "-黏液", "_t")
 t("Acid damage increased by %d%%.", "酸性伤害增加 %d%%。", "tformat")
 t("%s's corrosive nature intensifies!", "%s的腐蚀性增强了！", "logSeen")
 t("Nature damage increased by %d%%.", "自然伤害增加 %d%%。", "tformat")
@@ -24769,7 +24790,9 @@ t("+Escape!", "+逃脱！", "_t")
 t("Target is watched, causing the next talent used to fail and trigger a counterattack.", "目标被警戒，下一次使用技能将被打断，并触发反击。", "tformat")
 t("+Sentinel!", "+哨兵！", "_t")
 t("Increases movement speed by %d%%.", "增加移动速度 %d%%。", "tformat")
+t("Sticky Pitch", "黏性沥青", "_t")
 t("The target's global speed is reduced by %d%% and fire resistance by %d%%.", "目标整体速度减少 %d%%，火焰抗性减少 %d%%。", "tformat")
+t("#Target# is covered in sticky, flammable pitch.", "#Target#被黏稠易燃的沥青覆盖。", "_t")
 t("Armour has been punctured, increasing all damage taken by %d%%.", "目标的护甲被刺穿了，受到的所有伤害增加 %d%%。", "tformat")
 t("#Target#'s armour is punctured!", "#Target#的护甲被刺穿了！", "_t")
 t("+Punctured Armour!", "+护甲贯通！", "_t")
@@ -24990,7 +25013,7 @@ t("The woman lets out a sudden ear-splitting scream that turns from pain to horr
 section "mod-tome/data/zones/daikara/npcs.lua"
 
 t("Claws and teeth. Ice and death. Dragons are not all extinct it seems...", "利爪与尖牙，寒冰与死亡。似乎龙族并没有完全灭绝……", "_t")
-t("Varsha the Writhing", "蜷曲的瓦莎", "entity name")
+t("Varsha the Writhing", "翻腾的瓦莎", "entity name")
 t("Claws and teeth. Fire and death. Dragons are not all extinct it seems...", "利爪与尖牙，烈焰与死亡。似乎龙族并没有完全灭绝……", "_t")
 t("A huge and heavily-scarred orc with a gigantic sword. His helm is fashioned from a dragon's skull.", "一个手持巨剑的高大兽人，浑身伤疤。他的头盔由龙的头骨制成。", "_t")
 
@@ -25097,7 +25120,7 @@ section "mod-tome/data/zones/dreams/npcs.lua"
 t("Why are you here?", "你为什么在这里？", "_t")
 t("Where are you going?", "你要到哪里去？", "_t")
 t("Do you have anything worth living for?", "你有什么值得为之活下去的东西吗？", "_t")
-t("Your wife has been turned into a giant, bloated form that towers above you. Mucus and slime ooze from every orifice, dripping onto the floor. The sight and the smell make you retch.", "你的妻子变成了一只铁塔般的浮肿怪物。黏液和粘稠的液体从每个孔洞向外渗出，不断滴落在地板上。眼前的景象和扑鼻的气味使你异常反胃。", "_t")
+t("Your wife has been turned into a giant, bloated form that towers above you. Mucus and slime ooze from every orifice, dripping onto the floor. The sight and the smell make you retch.", "你的妻子变成了一只铁塔般的浮肿怪物。黏液和黏稠的液体从每个孔洞向外渗出，不断滴落在地板上。眼前的景象和扑鼻的气味使你异常反胃。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/zones/dreams/zone.lua"
@@ -25194,7 +25217,7 @@ t("and fed to the hatchlings", "并将其喂给幼龙们分食", "_t")
 ------------------------------------------------
 section "mod-tome/data/zones/grushnak-pride/grids.lua"
 
-t("entrance to a slimy pit", "粘液坑入口", "entity name")
+t("entrance to a slimy pit", "黏液坑入口", "entity name")
 
 ------------------------------------------------
 section "mod-tome/data/zones/grushnak-pride/npcs.lua"
@@ -25316,7 +25339,7 @@ section "mod-tome/data/zones/infinite-dungeon/zone.lua"
 t(", subsided area", "，沉降的区域", "_t")
 t("hewn", "开凿的", "_t")
 t("sandy", "沙质", "_t")
-t("slimey", "粘液", "_t")
+t("slimey", "黏液", "_t")
 t("unhewn", "未开凿的", "_t")
 t("temperate", "温带", "_t")
 t("\nEncroaching terrain:\n%s%s", "\n前方地形：\n%s%s", "tformat")
@@ -25728,11 +25751,11 @@ section "mod-tome/data/zones/shertul-fortress/grids.lua"
 
 t("#VIOLET#You enter the swirling portal and in the blink of an eye you set foot in a strangely familiar zone, right next to a farportal...", "#VIOLET#你进入了传送漩涡，一眨眼功夫你发现你到了一个莫名熟悉的地方，在另一个远行传送门旁边……", "log")
 t("#VIOLET#You enter the swirling portal and in the blink of an eye you set foot in strange empty space...", "#VIOLET#你进入了传送漩涡，一眨眼功夫，你便置身于一片陌生的虚空之中…", "log")
-t("Exploratory Farportal", "探索用远行传送门", "_t")
+t("Exploratory Farportal", "探索远行传送门", "_t")
 t("The farportal is broken and will not be usable anymore.", "远行传送门损坏了，已经无法使用。", "_t")
 t("The fortress does not have enough energy to power a trip through the portal.", "堡垒能量不足，无法驱动远行传送门进行旅行。", "_t")
 t("Do you want to travel in the farportal? You cannot know where you will end up.", "你想穿过远行传送门么？你可不知道它会把你送到哪里。", "_t")
-t("Exploratory Farportal exit", "探索用远行传送门出口", "_t")
+t("Exploratory Farportal exit", "探索远行传送门出口", "_t")
 t("#VIOLET#Your rod of recall shakes, a portal appears beneath you.", "#VIOLET#你的回归之杖开始震动，一道传送门出现在你脚下。", "logSeen")
 t("#VIOLET#You enter the swirling portal and in the blink of an eye you set foot in an unfamiliar zone, with no trace of the portal...", "#VIOLET#你进入了传送漩涡，一眨眼功夫你发现你到了一个陌生的地方，传送门不见了……", "log")
 t([[Turns: %d
@@ -25764,7 +25787,7 @@ t("Your %s is magically sorted by the storage room and put in a pile with the ot
 ------------------------------------------------
 section "mod-tome/data/zones/shertul-fortress-caldizar/grids.lua"
 
-t("Exploratory Farportal", "探索用远行传送门", "entity name")
+t("Exploratory Farportal", "探索远行传送门", "entity name")
 t([[A farportal is a way to travel incredible distances in the blink of an eye. They were left behind by the powerful Sher'tul race.
 This farportal is not connected to any other portal. It is made for exploration; you cannot know where it will send you.
 It should automatically create a portal back, but it might not be near your arrival zone.]], [[远行传送门能让人眨眼间跨越难以想象的距离。它们是由强大的夏·图尔种族留下的。
@@ -25906,7 +25929,6 @@ t("and perverted into a monstrous aberration as a warning to the surface", "并�
 ------------------------------------------------
 section "mod-tome/data/zones/temple-of-creation/objects.lua"
 
-t("Eldritch Pearl", "骇异珍珠", "entity name")
 t("Thousands of years spent inside the temple of creation have infused this pearl with the fury of rushing water. It pulses light.", "在造物者神庙中度过的数千年，为这颗珍珠注入了奔流之水的怒火。它散发着脉动的光芒。", "_t")
 t([[This incredibly beautiful -- and powerful -- trident is made of the rare metal orichalcum. An amazing pearl is seated in head of the trident, as it spreads into three razor sharp prongs.
 It is imbued with the greatest strengths of all of the most powerful Naga warriors.
@@ -26064,7 +26086,7 @@ section "mod-tome/data/zones/town-last-hope/traps.lua"
 t("Dala's Far Reaching Implements", "达拉远射兵器店", "entity name")
 t("Sarah's Herbal Infusions", "萨拉的草药纹身店", "entity name")
 t("Sook's Runes and other Harmless Contraptions", "苏克的符文与其他无害小玩意", "entity name")
-t("Tannen's Door", "泰恩的门", "entity name")
+t("Tannen's Door", "泰恩家门", "entity name")
 t("Urthol's Wondrous Emporium", "乌瑟尔奇珍商场", "entity name")
 
 ------------------------------------------------
@@ -26135,7 +26157,7 @@ section "mod-tome/data/zones/trollmire/npcs.lua"
 
 t("and eaten raw", "并将其生吞活剥", "_t")
 t("Prox staggers for a moment. A note seems to drop at his feet.", "普罗克斯蹒跚了几步，一张纸条似乎掉在了他脚下。", "logSeen")
-t("Shax the Slimy", "黏糊糊的夏克斯", "entity name")
+t("Shax the Slimy", "黏滑的夏克斯", "entity name")
 t([[Big, brawny, powerful and with a taste for Halfling.
 He is wielding a small tree trunk and lumbering toward you.
 This is the troll the notes spoke about, no doubt.]], [[高大、魁梧、力大无穷，且嗜食半身人。
@@ -27923,7 +27945,7 @@ t("Well Seeded", "种子培育专家", "achievement name")
 t("Created 500 demon seeds.", "累计生成或更新恶魔种子500次。", "_t")
 t("Demonic Party!", "恶魔狂欢！", "achievement name")
 t("Have your party composed of at least 5 demons.", "让你的队伍中至少有 5 个恶魔。", "_t")
-t("Hell has no fury like a demon scorned!", "地狱之怒，不及受辱恶魔！", "achievement name")
+t("Hell has no fury like a demon scorned!", "恶魔受辱，怒胜地狱！", "achievement name")
 t("Escaped the Searing Halls.", "逃离灼热大厅。", "_t")
 t("Once bitten, twice shy", "一朝被蛇咬，十年怕井绳", "achievement name")
 t("Escaped the Anteroom of Agony.", "逃离了痛苦前厅。", "_t")
@@ -28001,7 +28023,7 @@ t("an onilug", "一只欧尼路格", "_t")
 t("a quasit", "一只夸塞魔", "_t")
 t("a thaurhereg", "一只修尔希瑞格", "_t")
 t("an uruivellas", "一只乌尔维拉斯", "_t")
-t("a water imp", "一只水小鬼", "_t")
+t("a water imp", "一只水波小鬼", "_t")
 t("a wretchling", "一只小劣魔", "_t")
 t("a wretch titan", "一只腐化泰坦", "_t")
 t("a ruin banshee", "一只毁灭女妖", "_t")
@@ -28354,8 +28376,8 @@ t("demon statue: wretchling", "恶魔雕像：小劣魔", "_t")
 t("Behold, the humble wretchling, a testament to our devotion to our Father!  These children of emerald were among the first to alter themselves for our quest for vengeance, and managed an astounding degree of success.  With their bursts of blinding speed, overwhelming numbers, and skin that can release prodigious amounts of corrosive fluid, wretchlings can storm onto the battlefield and pounce on our foes one-by-one, dissolving the ground they walk on while leaving them helpless against our onslaught.  Wretchlings will readily give their lives in combat, serving as obstructions and shields while their acid and our casters do their work, and still remain the most populous of our species thanks to their incredible birth rates.  It is rare to see a wretchling survive to maturity, but make no mistake - every wretchling that fights does an incredible service to our cause.", "看哪，卑微的小劣魔——我们对父亲之忠诚的见证！这些绿翡翠之子是最早为我们的复仇事业改造自身的族群之一，同时取得了惊人的成功。凭借极快的速度、庞大的数目以及能释放大量酸液的皮肤，小劣魔能旋风般猛冲入战场，一个个扑住敌人，溶解敌人脚下的土地，让他们无力抵挡我们的猛攻。小劣魔随时愿意在战斗中献出生命，以身躯充当障碍与盾牌，好让它们的酸液和我们的施法者施展所长。尽管如此，凭借惊人的繁殖率，它们仍是我们中数目最多的种族。我们很难见到一只小劣魔活到成熟期，但请记住——每一只参战的小劣魔都为我们的事业作出了巨大贡献。", "_t")
 t("demon statue: fire imp", "恶魔雕像：火焰小鬼", "_t")
 t("If the Wretchling speaks to our worship, the Fire Imp speaks to our commitment and loyalty.  When a child of ruby goes out onto the battlefield, she fuses some of the Eyal-scarred earth from our planet to her hands, having perfected a type of magic that uses the raging magic contained within to blast our foes with the fires they've caused.  Aside from this means of appropriate justice being pleasing to Urh'Rok (as he showed when dealing with the dust-mages), it shows how dedicated we are to our cause: without hands, there's very little a Fire Imp would be able to do if she deserted or became demoralized.  Fighting and destroying is what we live for, and what better way to show it than making oneself unable to do anything but fight and destroy?  Although the bulk of the ruby species do not pursue this path, instead focusing on magical research and furthering our alteration projects, the example that the Fire Imp sets is a shining standard of commitment for all of Urh'Rok's children.", "如果说小劣魔体现了我们的崇拜，那么火焰小鬼则体现了我们的投入与忠诚。当红宝石之子踏上战场时，她会把我们星球上被埃亚尔灼伤的土壤熔合到双手上；她已熟练掌握一种魔法，能利用土壤中蕴含的狂暴魔力，以敌人自己造成的火焰轰击他们。这种伸张正义的恰当方式既令乌鲁洛克欣慰（正如他处置尘埃法师时所展示的），也体现了我们对事业的奉献：失去双手后，火焰小鬼若是叛逃或丧失斗志，几乎什么也做不了。我们为战斗与毁灭而活；让自己除战斗与毁灭外什么也做不了，还有什么方式能更好地表明这一点？虽然红宝石种族大多不走这条道路，而是专注于魔法研究并推进我们的改造项目，但火焰小鬼仍为所有乌鲁洛克之子树立了献身事业的光辉榜样。", "_t")
-t("demon statue: water imp", "恶魔雕像：水小鬼", "_t")
-t("Though they retain use of their hands, this altered offshoot of the Fire Imp has made a much more powerful sacrifice: the ability to breathe air.  Most of the dominant species of Eyal reside above the water, making its oceans and lakes a prime location for carrying out covert operations, conducting experiments too dangerous to perform on our own soil, and preparing portals for a full-scale invasion.  As our scouts and servants beneath the seas, water imps forego the fire-slinging abilities shared by their brethren, instead focusing on ice-magic that is similarly effective underwater.  Like a wretchling, a Water Imp does not expect to live to see peacetime, and thus has no need to breathe above the surface.  Remember to pay tribute to the Water Imp whenever you can; since they do not fight alongside our land-based forces, it's all too easy to forget the selfless sacrifices they've made, and their enormous contributions in gathering intelligence and setting up remote bases.", "尽管它们依旧能使用双手，这个火焰小鬼的变种分支却做出了更为重大的牺牲：呼吸空气的能力。埃亚尔多数占主导地位的种族都生活在水面之上，这使海洋和湖泊成了开展秘密行动、进行危险得无法在我们本土实施的实验，以及为全面入侵准备传送门的绝佳地点。作为我们在海底的斥候与仆从，水小鬼放弃了其同胞共有的投掷火焰能力，转而专注于在水下同样有效的冰系魔法。与小劣魔一样，水小鬼不指望能活到和平年代，因而也无须在水面之上呼吸。只要有机会，就要记得向水小鬼致敬；由于它们不与我们的陆地部队并肩作战，人们很容易遗忘它们所作的无私牺牲，以及它们在收集情报和建立偏远基地方面的巨大贡献。", "_t")
+t("demon statue: water imp", "恶魔雕像：水波小鬼", "_t")
+t("Though they retain use of their hands, this altered offshoot of the Fire Imp has made a much more powerful sacrifice: the ability to breathe air.  Most of the dominant species of Eyal reside above the water, making its oceans and lakes a prime location for carrying out covert operations, conducting experiments too dangerous to perform on our own soil, and preparing portals for a full-scale invasion.  As our scouts and servants beneath the seas, water imps forego the fire-slinging abilities shared by their brethren, instead focusing on ice-magic that is similarly effective underwater.  Like a wretchling, a Water Imp does not expect to live to see peacetime, and thus has no need to breathe above the surface.  Remember to pay tribute to the Water Imp whenever you can; since they do not fight alongside our land-based forces, it's all too easy to forget the selfless sacrifices they've made, and their enormous contributions in gathering intelligence and setting up remote bases.", "尽管它们依旧能使用双手，这个火焰小鬼的变种分支却做出了更为重大的牺牲：呼吸空气的能力。埃亚尔多数占主导地位的种族都生活在水面之上，这使海洋和湖泊成了开展秘密行动、进行危险得无法在我们本土实施的实验，以及为全面入侵准备传送门的绝佳地点。作为我们在海底的斥候与仆从，水波小鬼放弃了其同胞共有的投掷火焰能力，转而专注于在水下同样有效的冰系魔法。与小劣魔一样，水波小鬼不指望能活到和平年代，因而也无须在水面之上呼吸。只要有机会，就要记得向水波小鬼致敬；由于它们不与我们的陆地部队并肩作战，人们很容易遗忘它们所作的无私牺牲，以及它们在收集情报和建立偏远基地方面的巨大贡献。", "_t")
 t("demon statue: quasit", "恶魔雕像：夸塞魔", "_t")
 t("Clever and tough, the engineers and warriors of our kind, making armor for our forces and holding the front lines against the hordes of Eyal.  While the children of ruby study new magical spells for our arsenal, and the children of emerald study ways to make our own bodies deadlier, the children of onyx focus on making new constructs from scratch, lashing flesh, magic, and steel together into towering creations that strike fear into Eyal.  Those who fight on the front lines have been created to do so rather than born, churned out in a semi-mature state by factories with Forge-Giant-produced armor bolted onto their skin at \"birth.\"  Though they are mostly flesh, the warrior onyx known as Quasits are very much machines, made with bolstered muscles without losing the clever minds they come from.  As eager as they are brilliant, Quasits are well-disciplined and capable in combat, and their armor allows them to easily take blows that would devastate a Wretchling or Fire Imp.  Devotion will get us far on its own, but the Quasit shows how much more we can do when we have fervor and patience working hand-in-hand.", "我们一族的工程师与战士聪明而顽强，既为部队制造护甲，也在前线抵御埃亚尔的大军。红宝石之子为我们的武库研究新法术，绿翡翠之子研究让自身躯体变得更加致命的方法，而缟玛瑙之子则专注于从零打造新的构装体，把血肉、魔法与钢铁捆扎成令埃亚尔恐惧的高耸造物。前线战士并非自然出生，而是由工厂以半成熟状态批量制造，一“出生”就被铆上锻造巨人打造的护甲。尽管主要由血肉构成，被称作夸塞魔的缟玛瑙战士在很大程度上仍是机器：它们强化了肌肉，却没有失去源自原身的聪慧心智。夸塞魔既热切又聪慧，纪律严明且善于战斗；它们的护甲让它们能轻易承受足以重创小劣魔或火焰小鬼的攻击。单靠奉献就能让我们走得很远，而夸塞魔则表明，当热忱与耐心携手并进时，我们还能做到更多。", "_t")
 t("demon statue: onilug", "恶魔雕像：欧尼路格", "_t")
@@ -28690,7 +28712,7 @@ t([[Whenever you block an attack with your shield, you randomly hex the attacker
 		这一效果最多每回合触发一次。]], "tformat")
 t("Cursed Arm", "诅咒之手", "talent name")
 t([[Whenever make a melee attack, you have a %d%% chance to randomly curse the target with one of the curses: Defenselessness, Impotence, Death or Vulnerability as if cast at talent level %d.
-		This may only happen once per turn.]], [[每当你进行一次近战攻击，你有 %d%% 几率随机对目标释放一次诅咒：无防备诅咒、虚弱诅咒、死亡诅咒或弱点诅咒，技能等级为 %d。
+		This may only happen once per turn.]], [[每当你进行一次近战攻击，你有 %d%% 几率随机对目标释放一次诅咒：失防诅咒、虚弱诅咒、死亡诅咒或弱点诅咒，技能等级为 %d。
 		这一效果最多每回合触发一次。]], "tformat")
 t("Doom Storm", "毁灭风暴", "talent name")
 t("Frostfire Nova", "霜火爆炸", "talent name")
@@ -29918,7 +29940,7 @@ t([[The world inside the tome depicts a castle. At least, it gives the impressio
 Judging by the way the walls constantly shift and change themselves, you can be certain that this place will be difficult to explore.]], [[书中的世界描绘了一座城堡。至少，它给人的感觉是一座城堡。它有一种如梦似幻的感觉，不禁让你怀疑自己是否清醒。玻璃墙壁上闪烁着无数绚丽的灯光，不知从哪里反射过来的。
 
 城堡的墙壁正在不断移动、变化。你可以确信，这个地方很难探索。]], "_t")
-t("gross", "恶心的", "entity subtype")
+t("gross", "秽物", "entity subtype")
 t("Cut Drem Arm", "被切下来的德瑞姆手臂", "entity name")
 t("bloody arm", "血淋淋的手臂", "_t")
 t("The arm appears desiccated, but you swear that you see something wriggling underneath its ashen skin.", "这条手臂看上去已经风干了，但你可以发誓，你看到有什么东西在它灰白的皮肤下蠕动。", "_t")
@@ -32567,9 +32589,9 @@ t("Overgrowth", "过度生长", "_t")
 t("Can walk through walls and quake every turn, %d%% more damage and %d%% more resistances.", "能够穿过墙壁，并在移动时引发地震；造成的伤害增加 %d%%，全部抗性增加 %d%%。", "tformat")
 t("#Target# suddently grows.", "#Target#突然变大。", "_t")
 t("#Target# shrinks back.", "#Target#缩小了。", "_t")
-t("Decaying Guts", "腐烂内脏", "_t")
-t("#Target# is covered in decaying guts.", "#Target#被腐烂内脏覆盖。", "_t")
-t("#Target# is free from the decaying guts.", "#Target#摆脱了腐烂内脏。", "_t")
+t("Decaying Guts", "腐朽脏腑", "_t")
+t("#Target# is covered in decaying guts.", "#Target#被腐朽脏腑覆盖。", "_t")
+t("#Target# is free from the decaying guts.", "#Target#摆脱了腐朽脏腑。", "_t")
 t("Worm that Walks out of sight", "蠕虫合体在视野外", "_t")
 t("The Worm that Walks is out of sight of the alchemist; direct control will be lost!", "蠕虫合体在主人的视野外；即将失去直接控制！", "_t")
 t("#LIGHT_RED#You lost sight of your worm that wakls for too long; direct control is broken!", "#LIGHT_RED#蠕虫合体脱离你视野时间过长，控制被中断了！", "logPlayer")
@@ -32832,7 +32854,7 @@ t("stairs down", "向下的楼梯", "entity name")
 t("back to the tunnels", "返回通道", "entity name")
 t("incubator", "孵化器", "entity name")
 t("A strange kind of huge glass tube, something seems to be floating inside...", "一种奇怪的巨大玻璃管，里面好像漂浮着什么东西……", "_t")
-t("wheeing and buzzing thing", "喘息并嗡嗡作响的东西", "entity name")
+t("wheeing and buzzing thing", "嗡嗡叫的东西", "entity name")
 t("half formed drem", "半成型的德瑞姆", "entity name")
 t("The Amalgamation", "融合怪", "entity name")
 t("Creating a living being from scratch is not an easy process. There are plenty of things which can go wrong, including multiple eyes, surplus limbs, too few brains and multiple bodies being fused into a single, raging mass of flesh and bone. Despite how bulky the creature is, it moves with supple ease, quickly closing the gap between you and it.", "从零开始创造一个生物并不是一件容易的事情。有很多地方可能出错，比如多了点眼睛，多了点四肢，少了点脑子，或者多具躯体融合成一团狂暴的血肉骨骸。尽管这个生物体型庞大，它仍然行动轻快，迅速向你逼近。", "_t")
@@ -32988,7 +33010,7 @@ t("chest (opened)", "打开的箱子", "_t")
 t("throne", "王座", "entity type")
 t("glass", "玻璃", "entity subtype")
 t("glass throne", "玻璃王座", "entity name")
-t("minotaur mindscrew", "米诺陶心灵拧转者", "entity name")
+t("minotaur mindscrew", "米诺陶扰心者", "entity name")
 t("A belligerent minotaur with a frightening amount of mind powers, and armed with a hammer and a pack of huge rocks.", "这个好战的米诺陶拥有骇人的精神力量，手持一把锤子，还带着一大包巨石。", "_t")
 t("The Glass Golem", "玻璃傀儡", "entity name")
 t("A huge golem-like construct made entirely out of glass. It seems to be the custodian of the whole castle and likely the key to those nice looking chests around the throne.", "这是一个完全由玻璃制成的巨大傀儡造物。它似乎是整座城堡的看守者，也很可能是打开王座周围那些漂亮宝箱的关键。", "_t")
@@ -33038,7 +33060,7 @@ t("Different Tan", "不同的棕褐色", "_t")
 t("Fate Amenable To Change", "可改变的命运", "_t")
 t("Grey Area", "灰色区域", "_t")
 t("It's Character Forming", "磨炼性格", "_t")
-t("Jaundiced Outlook", "偏见的看法", "_t")
+t("Jaundiced Outlook", "有色眼镜", "_t")
 t("Problem Child", "问题儿童", "_t")
 t("Reasonable Excuse", "合理的借口", "_t")
 t("Recent Convert", "新皈依者", "_t")
@@ -33059,7 +33081,7 @@ t("Uninvited Guest", "不速之客", "_t")
 t("Use Psychology", "使用心理学", "_t")
 t("What Is The Answer and Why?", "答案是什么？为什么？", "_t")
 t("Wisdom Like Silence", "智慧如沉默", "_t")
-t("Zero Gravitas", "零庄重感", "_t")
+t("Zero Gravitas", "全无庄重", "_t")
 t("Serious Callers Only", "只有严肃的来电者", "_t")
 t("Not Invented Here", "非我发明", "_t")
 t("Illusory Castle - %s", "虚幻城堡 - %s", "tformat")
@@ -33460,7 +33482,7 @@ t("No mercy!", "心狠手辣！", "achievement name")
 t("Killed 1000 steam giants civilians.", "杀死 1000 名蒸汽巨人居民。", "_t")
 t("Mercy, mercy!", "慈悲为怀", "achievement name")
 t("Killed Talosis without any civilians deaths.", "杀死泰勒西斯但不杀死其他居民。", "_t")
-t("This will make a big Omelette!", "这能做个超大煎蛋卷！", "achievement name")
+t("This will make a big Omelette!", "超大煎蛋卷！", "achievement name")
 t("Collected 40 ritch eggs in the Ritch Hive.", "在里奇虫巢中收集 40 枚里奇蛋。", "_t")
 t("An Other Brick in the Wall", "特立独行", "achievement name")
 t("Defeated Aeryn in the Gates of Morning without destroying the Observatory nor using ritches help.", "在晨曦之门打败艾琳，但不摧毁观星台，也不借助里奇的帮助。", "_t")
@@ -33483,7 +33505,7 @@ t("Destroyed the bosses of the Primal Forest without killing any uncorrupted tre
 t("Sufficiently Advanced Technology", "高科技", "achievement name")
 t("Put five points into each of the tinker-crafting talents as any mage class.", "以任意法师职业，在每个蒸汽配件制造技能上各投入5点技能点。", "_t")
 t("Radiant Horrorc", "光芒恐兽人", "achievement name")
-t("While fighting in a Sunwall zone, use a Fiery Salve to reach at least 66% affinity for Fire and Light. Pointing and laughing is optional.", "在太阳堡垒的区域内战斗时，开启烈火药剂，并获得至少 66% 火焰和光系伤害亲和。指指点点和嘲笑，随你便。", "_t")
+t("While fighting in a Sunwall zone, use a Fiery Salve to reach at least 66% affinity for Fire and Light. Pointing and laughing is optional.", "在太阳堡垒的区域内使用烈火药剂，由药剂提供至少 66% 的火焰和光系伤害亲和。指指点点和嘲笑，随你便。", "_t")
 t("Blood on the Moon", "月上血痕", "achievement name")
 t("Kill all of the Star Gazers within 7 game turns.", "7个游戏回合内击杀所有观星者。", "_t")
 t("Once Upon A Time, In the West...", "很久很久以前，在西方……", "achievement name")
@@ -33492,7 +33514,7 @@ t("A Fistful of Gold", "一大堆金币", "achievement name")
 t("Buy an item from an AAA.", "从 AAA 买东西。", "_t")
 t("For a Few Gold More", "更多金币", "achievement name")
 t("Completely deplete an AAA's stock.", "清空一个AAA的库存。", "_t")
-t("The Good, The Bad, and The Yeti", "好人、坏人和雪人", "achievement name")
+t("The Good, The Bad, and The Yeti", "好人、坏人，还有雪人", "achievement name")
 t("Use mind-controlled yetis to kill 30 foes.", "使用被精神控制的雪人，击杀30名敌人。", "_t")
 t("Total Annihilation: Redundancy", "完全歼灭：多此一举", "achievement name")
 t("Wield the Annihilator as an Annihilator.", "作为歼灭者（职业），装备歼灭者（武器）。", "_t")
@@ -33842,7 +33864,7 @@ t("blighted needles", "枯萎之针", "damage type")
 t("infective darkness", "传染黑暗", "damage type")
 t("fiery vapour", "火焰蒸汽", "damage type")
 t("repairing", "修复", "damage type")
-t("mind drone", "精神无人机械", "damage type")
+t("mind drone", "精神无人机", "damage type")
 t("20% chance of physical repulsion", "20% 几率物理排斥", "damage type")
 t("temporal ripples", "时空波纹", "damage type")
 t("curse of amakthel", "阿马克泰尔的诅咒", "damage type")
@@ -33947,8 +33969,8 @@ t("The skin of this creature is literally crawling with larvae, yet she seems to
 t("Gunsnake", "枪蛇", "entity name")
 t("#{italic}##ANTIQUE_WHITE#From a bygone era it slithers...#LAST##{normal}#", "#{italic}##ANTIQUE_WHITE#从某个过去的时代滑行而来……#LAST##{normal}#", "_t")
 t("mechanical", "机械", "entity type")
-t("drone", "无人机械", "entity subtype")
-t("steam drone", "蒸汽无人机械", "entity name")
+t("drone", "机器人", "entity subtype")
+t("steam drone", "蒸汽机器人", "entity name")
 t("This eight legged mechanical construct looks suspiciously like a spider. A huge clonking spider that runs to you at great speed ready to cut you to pieces with its two rotating saws in place of mandibles.", "这个八腿机械构造体看上去像极了蜘蛛——一只哐当作响的巨大蜘蛛，正飞速向你冲来，准备用取代双颚的两把旋转锯刃将你切成碎片。", "_t")
 t("steam", "蒸汽", "entity subtype")
 t("necropsych's ghost", "通灵师的鬼魂", "entity name")
@@ -34031,7 +34053,7 @@ t("undead wyrm", "亡灵巨龙", "entity name")
 t("The skeleton of a long-lived wyrm, armed with a deadly breath weapon and nasty claws.", "一只活了很久的巨龙的骷髅，有着致命的吐息和可怕的利爪。", "_t")
 t("whitehoof ghoul", "白蹄尸鬼", "entity name")
 t("It is a cross between a human and a bull, but more ... dead.", "它是人类与公牛的混种，只不过更……死一些。", "_t")
-t("whitehoof maulotaur", "白蹄玛诺陶", "entity name")
+t("whitehoof maulotaur", "巨锤白蹄", "entity name")
 t("This big undead minotaur is carrying a nasty looking hammer, imbued with lightning.", "这个巨大的亡灵米诺陶拿着一把灌注了闪电的可怕巨锤。", "_t")
 t("whitehoof invoker", "白蹄唤魔者", "entity name")
 t("Vortexes of sickly arcane energies circle this great undead frame.", "病态的奥术能量漩涡环绕着这具庞大的亡灵躯体。", "_t")
@@ -34051,7 +34073,7 @@ t("This fur cloak is thick and matted, yet remains incredibly soft to the touch.
 t("Korbek's Spyglass", "库贝克的小型望远镜", "entity name")
 t("This antique spyglass is weathered from use, but seems well maintained.", "这具古老的小型望远镜因长年使用而饱经磨损，但看起来保养得很好。", "_t")
 t("Talosis' Counterpoint", "泰勒西斯的反驳", "entity name")
-t("ornate gun", "华丽的枪", "_t")
+t("ornate gun", "华丽的蒸汽手枪", "_t")
 t("It's said that Talosis never lost an argument. Now you know why.", "据说泰勒西斯从没有输过一场争吵。现在你知道原因了。", "_t")
 t("The Twisted Blade", "扭曲之刃", "entity name")
 t("vile, twisted steamsaw", "邪恶、扭曲的蒸汽链锯", "_t")
@@ -34248,7 +34270,7 @@ t("%s voltaic shell", "%s伏特弹", "tformat")
 t("%s antimagic shell", "%s反魔弹", "tformat")
 t("%s botanical shell", "%s植物弹", "tformat")
 t("%s corrosive shell", "%s腐蚀弹", "tformat")
-t("%s toxic shell", "%s毒性弹", "tformat")
+t("%s toxic shell", "%s剧毒炮弹", "tformat")
 t("FEET", "脚部", "entity on slot")
 t("%s rocket boots", "%s火箭靴", "tformat")
 t("%s hand cannon", "%s手炮", "tformat")
@@ -34382,7 +34404,7 @@ t("bursts into an cloud of spydric poison, pinning those inside (with a 10 turn 
 t("Scattermind", "破碎意志", "entity name")
 t("shattered mindstar", "破碎的灵晶", "_t")
 t("A linen pouch of jagged mindstar fragments, each radiating a palpable sense of confusion and pain. They must have made up an impressive whole originally, before some cretin turned it to bits.", "一个亚麻布袋中装着锯齿状的灵晶碎片，让人清晰地感受到混乱和痛苦。在某个混蛋把它打成碎片之前，它一定是一个令人惊叹的整体。", "_t")
-t("strike the target with one of Mind Sear, Psychic Lobotomy, or Sunder Mind, at random.", "随机使用以下技能之一打击目标：心灵灼烧、心灵脑叶切除或碾碎心灵。", "_t")
+t("strike the target with one of Mind Sear, Psychic Lobotomy, or Sunder Mind, at random.", "随机使用以下技能之一打击目标：心灵灼烧、心智切除或碾碎心灵。", "_t")
 t("Thundercrack", "雷电打击", "entity name")
 t("pouch of copper shots", "一袋铜制弹丸", "_t")
 t("Through a combination of magic and airborne probes, these shots incite powerful bolts of lightning to strike your target from above, frying them and those around them!", "这些弹药通过魔法和探针从天空引导强力的闪电冲击你的目标，灼烧目标及周边的单位！", "_t")
@@ -34447,7 +34469,7 @@ t("injector", "注射器", "entity subtype")
 t("autosyringe", "自动注射器", "_t")
 t("This injecting unit is complemented by a belt of tiny vials, containing some sickly yellow liquid. The papers describe the contents as 'invigorating' and 'increasing the combat potency.'", "这个注射单元附带一排小药瓶，里面装着某种令人不适的黄色液体。文件将其中液体描述为“提振精神”和“提高作战能力”。", "_t")
 t("inject yourself with painkillers, reducing all incoming damage by 5. Stacks up to 5 times. When the effect ends, lose 5% of your max life per stack", "为自己注射镇痛剂，使受到的所有伤害降低 5 点。最多叠加 5 次。效果结束时，每层使你损失 5% 最大生命值。", "_t")
-t("Qog's Essentials", "寇格的必需品", "entity name")
+t("Qog's Essentials", "寇格的常备品", "entity name")
 t("strange injector", "奇怪的注射器", "_t")
 t("A hypospray full of ...something. There is no telling what you're injecting yourself with.", "一个无针注射器，里面装满了……某种东西。你完全不知道你给自己注射了什么。", "_t")
 t("Gain a random beneficial effect", "获得一个随机增益效果", "_t")
@@ -34547,7 +34569,7 @@ t("Grinder", "绞肉机", "entity name")
 t("bloody steamsaw", "染血的蒸汽链锯", "_t")
 t("Originally a kitchen implement used by the giants to saw through tough, frozen carcasses. Something is especially sinister about this example though.", "这原本是巨人用来锯开坚硬冰冻兽尸的厨具，但这一把却透着格外邪恶的气息。", "_t")
 t("On Taking Damage: Blindside the attacker (range 6).", "受伤触发：对相距 2 至 5 格的攻击者施放闪电突袭。", "_t")
-t("Overclocked Radius", "超频半径", "entity name")
+t("Overclocked Radius", "超频", "entity name")
 t("distorted steamsaw", "扭曲的蒸汽链锯", "_t")
 t([[Faced with the petty quandaries of 'conventional physics', some mad tinker must have coated this sawblade with a fine sheathe of dilated time to maximize its speed.
  
@@ -34825,7 +34847,7 @@ Even if you have no fear of the orcish tribes, ritch swarms, and other assorted 
 卡托尔的
 枪械、护甲及其他军用杂货
 
-我怀着沉重的心情宣布本店即将停业。经营二十多年后，我只得关门——气之部族的居民显然宁愿把自己的安危托付给守卫，而守卫也选择维护现有武器，不愿购买诸如“#{italic}#精良的自动装填式兽人驱逐装置#{normal}#”（仅售 30 金币！）或“#{italic}#压力强化型防斩击作战服#{normal}#”（仅售 450 金币！）之类的商品。我甚至推出了“#{italic}#小小大惊喜#{normal}#”（现仅售 15 金币！）等折扣商品，可城里仍然无人问津。看来，无论是我的服务还是才华，都根本没人需要。
+我怀着沉重的心情宣布本店即将停业。经营二十多年后，我只得关门——气之部族的居民显然宁愿把自己的安危托付给守卫，而守卫也选择维护现有武器，不愿购买诸如“#{italic}#精良的自动装填式兽人驱逐装置#{normal}#”（仅售 30 金币！）或“#{italic}#增压防斩作战服#{normal}#”（仅售 450 金币！）之类的商品。我甚至推出了“#{italic}#小小大惊喜#{normal}#”（现仅售 15 金币！）等折扣商品，可城里仍然无人问津。看来，无论是我的服务还是才华，都根本没人需要。
 
 即使你不害怕潜伏在城墙外的兽人部落、里奇虫群及其他种种威胁，也请考虑购买一些商品。它们确实是精美的工艺杰作，很适合作为书桌摆件，或在妥善拆除危险部件后作为孩子的玩具。至少这样一来，你可以让一位曾经自豪、深爱并尊重自己手艺的工匠不至于沦落街头乞讨。]], "_t")
 t("ornately-painted poster", "绘制精美的海报", "_t")
@@ -34906,7 +34928,7 @@ I'm sure you have your doubts as to the efficacy of my lovingly-made armaments; 
 
 你们如今看出我这些绝妙的自卫装置有多么必要了吗？你们明白我为什么如此殚精竭虑、孜孜不倦地制作这些奇特精妙的装置了吗？要是你们当初肯付我开的价——那仅仅是它们实际价值的一小部分——它们本可以拯救无数性命。那些没用的城市守卫看明白了吗？他们本该购买我最新的改良型号，例如#{italic}#精良的自动装填式兽人驱逐装置#{normal}#（仅售 600 金币！马上购买！保护你的家人！），而不是仗着我的产品经久耐用，把我最初那批产品凑合着用了十多年。
 
-别再犯第二次错误了！只需 150 金币就能买下#{italic}#小小大惊喜#{normal}#！什么？你连这个入门价都付不起？那你就该趁我还在生产时买下它！不想被绿皮小野蛮人扯出肠子吧？我给#{italic}#压力强化型防斩击作战服#{normal}#定的原价 700 金币简直是白送——如果你现在想要一件，我相信你至少愿意为自己的命付 3800 金币。它利用你自己的排气孔为藏在关节中的微型马达供能，兼具无与伦比的坚固与灵活；保证抵御那些野蛮人施加的任何伤害，又绝不会拖慢你的脚步！看到周围那些死去的守卫了吗？看到没有？他们不顾我的苦苦劝告，根本没穿#{italic}#压力强化型防斩击作战服#{normal}#！别让你或你所爱的人落得同样下场！
+别再犯第二次错误了！只需 150 金币就能买下#{italic}#小小大惊喜#{normal}#！什么？你连这个入门价都付不起？那你就该趁我还在生产时买下它！不想被绿皮小野蛮人扯出肠子吧？我给#{italic}#增压防斩作战服#{normal}#定的原价 700 金币简直是白送——如果你现在想要一件，我相信你至少愿意为自己的命付 3800 金币。它利用你自己的排气孔为藏在关节中的微型马达供能，兼具无与伦比的坚固与灵活；保证抵御那些野蛮人施加的任何伤害，又绝不会拖慢你的脚步！看到周围那些死去的守卫了吗？看到没有？他们不顾我的苦苦劝告，根本没穿#{italic}#增压防斩作战服#{normal}#！别让你或你所爱的人落得同样下场！
 
 我相信你对我精心制作的武器是否有效心存疑虑；若想免费见识我的商品有多么优质、多么有效，欢迎试着用武力来抢。我等着你——城市守卫也一样，假如他们妄想以公共利益为由没收这些商品。公众是自掘坟墓，我可不会只出于善心就把他们拉出来；毕竟，他们过去也从未对我施舍过这种善心。
 
@@ -34973,7 +34995,7 @@ t([[#{italic}#(You hear loud, mechanical rumbling; in the distance, you hear sou
 
 “求救，求救，我们在撤离！坦塔洛斯完蛋了，我们绝对不会再回去救他的！通往烟雾宫殿的隧道不挖了，那整个该死的议会也不管了，我们必须赶紧跑，越远越好——”巨大的嘶嘶声。“狗娘——！”闷哼声，挤压声，劈砍声。“给我全速冲向太阳堡垒，我们要通过第一座能离开这片大陆的远行传送门，不管那些小不点喜不喜欢！严格说来，这大概算叛国、哗变，随便你们怎么叫吧，可要是议会在听着，就把你们的屁话塞回自己的蒸汽孔里去，我们宁愿活命！海拔上升，准备接近地面，这里是阴霾指挥官帕默，播报完毕——”]], "_t")
 t("erratic scribblings", "潦草的字迹", "_t")
-t("why is it down there why is it ANYWHERE", "它为什么会在下面？它为什么会出现在任何地方？", "_t")
+t("why is it down there why is it ANYWHERE", "它怎么会在下面？这东西怎么会存在啊？！", "_t")
 t("If anyone finds this, tell the Jarsovi brothers their father lov", "如果有人能找到这张纸，请告诉贾索维兄弟，他们的父亲爱…", "_t")
 t("Too many of them.  Couldn't pull more Atmos back in, wasn't safe, couldn't tell them from the others.  Hope we've got enough fuel to get us to the surface.", "他们太多了！我们没法救回更多的同胞，这太危险了，已经没法分辨哪些是他们，哪些是那些家伙了。希望还有足够的燃料让我们可以钻出地面。", "_t")
 t("What have we done...  why didn't I stop it?", "我们到底做了什么…为什么我没有阻止这一切！", "_t")
@@ -35401,10 +35423,10 @@ Alas, I was not able to study them for long enough to learn more than this.  Kas
 
 据卡西罗斯所言，这种与世隔绝的状态虽为他们的社会发展提供了安宁的环境，却也滋生出了一种崇尚诡辩、脱离现实的风气；为此，他已开始与太阳堡垒及联合王国开展公开贸易，以期让族人获得一些全新的视角。我停留的时间太短，不敢奢望能对这个社会作出全面剖析；我所观察到的唯一值得记录的深层洞见在于，他们对强健体魄的重视程度几乎与对智识的追求不相上下——这或许是因为，要想增强蒸汽科技的威力，既可以通过改进机械构造的效率来实现，也可以单纯靠自身的排气口强行喷出更多蒸汽。相应地，他们的政府也是通过一种显然折中了民主制度与血腥竞技的方式选举产生的（唯一的例外是特拉格拉玛国王统治的短暂时期，对此卡西罗斯只肯向我透露，那“对所有当事者而言都尴尬至极”）。虽说我不好断定这在更宏观的层面上反映了气之部族怎样的特质，但我觉得必须特别记上一笔：他们掌握了酿造苦艾酒的技艺，那是我尝过的最棒的苦艾酒。
 
-只可惜，我没能在这里研究足够长的时间，无法了解到更多内容了。卡西罗斯告诉我，他不能再陪我了，因为他已经安排好要与马基·埃亚尔的英雄会面——好像是说要把探索用远行传送门拿来作处理废弃物之用？不管怎样，尽管目前我们与气之部族的往来大多仍靠飞艇空投构装体来进行，但我们很快就有机会与更多族人当面接触，或许除我之外的其他外人不久也能获准亲眼一睹他们城市的风采。他们协助我们平定了克鲁克叛乱，并挫败了叛军首领强夺[b]焚灭号，无耻的天空肆虐者[/b]的企图，这足以保证在未来的漫长岁月里，他们都将是我们坚定的盟友。]], "_t")
+只可惜，我没能在这里研究足够长的时间，无法了解到更多内容了。卡西罗斯告诉我，他不能再陪我了，因为他已经安排好要与马基·埃亚尔的英雄会面——好像是说要把探索远行传送门拿来作处理废弃物之用？不管怎样，尽管目前我们与气之部族的往来大多仍靠飞艇空投构装体来进行，但我们很快就有机会与更多族人当面接触，或许除我之外的其他外人不久也能获准亲眼一睹他们城市的风采。他们协助我们平定了克鲁克叛乱，并挫败了叛军首领强夺[b]焚灭号，无耻的天空肆虐者[/b]的企图，这足以保证在未来的漫长岁月里，他们都将是我们坚定的盟友。]], "_t")
 t("Scholar Graynot's Assessment of the Species, Chapter 83: Wei...", "博学者格雷诺特关于人种的调查——第八十三章——Wei……", "_t")
 t("(This note had already caught fire when the paradox anomaly pulled it in from another timeline.  You only had time to read part of the title before it burned away completely.)", "（这张纸条在时空异常把它从另一条时间线拉过来时就已经着火了。你还没来得及看完标题，这张纸条已经被烧得一干二净。）", "_t")
-t("The Shunned Kruk", "遭排斥的克鲁克部族", "_t")
+t("The Shunned Kruk", "受排挤的克鲁克部族", "_t")
 t([[Our pride has never been held in high esteem by the others.  We were the backbone of Garkul's army, the supply-runners, the road-builders, the medics tending to the wounded - all roles that had to be done to support those who gloriously fought in the thick of battle...  Alas, all this meant is that the others only barely accepted our necessity, barely concealing their distaste for us "cowards" and "weaklings."  Garkul stood up for us whenever the opportunity arose, so their prejudices were a moot point until his defeat; unfortunately, once the Allied Kingdoms started pushing us back and attacking the fortified towns we'd built in Maj'Eyal, we took the blame for not making them strong enough to hold off all attackers.  "What good are they?"  Rak'shor once asked.  "Even when they're hiding behind us, they still can't make anything worthwhile!"  When it was revealed that our then-leader had held off the Allied Kingdoms at one of their strongholds to buy enough time for most of our Pride's women and children to retreat to Var'Eyal, by way of launching ancient Nargol golems into human ranks via trebuchet, the accusations of cowardice gave way to ones of selfishness and betrayal.  We kept quiet about them, hoping to change their minds when rebuilding Orcish towns in Var'Eyal, hoping that they would come to see reason when they had roofs over their heads and wells to drink from, courtesy of our Pride; it seemed to work for the time being.  We kept our distance from the others, building our own homes in a distant corner of the continent, and only sending small groups out to do minor repair and construction.  The walls we built were strong enough to keep the Sunwall forces from simply walking over them, and that seemed to be enough.
 
 Alas, this acceptance would neither grow nor last.  One fateful night, Grand Architect Kruk came running back after a meeting with the other leaders of the Prides, saying we had to leave immediately, and that the women had to go first.  To this day, we are not entirely certain what drove her to such a panic...  she only told us that we would never want peace with the other Prides if we knew what we were running from, and that we may need that peace someday.  We swiftly built a bridge to the Clork Peninsula over the next few days, looking back over our shoulders towards the other Prides as we worked, and on the night the last Orc made it across, Kruk set it ablaze with burning arrows.  On the distant shore, we could only see the torches of those who we had narrowly escaped.
@@ -37059,9 +37081,9 @@ t("A flying grapple pull %s into %s!", "飞爪将%s拉得撞上%s！", "logSeen"
 t([[You send a small steam-powered flying grapple to a target. The drone is homing so if the target moves it will follow.
 		When it reaches its target it deploys grapples in all directions around it in radius 4.
 		The grapples latch onto any foes and pull them toward the target. If they are stopped by a creature (or the target) both them and the creature take %0.2f physical damage.
-		]], [[向目标发射一枚小型蒸汽动力飞爪无人机械。无人机械会自动追踪，目标移动时会跟随。
-		命中目标后，无人机械朝周围 3 格范围内的各个方向发射金属飞爪，将敌人最多拉近 4 格。
-		飞爪会抓住范围内任何敌人，并将它们向目标拉扯。如果被其他生物（或目标本身）阻挡，两者均受到 %0.2f 物理伤害。
+		]], [[向目标发射一枚小型蒸汽飞爪装置。目标移动时，装置会自动追踪。
+		抵达目标后，装置向四周发射飞爪，覆盖半径 3 格。
+		飞爪抓住范围内的敌人，将其朝目标拉动至多 4 格。若途中撞上其他生物（包括目标），双方各受到 %0.2f 点物理伤害。
 		]], "tformat")
 t("Net Projector", "束网弹射器", "talent name")
 t("%s resists the net.", "%s抵抗了束网。", "logSeen")
@@ -37491,7 +37513,7 @@ t([[You have learned to fire while moving.
 		你用双持蒸汽枪开火（100%% 武器伤害，射程 -1），随后可以移动到相邻的一格（除非被定身或无法移动）。
 		该技能在冷却前最多能连续激活 %d 回合，耗时取决于蒸汽科技速度，或在移动时取决于移动速度，取较慢者。
 		扫射结束时，你可以立刻装填 %d 到 %d 发弹药（取决于你进行扫射的次数和弹药容量）。]], "tformat")
-t("Startling Shot", "惊吓射击", "talent name")
+t("Startling Shot", "惊魂射击", "talent name")
 t("%s misses %s shot.", "%s开了枪，%s这一枪射偏了。", "logSeen")
 t([[You deliberately fire a missing shot at a target, startling it for 3 turns.
 		If the target fails a mental save it instinctively recoils two steps back.
@@ -37884,7 +37906,7 @@ t([[You activate hidden springs to project a saw towards your foes.
 		The damage increases with your Steampower.]], [[你启动隐藏的弹簧，向敌人射出一片锯刃。
 锯刃直线路径上的任何生物都会受到 %0.2f 点物理伤害，并在 5 回合内额外受到相当于一半伤害的流血伤害。
 伤害随蒸汽强度提高。]], "tformat")
-t("Voltaic Bolt", "伏特电箭", "talent name")
+t("Voltaic Bolt", "电弧箭", "talent name")
 t([[Fires a bolt of lightning, doing %0.2f lightning damage.
 		The damage will increase with your Steampower.]], [[发射一枚闪电箭，造成 %0.2f 闪电伤害。
 		伤害受蒸汽强度加成。]], "tformat")
@@ -37995,12 +38017,12 @@ t([[You fire a special corrosive shot with your steamgun(s) at a target for %d%%
 		弹丸释放的酸液还会腐蚀目标，使其命中、闪避和护甲降低 %d 点。
 		此技能不会消耗弹药，因为弹丸本身就是弹药。
 		腐蚀强度随蒸汽强度提升。]], "tformat")
-t("Toxic Shell", "毒性弹", "talent name")
+t("Toxic Shell", "剧毒炮弹", "talent name")
 t("%s resists the toxin!", "%s抵抗了剧毒！", "logSeen")
 t([[You fire a special toxic shot with your steamgun(s) at a target for 100%% weapon damage as blight.
 		The shot will release heavy metals into the target, inflicting %0.2f blight damage per turn and reducing their global speed by %d%% for %d turns.
 		This talent does not use ammo as it is the ammo.
-		Toxin strength scales with Steampower.]], [[你使用蒸汽枪发射特殊毒性弹药，以枯萎属性对目标造成 100%% 武器伤害。
+		Toxin strength scales with Steampower.]], [[你使用蒸汽枪发射特殊剧毒弹药，以枯萎属性对目标造成 100%% 武器伤害。
 		弹药会向目标体内释放重金属，使其每回合受到 %0.2f 枯萎伤害，并使其整体速度降低 %d%%， 持续 %d 回合。
 		这个技能不消耗弹药，因为它本身就是弹药。
 		毒素强度受蒸汽强度加成。]], "tformat")
@@ -38177,11 +38199,11 @@ t([[Using psionic energies you temporarily alter your blood, turning it into mol
 		处于铁水血液状态时，所有近战命中你的生物都会受到 %0.2f 点火焰伤害；你的所有伤害抗性提高 %d%%， 且新施加于你的所有负面效果持续时间缩短 %d%%。
 		伤害随蒸汽强度提高。
 		]], "tformat")
-t("Mind Drones", "精神无人机械", "talent name")
+t("Mind Drones", "精神无人机", "talent name")
 t([[Melding psionics with steamtech you create 5 mind drones at your sides that fly towards your target.
 		If they encounter a creature they will latch on it and bore into its skull for 6 turns, disrupting its thoughts.
-		Disrupted creatures have %d%% chances to fail to use talents and suffer a -%d%% reduction to fear and sleep immunity.]], [[将灵能和蒸汽科技结合，你在身边制造 5 架精神无人机械飞向目标。
-		无人机械接触到生物时，会附着其上并钻入其颅骨 6 回合，干扰思考能力。
+		Disrupted creatures have %d%% chances to fail to use talents and suffer a -%d%% reduction to fear and sleep immunity.]], [[将灵能和蒸汽科技结合，你在身边制造 5 架精神无人机飞向目标。
+		无人机接触到生物时，会附着其上并钻入其颅骨 6 回合，干扰思考能力。
 		受影响的生物有 %d%% 几率使用技能失败，同时恐惧和睡眠免疫减少 %d%%。]], "tformat")
 t("Psionic Mirror", "灵能之镜", "talent name")
 t([[You cleanse your mind of %d mental debuffs.
@@ -38421,10 +38443,10 @@ t("All powers reduced by %d.", "全体强度下降%d。", "tformat")
 t("#Target# is drained of all powers.", "#Target#的全部强度被吸干了。", "_t")
 t("#Target# is more powerful.", "#Target#的强度恢复了。", "_t")
 t("disrupt", "干扰", "effect subtype")
-t("Mind Drone", "精神无人机械", "_t")
+t("Mind Drone", "精神无人机", "_t")
 t("Talents fail chance %d%%, fear and sleep immunity reduced by %d%%.", "技能失败率 %d%%，恐惧和睡眠免疫下降 %d%%。", "tformat")
-t("A mind drone bores into #Target#!", "一架精神无人机械钻入了#Target#！", "_t")
-t("#Target# is free from the mind drone.", "#Target#脱离精神无人机械影响。", "_t")
+t("A mind drone bores into #Target#!", "一架精神无人机钻入了#Target#！", "_t")
+t("#Target# is free from the mind drone.", "#Target#脱离精神无人机影响。", "_t")
 t("biologic", "生物", "effect subtype")
 t("save", "豁免", "effect subtype")
 t("Negative Biofeedback", "负反馈", "_t")
@@ -38487,8 +38509,8 @@ t("Mecharachnid out of sight", "视野外的机械蜘蛛", "_t")
 t("The Mecharachnid is out of sight of the annihilator; direct control will be lost!", "机械蜘蛛已脱离歼灭者视野；将失去直接控制！", "_t")
 t("#LIGHT_RED#You lost sight of your mecharachnid for too long; direct control is broken!", "#LIGHT_RED#你失去机械蜘蛛视野太久，直接控制被中断了！", "logPlayer")
 t("mecharachnid out of sight", "机械蜘蛛在视野外", "_t")
-t("Piloted", "被驾驶中", "_t")
-t("Currently piloted.", "当前正被驾驶。", "tformat")
+t("Piloted", "有人驾驶", "_t")
+t("Currently piloted.", "当前有驾驶员操控。", "tformat")
 t("#GREEN#%s takes direct control of their mecharachnid!", "#GREEN#%s直接控制机械蜘蛛！", "logSeen")
 t("Direct Control", "直接控制", "_t")
 t("Direct control by the pilot increases damage by %d%% and resistances by %d%%.", "机械蜘蛛被驾驶员直接控制，增加全部伤害 %d%%，增加全部抗性 %d%%。", "tformat")
@@ -38636,7 +38658,7 @@ t("+Net Projector", "+束网弹射器", "_t")
 t("#Target# is free from the net.", "#Target#从网中脱离了。", "_t")
 t("-Net Projector", "-束网弹射器", "_t")
 t("Molten Point", "融化点数", "_t")
-t("Pressure-enhanced Slashproof Combat Suit", "压力强化型防斩击作战服", "_t")
+t("Pressure-enhanced Slashproof Combat Suit", "增压防斩作战服", "_t")
 t("Molten Iron Blood", "铁水血液", "_t")
 t("All resistances increased by %d%%, all new detrimental effects reduced by %d%%, %0.2f fire splash damage.", "全部抗性提高 %d%%，新施加的负面效果持续时间缩短 %d%%，近战命中持有者的生物受到 %0.2f 点火焰伤害。", "tformat")
 t("#Target#'s blood turn into molten iron.", "#Target#的血液变成了融化的铁水。", "_t")
@@ -38721,7 +38743,7 @@ t("+AED", "+电击除颤器", "_t")
 t("#Target#'s AED deactivates.", "#Target#的电击除颤器解除了。", "_t")
 t("-AED", "-电击除颤器", "_t")
 t("%s's AED triggers!", "%s的电击除颤器触发了！", "logSeen")
-t("Burning Phosphorous", "燃烧的磷", "_t")
+t("Burning Phosphorous", "磷火灼烧", "_t")
 t("The target is covered in burning chemicals, taking %0.2f fire damage each turn. Subsequent shots deal %0.2f fire damage, and if they fall below 25%% life they have a %d%% chance to panic.", "目标身上沾满了燃烧的化学物质，每回合受到 %0.2f 火焰伤害。之后的射击会造成 %0.2f 火焰伤害；若目标生命值低于 25%%，则有 %d%% 的几率慌乱逃跑。", "tformat")
 t("#F53CBE#%s resists the fear.", "#F53CBE#%s抵抗恐惧。", "logSeen")
 t("#F53CBE#%s panics and flees from %s!", "#F53CBE#%s恐惧，逃离了%s！", "logSeen")
@@ -38850,7 +38872,7 @@ t("Voltaic Shell", "伏特弹", "_t")
 t("A special shot that releases electricity on impact.", "击中时可以放出电流的特殊弹头。", "_t")
 t("Botanical Shell", "植物弹", "_t")
 t("A special shot grows moss on impact.", "击中时会长出苔藓的特殊弹头。", "_t")
-t("Toxic Shell", "毒性弹", "_t")
+t("Toxic Shell", "剧毒炮弹", "_t")
 t("A special shot that contains a deadly toxin.", "带有致命毒素的特殊弹头。", "_t")
 t("Rocket Boots", "火箭靴", "_t")
 t("Attach small steam rocket to your boots, granting faster movement and leaving a trail of fire to burn those foolish enough to follow you.", "在你的脚下绑上小型的蒸汽火箭，给你更快的移动速度，并留下一道火焰轨迹，灼烧那些胆敢跟在你背后的傻瓜。", "_t")
@@ -39075,7 +39097,7 @@ t("Arch-Merchant Kaltor", "大商人卡托尔", "entity name")
 t("A well dressed giant, covered in gold, gems and fineries. Also wielding nasty looking guns at his sides. He seems to look strangely friendly while eyeing your gold purse.", "一个衣着考究的巨人，浑身金银珠宝、华贵饰物，腰间还别着几把外形凶恶的枪。他一边打量你的钱袋，一边露出异样友善的神情。", "_t")
 t("Kaltor", "卡托尔", "_t")
 t("As Kaltor falls you quickly grab a big golden key from his waist. Surely this opens the chests.", "卡托尔倒下时，你迅速从他腰间取走了一把巨大的黄金钥匙。显然这能打开他的宝箱。", "_t")
-t("Pressure-enhanced Slashproof Combat Suit", "压力强化型防斩击作战服", "entity name")
+t("Pressure-enhanced Slashproof Combat Suit", "增压防斩作战服", "entity name")
 t("steam-enhanced leather coat", "蒸汽强化皮衣", "_t")
 t("A simple leather armour of excellent facture that has been craftily enhanced with hidden miniature steam engines to enhance reflexes and provide safety features.", "一件制作精良的简洁皮甲，巧妙嵌入了隐藏的微型蒸汽引擎，既能提升反应速度，又提供了多项安全功能。", "_t")
 t("When you take a hit of more than 10% of your total life the suit's motors activate for the next turn, displacing you before any blow could hit you.", "当你受到超过总生命值 10% 的单次伤害后，作战服的马达会启动一回合，让你移位闪开期间受到的首次伤害。", "_t")
@@ -39146,7 +39168,7 @@ t("Maltoth the Mad", "疯狂者玛尔托斯", "entity name")
 t("This wretched human seems stuck in temporal flux.", "这个可怜的人似乎在时间的洪流中被困住了。", "_t")
 t("and dispersed across the timelines", "并将其分散到各个世界线", "_t")
 t("Pocket of Distorted Time", "扭曲时间之隙", "_t")
-t("Time-locked Vault", "时间锁定宝库", "_t")
+t("Time-locked Vault", "时锁宝库", "_t")
 t("bottom of forest", "森林的底部", "entity name")
 t("primal tree", "远古树木", "entity name")
 t("tall thick primal tree", "高大茂密的远古树木", "entity name")
@@ -39200,8 +39222,8 @@ t("#PURPLE#%s shouts: 'YOU DO NOT GET AWAY!'", "#PURPLE#%s叫着：“你逃不�
 t("Amakthel's Eye", "阿马克泰尔的眼睛", "entity name")
 t("spiked tentacle", "尖刺触手", "entity name")
 t("A huge tentacle, ready to crush you with its many spikes.", "一个巨大的触手，准备用它的许多尖刺粉碎你。", "_t")
-t("oozing tentacle", "粘液触手", "entity name")
-t("Ooze pours out of this disgusting tentacle.", "粘液从这个恶心的触手中渗出。", "_t")
+t("oozing tentacle", "黏液触手", "entity name")
+t("Ooze pours out of this disgusting tentacle.", "黏液从这条恶心的触手中涌出。", "_t")
 t("eyed tentacle", "带眼触手", "entity name")
 t("A single malevolent eye is set atop this tentacle. And it watches you.", "触手上长着一只恶毒的眼睛。它正紧盯着你。", "_t")
 t("Sher'Tul High Priest", "夏·图尔高阶祭司", "entity name")
@@ -39267,7 +39289,7 @@ t("orc guard", "兽人守卫", "entity name")
 t("Commander Fralor", "指挥官法罗尔", "entity name")
 t("This heavily armored steam giant carries a huge battleaxe, swinging it menacingly towards you.", "这个身披重甲的蒸汽巨人手持一柄巨大的战斧，正恶狠狠地朝你挥舞。", "_t")
 t("Metash the Maulotaur", "玛诺陶梅塔什", "entity name")
-t("The Shunned Kruk", "遭排斥的克鲁克部族", "entity name")
+t("The Shunned Kruk", "受排挤的克鲁克部族", "entity name")
 t("A history lesson.", "历史课。", "_t")
 t("Yeti Mind Controller", "雪人精神控制仪", "entity name")
 t("This device seems to be designed to 'hack' the mind of a wild yeti to make it able to be used as a weapon of war.", "该装置似乎是为了“侵入”荒野雪人的心智而设计的，以便将其用作战争武器。", "_t")
