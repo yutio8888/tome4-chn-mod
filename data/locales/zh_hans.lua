@@ -14140,6 +14140,7 @@ t([[When a creature enters your expanding Cosmic Cycle, you heal %d life at the 
 		The healing will scale with your Spellpower.]], [[宇宙圈膨胀期间，每当有生物进入其中，你会在下回合开始时恢复 %d 点生命值。
 		宇宙圈收缩期间，每当有生物离开其中，你会在下回合开始时使自身一个负面效果的持续时间减少 %d 回合。
 		治疗量受法术强度加成。]], "tformat")
+t("Epoch", "纪元更迭", "talent name")
 t("%s resists the blindness!", "%s抵抗了致盲！", "logSeen")
 t([[While your cosmic cycle is expanding, creatures in its radius have a %d%% chance to suffer the effects of aging; pinning, blinding, or confusing them for 3 turns.
 		While your cosmic cycle is contracting, creatures in its radius suffer from age regression; reducing their three highest stats by %d.
@@ -15504,6 +15505,7 @@ t([[You displace %d%% of any damage you receive onto a random bleeding enemy wit
 #{italic}#All living things are linked by blood. It is one river, flowing through all.#{normal}#]], [[你将所受伤害的 %d%% 转移至 5 格内随机一名流血敌人身上。转移过去的伤害会变为原来的 %d%% 。
 
 #{italic}#一切生灵皆因鲜血相连。那是同一条大河，奔流于万物之中。#{normal}#]], "tformat")
+t("Splatter Sigils", "溅射咒印", "talent name")
 t([[When you kill an enemy, their death forms a cursed magical pattern on the ground. This creates a circle of radius %d which blinds enemies and deals them %0.2f light damage, while giving you %d positive energy per turn. The circle lasts for %d turns.
 							The damage will increase with your Spellpower.
 							The duration of the circle can be increased by a critical hit.
@@ -17825,7 +17827,6 @@ section "mod-tome/data/talents/misc/tutorial.lua"
 
 t("%s resists the shove!", "%s抵抗了推挤！", "logSeen")
 t("Give the target a good old-fashioned shove, knocking it back a square.", "结结实实地推目标一把，将它击退一格。", "tformat")
-t("Mana Gale", "法力风暴", "talent name")
 t("%s is knocked back by the gale!", "%s被大风吹退了！", "logSeen")
 t("%s remains firmly planted in the face of the gale!", "%s在大风中依然稳稳站立！", "logSeen")
 t("Conjure up a powerful magical wind, pushing the target back a distance of %d.", "施放一股强力的魔法风暴，将目标击退 %d 格。", "tformat")
@@ -18681,7 +18682,6 @@ t([[Forge a guardian from your thoughts alone.  Your guardian's primary stat wil
 		技能等级 1 时，你可以塑造一名身着皮甲的威猛弓箭手；技能等级 3 时，塑造一名手持双手武器的强大战士；技能等级 5 时，塑造一名使用剑盾的强健盾战士。
 		具象之弧只能维持在 %d 格范围内，超出此范围时会在你身边重新实体化。
 		同一时间只能有一种具象之弧处于激活状态，属性加成会随你的精神强度提高。]], "tformat")
-t("Over Mind", "思维支配", "talent name")
 t("You must have an active Thought-Form to use this talent!", "你必须维持一种具象之弧才能使用该技能！", "logPlayer")
 t([[Take direct control of your active thought-form, improving its damage, attack speed, and maximum life by %d%%, but leaving your body a defenseless shell.
 		At talent level 1, any Feedback your Thought-Forms gain will be given to you as well. At level 3, your Thought-Forms gain a bonus to all saves equal to your Mental Save. At level 5, they gain a bonus to all damage equal to your bonus mind damage.
@@ -22944,7 +22944,7 @@ Can you identify the new mechanic?
 section "mod-tome/data/texts/tutorial/stats-tier/tier1.lua"
 
 t([[If you don't notice anything, try examining each monster's tooltip immediately after using Mana Gale on it.
-]], [[如果你没发现什么，试试对每一个敌人使用法力风暴后，立即查看它的鼠标提示。
+]], [[如果你没发现什么，试试对每一个敌人使用魔法风暴后，立即查看它的鼠标提示。
 ]], "_t")
 
 ------------------------------------------------
@@ -23056,7 +23056,7 @@ The effects last one turn per tier difference in the attacker's and defender's #
 
 精神效果造成“思维封锁”效果。
 
-攻击方的 #GOLD#战斗属性#WHITE# 每高出防御方一个层级，这些效果就持续 1 回合。例如，以 #8d55ff#层级 5#WHITE# #LIGHT_GREEN#法术强度#WHITE# 对一个 #B4B4B4#层级 1#WHITE# #LIGHT_GREEN#物理豁免#WHITE# 的目标施放法力风暴，会施加持续 4 回合的“失去平衡”效果。
+攻击方的 #GOLD#战斗属性#WHITE# 每高出防御方一个层级，这些效果就持续 1 回合。例如，以 #8d55ff#层级 5#WHITE# #LIGHT_GREEN#法术强度#WHITE# 对一个 #B4B4B4#层级 1#WHITE# #LIGHT_GREEN#物理豁免#WHITE# 的目标施放魔法风暴，会施加持续 4 回合的“失去平衡”效果。
 
 ]], "_t")
 
@@ -27074,7 +27074,7 @@ section "mod-tome/data/zones/town-shatur/npcs.lua"
 
 t("Catch @himher@!", "抓住@himher@！", "_t")
 t("thalore hunter", "自然精灵猎人", "entity name")
-t("thalore wilder", "自然精灵自然师", "entity name")
+t("thalore wilder", "自然精灵荒野行者", "entity name")
 
 ------------------------------------------------
 section "mod-tome/data/zones/town-shatur/traps.lua"
@@ -27125,7 +27125,7 @@ section "mod-tome/data/zones/tutorial-combat-stats/grids.lua"
 t("Lobby Portal", "大厅传送门", "entity name")
 t("This portal will bring you back to the Tutorial Lobby.", "这道传送门将把你带回教程大厅。", "_t")
 t("Enter the portal back to the lobby?", "你要进入传送门返回大厅吗？", "_t")
-t("Sign", "标志", "entity name")
+t("Sign", "告示牌", "entity name")
 t("Contains a snippet of ToME wisdom.", "蕴含着一则 ToME 的智慧箴言。", "_t")
 t("Causes the player's brain to jettison all recently-acquired knowledge.", "可以净化玩家的大脑，使玩家遗忘所有最近所学的技能。", "_t")
 t("#VIOLET#You feel unenlightened.", "#VIOLET#你感到自己尚未获得启蒙。", "logPlayer")
@@ -27133,8 +27133,9 @@ t("Rune of Enlightenment: Shove", "启蒙符文：击退攻击", "entity name")
 t("Teaches the player 'Shove'.", "可习得技能“击退攻击”。", "_t")
 t("#VIOLET#You have learned the talent Shove.", "#VIOLET#你学会了技能击退攻击。", "logPlayer")
 t("#VIOLET#The sound of an ancient door grinding open echoes down the tunnel!", "#VIOLET#古老大门摩擦开启的声响在通道中回荡！", "logPlayer")
-t("Teaches the player 'Mana Gale'.", "可习得技能“法力风暴”。", "_t")
-t("#VIOLET#You have learned the talent Mana Gale.", "#VIOLET#你学会了技能法力风暴。", "logPlayer")
+t("Rune of Enlightenment: Mana Gale", "启蒙符文：魔法风暴", "entity name")
+t("Teaches the player 'Mana Gale'.", "可习得技能“魔法风暴”。", "_t")
+t("#VIOLET#You have learned the talent Mana Gale.", "#VIOLET#你学会了技能魔法风暴。", "logPlayer")
 t("Teaches the player 'Telekinetic Punt'.", "可习得技能“念力推送”。", "_t")
 t("#VIOLET#You have learned the talent Telekinetic Punt.", "#VIOLET#你学会了技能念力推送。", "logPlayer")
 t("Rune of Enlightenment: Blink", "启蒙符文：闪烁", "entity name")
@@ -27189,6 +27190,7 @@ section "mod-tome/data/zones/unhallowed-morass/grids.lua"
 t([[The rift has brought you back to Point Zero, and the source of the disturbances.
 A temporal defiler is attacking the town, all the Keepers in range are attacking it!]], [[这个裂隙将你带回到了零点圣域，你看到了这些混乱的源头。
 一只时空污秽魔正在攻击圣域，附近所有的现实守护者都在攻击它！]], "_t")
+t("crack in spacetime", "时空裂缝", "entity name")
 
 ------------------------------------------------
 section "mod-tome/data/zones/unhallowed-morass/npcs.lua"
@@ -28410,6 +28412,7 @@ t("standby", "待命", "_t")
 t("unseen", "未探索区域", "_t")
 t("sunwell", "太阳井", "entity name")
 t("moonwell", "月亮井", "entity name")
+t("shortcut to chapter \"%s\"", "章节捷径：“%s”", "tformat")
 t("Exit menu", "退出菜单", "_t")
 t("Talk to people", "在聊天频道发言", "_t")
 t("Toggle list of seen creatures", "开关视野内生物列表", "_t")
@@ -30661,7 +30664,7 @@ t("Win without having saved Kroshkkur, Derth, the lost merchant, Melinda and lad
 t("Sequence Master", "序列大师", "achievement name")
 t("Use 5 different glyph sequences.", "使用5种不同的符文序列。", "_t")
 t("Is that how it feels to be an escort quest?!", "这就是被护送的感受么？！", "achievement name")
-t("Got saved from death in the Godfeaster by Malyu and managed to escape.", "在噬神者中被马虑从死亡边缘救下，并成功逃脱。", "_t")
+t("Got saved from death in the Godfeaster by Malyu and managed to escape.", "在噬神者中被玛露从死亡边缘救下，并成功逃脱。", "_t")
 t("Not Really Yourself", "并非自我", "achievement name")
 t("Let a parasitic horror take over your body and watch it grow in power.", "让寄生恐魔占据身体，日渐强大。", "_t")
 t("Myths of an age past", "神代奥秘", "achievement name")
@@ -30739,10 +30742,10 @@ t("Who..what.. YES!", "是谁…什么…对！我在里面！", "_t")
 t([[#DARK_SEA_GREEN##{italic}#As the sack gets cut and you regain your mobility you see your savior is some kind of adventurer, she was probably eaten by the Godfeaster too.#{normal}##LAST#
 This thing ate you too? Hey, at least you've got company. Name's Malyu, I've been stuck in here for a few days now and had to tough it out alone. I was about to go for this thing's brain when you showed up. What say we team up and get out of here together?
 ]], [[#DARK_SEA_GREEN##{italic}#袋子被割开后，你恢复了行动能力。你发现救你的是位冒险者，看来她也被噬神者吞进了肚里。#{normal}##LAST#
-这家伙也把你给吞了？嘿，至少你现在有个伴了。我叫马虑，被困在这里好几天了，一直只能孤身硬撑。我正打算去直捣这家伙的大脑，结果碰上了你。咱们联手逃出这里怎么样？
+这家伙也把你给吞了？嘿，至少你现在有个伴了。我叫玛露，被困在这里好几天了，一直只能孤身硬撑。我正打算去直捣这家伙的大脑，结果碰上了你。咱们联手逃出这里怎么样？
 ]], "_t")
 t("I am glad for the help, you saved me. Let's kill this thing and get out!", "感谢你的帮助，你救了我。我们一起杀了这个怪物，逃出去吧！", "_t")
-t("Malyu", "马虑", "_t")
+t("Malyu", "玛露", "_t")
 t([[#YELLOW_GREEN##{bold}#Suddenly the strange metallic device emits some beeps and starts to speak. Somehow.#{normal}##LAST#
 Uplink established with remote satellite. Activating emergency communication array.
 Current user does not match with previous user records. Performing scan.]], [[#YELLOW_GREEN##{bold}#突然，这台奇怪的金属装置发出一阵哔哔声，不知怎么回事，竟然开口说话了。#{normal}##LAST#
@@ -30860,32 +30863,32 @@ t("open maggot door", "打开的蛆虫门", "entity name")
 t("scourge", "天谴", "entity subtype")
 t("creep", "菌毯", "entity name")
 t("tentacle 'tree'", "触手“树”", "entity name")
-t("slimy_godfeaster", "史莱姆噬神者", "entity subtype")
-t("slimy_godfeaster wall", "史莱姆噬神者墙", "entity name")
-t("slimy_godfeaster door", "史莱姆噬神者门", "entity name")
-t("open slimy_godfeaster door", "打开的史莱姆噬神者门", "entity name")
+t("slimy_godfeaster", "黏液噬神者", "entity subtype")
+t("slimy_godfeaster wall", "黏液噬神者墙", "entity name")
+t("slimy_godfeaster door", "黏液噬神者门", "entity name")
+t("open slimy_godfeaster door", "打开的黏液噬神者门", "entity name")
 t("strange tentacle 'tree'", "奇怪的触手“树”", "entity name")
 t("Tentacle Tree", "触手树", "_t")
-t("blob", "生物质团", "entity subtype")
+t("blob", "细胞团", "entity subtype")
 t("Ewwww.", "呕……", "_t")
-t("plasmic disruptor", "浆胞破坏者", "entity name")
+t("plasmic disruptor", "质浆破坏细胞", "entity name")
 t("A green oozing defence cell of the Maggot.", "这团绿泥是巨大蛆虫的防御细胞。", "_t")
-t("mastocytic feeder", "肥大胞吞噬者", "entity name")
+t("mastocytic feeder", "摄食型肥大细胞", "entity name")
 t("A reddish attack cell that will crawl to you to distract you while the rest of the organism attacks.", "一团红色的攻击细胞，它会爬到你的身边，在这个生物体的其余部分发动攻击时分散你的注意力。", "_t")
 t("protoplasmic controller", "原生质操控者", "entity name")
 t("Acid. Fire. Pain.", "酸液。火焰。痛苦。", "_t")
-t("dendritic hemospinner", "树突胞织血者", "entity name")
+t("dendritic hemospinner", "树突织血细胞", "entity name")
 t("This strange cell can somehow connect to Eyal itself.", "这个奇怪的细胞似乎能以某种方式与埃亚尔本身相连。", "_t")
-t("acidic digestor", "酸胞消化者", "entity name")
+t("acidic digestor", "酸液消化细胞", "entity name")
 t("You look like nutriments.", "你看起来像是养分。", "_t")
-t("protosentient globula", "原知觉球体", "entity name")
+t("protosentient globula", "初具感知的原生质球", "entity name")
 t("A huge globula of protoplasma. You can feel a kind of protosentience emanating from it, and you can tell it is hungry.", "一个巨大的原生质球体。你能感觉到它正散发出某种原始意识，也能看出它非常饥饿。", "_t")
-t("corrupted plasmic disruptor", "腐化的浆胞破坏者", "entity name")
-t("corrupted mastocytic feeder", "腐化的肥大胞吞噬者", "entity name")
+t("corrupted plasmic disruptor", "腐化的质浆破坏细胞", "entity name")
+t("corrupted mastocytic feeder", "腐化的摄食型肥大细胞", "entity name")
 t("corrupted protoplasmic controller", "腐化的原生质操控者", "entity name")
-t("corrupted dendritic hemospinner", "腐化的树突胞织血者", "entity name")
-t("corrupted acidic digestor", "腐化的酸胞消化者", "entity name")
-t("corrupted protosentient globula", "腐化的原知觉球体", "entity name")
+t("corrupted dendritic hemospinner", "腐化的树突织血细胞", "entity name")
+t("corrupted acidic digestor", "腐化的酸液消化细胞", "entity name")
+t("corrupted protosentient globula", "腐化的初具感知的原生质球", "entity name")
 t("The One That Hunts", "狩猎者", "entity name")
 t("The relentless hunter. It never gives up, never surrenders.", "不息的狩猎者，它永不放弃，永不投降。", "_t")
 t("searing horror", "灼光恐魔", "entity name")
@@ -30929,8 +30932,8 @@ t("gods", "神", "entity subtype")
 t("godslayers", "弑神者", "entity subtype")
 t("Robe of the Worm", "蠕虫长袍", "entity name")
 t("worm", "蠕虫", "entity short_name")
-t("Rags of the Sanctuary", "庇护所敝衣", "entity name")
-t("rags", "敝衣", "entity short_name")
+t("Rags of the Sanctuary", "庇护所布衣", "entity name")
+t("rags", "布衣", "entity short_name")
 t("tool", "工具", "entity subtype")
 t("Bizzare Contraption", "奇怪的装置", "entity name")
 t("bizzare contraption", "奇怪的装置", "_t")
@@ -30940,7 +30943,7 @@ t("The Bizzare Contraption fully absorbs the blow (%0.2f damage absorbed).", "�
 t("#{italic}##LIGHT_GREEN#Enabling protective electromagnetic barrier and real time health monitoring.#{normal}#", "#{italic}##LIGHT_GREEN#已开启保护性电磁屏障和实时健康监测。#{normal}#", "logPlayer")
 t("Fanged Collar", "利牙项环", "entity name")
 t("It's a head... but is it yours?", "这是一颗头颅……但它是你的吗？", "_t")
-t("Spinal Cage", "脊笼", "entity name")
+t("Spinal Cage", "脊柱笼甲", "entity name")
 t("gross mass of spinal matter", "一大团脊柱物质", "_t")
 t("A gross mass of spinal matter hastily assembled into armour.", "一大团令人作呕的脊柱组织，被人匆忙拼凑成了护甲。", "_t")
 t("Infused Cerebrum", "被灌注的大脑", "entity name")
@@ -31103,10 +31106,10 @@ t("Seeds of the Black Tree", "黑色树之种", "entity name")
 t("corrupt stone", "被污染的石头", "_t")
 t("This writhing mass of tentacles appears to have infested a mindstar, creating some bizarre fusion between natural and unnatural. The once clear gem now seems more like a shard of black obsidian with tentacles striking out from it like whips. You do not want to think of the implications of this horror being able to fuse with Nature itself.", "这团扭曲的触手似乎寄生在了一块灵晶上，在自然与非自然之间形成了一种奇异的融合。曾经清澈的宝石现在看起来更像一块黑曜石碎片，触手从中向外抽击，宛如鞭子一般。你不愿去细想：恐魔竟能与自然本身融合，这意味着什么。", "_t")
 t("15% chance to cast Tendrils Eruption level 3 on your target", "15%几率对目标施放等级3的触手地狱", "_t")
-t("That Which Teaches History", "教历史的东西", "entity name")
+t("That Which Teaches History", "历史教师", "entity name")
 t("The Face of the Deep", "深渊之貌", "entity name")
 t("The Crawler", "爬行者", "entity name")
-t("The Sightless Acolyte", "盲目的侍僧", "entity name")
+t("The Sightless Acolyte", "无目侍僧", "entity name")
 t("The One That Defends", "防御者", "entity name")
 t("The Conjointed", "合体者", "entity name")
 t("book", "书", "entity subtype")
@@ -32963,7 +32966,7 @@ t("oblivion", "毁灭", "talent type")
 t("Channel the essence of entropy to reduce your foes to dust.", "引导熵的本质，将你的敌人化为灰烬。", "_t")
 t("rift", "裂隙", "talent type")
 t("Tear holes in space and time to unleash devastating forces on your foes.", "在时空中撕开裂口，向敌人释放毁灭性的力量。", "_t")
-t("chronophage", "噬宙", "talent type")
+t("chronophage", "噬时", "talent type")
 t("Feast upon the ruined timelines of your enemies.", "吞噬你敌人被毁的时间线。", "_t")
 t("scourge drake", "天谴龙", "talent type")
 t("Take on the defining aspects of a Scourge Drake.", "获得天谴龙的标志性特征。", "_t")
@@ -33287,7 +33290,7 @@ t("You must target a void rift.", "你必须瞄准虚空裂隙。", "logPlayer")
 t([[You briefly open a tunnel through spacetime, teleporting to a void rift in range %d. This destroys the rift, granting you a shield for %d turns absorbing %d damage.
 		The damage absorbed will scale with your Spellpower]], [[你短暂地在时空中打开一个通道，传送到范围 %d 内的一个虚空裂隙。这将摧毁那个虚空裂隙，使你获得一个可吸收 %d 点伤害、持续 %d 回合的护盾。
 		护盾吸收的伤害随法术强度提升。]], "tformat", {1, 3, 2})
-t("Pierce the Veil", "刺破境界", "talent name")
+t("Pierce the Veil", "刺穿帷幕", "talent name")
 t("nether breach", "彼世裂隙", "_t")
 t("temporal vortex", "时空漩涡", "_t")
 t("dimensional gateway", "维度之门", "_t")
@@ -34044,7 +34047,7 @@ t("previous chapter", "上一章", "entity name")
 t("next chapter", "下一章", "entity name")
 t("#YELLOW#You hear a terrible shriek!", "#YELLOW#你听到了可怕的尖叫！", "say")
 t("#CRIMSON#You hear a terrible shriek, followed by the rustling of pen and papers.  You feel the guardian of this place grow in power.", "#CRIMSON#你听到一声可怕的尖叫，接着是纸笔摩擦的沙沙声。你感到此地的守护者变得更加强大了。", "say")
-t("The One That Writes", "写故事的东西", "entity name")
+t("The One That Writes", "故事撰写者", "entity name")
 t("Even as this creature focuses its attention on you, many of its tentacles are preoccupied with writing letters onto sheets of strange, wispy parchment. With every word it finishes, the environment around you changes its shape, objects become more defined and patches of ground appear to be more detailed. You don't want to know the ending it has planned for your story.", "即便这个生物将注意力集中在你身上，它的许多触手仍忙着在一张张奇异而缥缈的羊皮纸上书写文字。每写完一个词，你周围的环境便随之变形，物体变得更加清晰，地面也浮现出更多细节。你绝不会想知道它为你的故事安排了怎样的结局。", "_t")
 t("and written off the story", "并将其从故事里抹去", "_t")
 t("A page of the tome.", "书页。", "_t")
@@ -34084,7 +34087,7 @@ Thoughts treasured when they are alone.
 
 #RED#阅读此书会在5回合内将你慢慢拉入其中。]], "_t")
 t("The Place Which Does Not Exist", "不存在的地方", "_t")
-t("shortcut to chapter", "近路：到章节", "entity name")
+t("shortcut to chapter", "章节捷径", "entity name")
 t("#YELLOW#As you close the book you feel the castle shaking.", "#YELLOW#当你合上这本书时，你感到城堡在摇晃。", "say")
 t("#CRIMSON#As you close the book the castle shakes again and this time feels more ... 'solid'.", "#CRIMSON#当你合上这本书时，城堡再次震颤起来，这一次感觉更加……“坚实”。", "say")
 t("locked chest", "上锁的箱子", "entity name")
@@ -34178,7 +34181,7 @@ t("maggot's nerval spine", "蛆虫的神经脊髓", "entity name")
 t("%s (corrupted)", "腐化的%s", "tformat")
 t("The Divine Writhing Mass", "神性蠕动肉团", "entity name")
 t("Once the nervous system of the Maggot, it transformed into something... else after the Maggot ate some remains of a long dead god. If severed the Godfeaster will surely wither and die.", "这曾经是巨大蛆虫的神经系统，在蛆虫吃下某个死去已久的古神的部分残骸之后，它变成了某种……别的东西。如果将其切断，噬神者必将枯萎死去。", "_t")
-t("Malyu", "马虑", "entity name")
+t("Malyu", "玛露", "entity name")
 t("This gritty adventurer saved you.", "这个勇敢的冒险家救了你。", "_t")
 t("log entry", "日志条目", "entity name")
 t("strange piece of organic matter", "一块奇怪的有机物质", "entity name")
@@ -34614,7 +34617,7 @@ t("The Dead God Rests", "亡神沉眠", "achievement name")
 t("You have defeated the Sher'tul Priest trying to resurrect Amakthel, saving both the Prides and the world.", "你消灭了试图复活阿马克泰尔的夏·图尔牧师，拯救了部落和世界。", "_t")
 t("To the Bitter End", "直至最后", "achievement name")
 t("You have destroyed the last remnants of the Atmos Tribe, ending their civilization.", "你消灭了气之部族最后的残部，终结了他们的文明。", "_t")
-t("Imp'ing Away", "飞走的小鬼", "achievement name")
+t("Imp'ing Away", "一炮轰飞小鬼", "achievement name")
 t("You have spared the last remnants of the Atmos Tribe, showing mercy where others gave none to the orcs.", "你饶恕了气之部族最后的残部，展现了兽人未曾得到的仁慈。", "_t")
 t("Empyreal", "高天者", "birth descriptor name")
 t("#LIGHT_BLUE# * +6 Magic, +0 Willpower, +0 Cunning", "#LIGHT_BLUE# * +6 魔力，+0 意志，+0 灵巧", "_t")
@@ -35183,8 +35186,8 @@ t("shiny metallic cloak", "闪亮的金属披风", "_t")
 t("This strange sheet of metal flows with the wind just like a normal cloak. Whoever crafted it was a true master.", "这片奇特的金属如同普通的披风一样随风摆动。打造它的人无疑是一位大师。", "_t")
 t(" of tinkering (#STATBONUS#)", "工匠之(#STATBONUS#)", "entity name")
 t("tinker", "工匠", "entity keyword")
-t("gunslinger's ", "快枪手的", "entity name")
-t("gunslinger", "快枪手", "entity keyword")
+t("gunslinger's ", "枪手的", "entity name")
+t("gunslinger", "枪手", "entity keyword")
 t("strafer's ", "扫射的", "entity name")
 t("strafer", "扫射", "entity keyword")
 t(" of life draining", "吸血之", "entity name")
@@ -40123,8 +40126,8 @@ Inside it is engraved the phrase #{italic}#"To Aeryn, my love, my life. Yours fo
 t("You feel something is #{bold}#very wrong#{normal}# with this ring.", "你感觉这个戒指#{bold}#非常不对劲#{normal}#。", "_t")
 t("Crimson Templar John", "血色圣殿骑士约翰", "_t")
 t("Caves of Morning (%d)", "晨曦洞穴（%d）", "tformat")
-t("giant mole hull", "巨大的鼹鼠外壳", "entity name")
-t("breach into the giant mole hull", "通往巨大的鼹鼠内部的缺口", "entity name")
+t("giant mole hull", "巨型机械鼹鼠的机身", "entity name")
+t("breach into the giant mole hull", "通往巨型机械鼹鼠内部的缺口", "entity name")
 t("dug rubble", "挖出的碎石", "entity name")
 t("Haze Commander Parmor", "阴霾指挥官帕默", "entity name")
 t("The Commander of the G.E.M. this noble looking giant looks down upon you in contempt. She wields two huge rotating saws still covered in various horror entrails.", "G.E.M.的指挥官。这位气度高贵的巨人正满怀轻蔑地俯视着你。她双持两把巨大的旋转圆锯，上面还沾满各种恐魔的内脏。", "_t")

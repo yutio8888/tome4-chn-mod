@@ -8,8 +8,8 @@
 
 | 部分 | 说明 |
 |---|---|
-| 核心 tome 译文 | 8,836 条覆盖/新增条目（相对官方中文 locale） |
-| 引擎译文 | 222 条与官方中文 engine locale 不同的条目（游戏内对话框、日志、日期等；启动菜单仍为官方译文） |
+| 核心 tome 译文 | 8,838 条覆盖/新增条目（相对官方中文 locale） |
+| 引擎译文 | 223 条与官方中文 engine locale 不同的条目（游戏内对话框、日志、日期等；启动菜单仍为官方译文） |
 | 官方 DLC 译文 | Ashes of Urh'Rok 743、Cults of Entropy 1,569、Embers of Rage 3,149，共 5,461 条 |
 | Nullpackreloaded 支持 | 443 条译文 + 特殊物品运行时挂钩 |
 | 随机怪物/随机神器中文命名与游戏内「汉化」选项页 | 按种族文化分组的随机稀有/史诗/Boss 怪物中文命名、按材质与元素主题叙事词池生成的随机神器中文命名，以及游戏选项新增「汉化」设置页（两条独立实时开关，关闭即回退原名、重开还原中文名，不污染存档与随机数）（`data/chn_*.lua` + `hooks/random_boss_names.lua` + `hooks/random_artifact_names.lua` + `hooks/chn_options.lua`） |
