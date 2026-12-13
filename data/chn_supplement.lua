@@ -113,3 +113,32 @@ Default is enabled. Only takes effect when the game language is Simplified Chine
 When disabled, all random artifacts immediately display their original names. Re-enabling immediately restores their Chinese names.#WHITE#]], [[在简体中文模式下，为已鉴定的随机神器生成契合材质与元素主题的中文名称。
 默认开启，仅当游戏语言为简体中文时生效。
 关闭后，所有随机神器将立即显示原版名称；再次开启时立即恢复中文名称。#WHITE#]], "_t")
+--section "bare talent and effect texts"
+-- Resource pool talents (data/talents/misc/misc.lua) define info as a plain
+-- string; superload/engine/interface/ActorTalents.lua translates it in
+-- newTalent, so only the translations are needed here.
+t("Allows you to have an energy pool. Energy is used to perform psionic manipulations.", "使你拥有灵能槽。灵能值用于施展灵能操控。", "_t")
+t("Allows you to have a Feedback pool. Feedback is used to power feedback and discharge talents.", "使你拥有反馈值槽。反馈值用于驱动反馈系和释放系技能。", "_t")
+t("Allows you to have a mana pool. Mana is used to cast all spells.", "使你拥有法力值槽。施放所有法术都需要法力值。", "_t")
+t("Allows you to have a soul pool. Souls are used to cast necrotic spells.", "使你拥有灵魂槽。灵魂用于施放死灵法术。", "_t")
+t("Allows you to have a vim pool. Vim is used by corruptions.", "使你拥有活力值槽。堕落系技能需要消耗活力值。", "_t")
+t("Allows you to have a stamina pool. Stamina is used to activate special combat attacks.", "使你拥有体力值槽。体力值用于发动特殊战斗技巧。", "_t")
+t("Allows you to have an equilibrium pool. Equilibrium is used to measure your balance with nature and the use of wild gifts.", "使你拥有失衡值槽。失衡值衡量你与自然的平衡程度，以及你对自然天赋的使用。", "_t")
+t("Allows you to have a positive energy pool.", "使你拥有正能量值槽。", "_t")
+t("Allows you to have a negative energy pool.", "使你拥有负能量值槽。", "_t")
+t("Allows you to have a hate pool.", "使你拥有仇恨槽。", "_t")
+t("Allows you to have a paradox pool.", "使你拥有紊乱值槽。", "_t")
+-- Talents whose info function returns a bare literal; the superload wraps the
+-- result in _t (engine/i18nhelper.lua replaceFormat).
+-- tome-orcs data/talents/misc/npcs.lua ACHIEVEMENT_MIND_CONTROLLED_YETI
+t("Yeti SMASH!", "雪人，砸！", "_t")
+-- data/talents/celestial/guardian.lua unlock checkers (hidden talents)
+t("Move along, nothing to see", "这里没什么可看的。", "_t")
+-- data/timed_effects/physical.lua STUN_LENGTHEN long_desc (developer placeholder)
+t("This should not be shown, oops.", "（此效果不显示说明。）", "_t")
+-- data/talents/psionic/solipsism.lua Clarity appends this sentence after the
+-- formatted text; hooks/load.lua swaps it for the translation.
+t(" Exceptional focus on this talent can suppress your solipsism threshold.", "专精此技能可以压低你的唯我临界点。", "_t")
+-- use_simple.name literal (data/zones/infinite-dungeon/objects.lua elixirs),
+-- translated by the Entity:loadList hook in hooks/load.lua.
+t("quaff the elixir", "饮下药剂", "_t")
