@@ -14,6 +14,85 @@ return {
 		},
 		jewelry = { ring = "戒指", amulet = "护身符" },
 	},
+	-- Material prefixes keyed by ToME 1.7.6 base object short_name.
+	-- Values follow zh_hans.lua conventions with no character duplication against base_names.
+	material_names = {
+		-- metal (weapons, shields, heavy/massive armor, helms, gauntlets, heavy boots)
+		iron = "铁",
+		steel = "钢",
+		["d.steel"] = "矮人钢",
+		stralite = "蓝锆石",
+		voratun = "沃瑞钽",
+		-- jewelry (steel/stralite/voratun shared with metal above)
+		copper = "铜",
+		gold = "金",
+		-- wood / bone (longbows, staves)
+		elm = "榆木",
+		ash = "白蜡",
+		yew = "紫杉",
+		["e.wood"] = "精灵木",
+		dragonbone = "龙骨",
+		-- cloth (robes, cloaks, wizard hats)
+		linen = "亚麻",
+		woollen = "呢绒",
+		cashmere = "羊绒",
+		silk = "丝绸",
+		["e.silk"] = "精灵丝绸",
+		-- leather (light armor, slings, belts, gloves, leather boots, leather caps/hats)
+		rough = "粗制皮",
+		cured = "鞣制皮",
+		hardened = "硬化皮",
+		reinforced = "强化皮",
+		drakeskin = "龙皮",
+		-- mindstars
+		mossy = "青苔",
+		vined = "藤蔓",
+		thorny = "荆棘",
+		pulsing = "脉动",
+		living = "生命",
+	},
+	-- Fallback mapping by (type, subtype, material_level) used ONLY when obj.short_name is missing.
+	-- Shared subtypes (hands/feet/head) branch on obj.metallic; non-metallic head is omitted
+	-- because wizard hats (cloth) and leather caps/hats (leather) cannot be distinguished safely.
+	material_fallbacks = {
+		weapon = {
+			longsword = { [1] = "iron", [2] = "steel", [3] = "d.steel", [4] = "stralite", [5] = "voratun" },
+			greatsword = { [1] = "iron", [2] = "steel", [3] = "d.steel", [4] = "stralite", [5] = "voratun" },
+			dagger = { [1] = "iron", [2] = "steel", [3] = "d.steel", [4] = "stralite", [5] = "voratun" },
+			waraxe = { [1] = "iron", [2] = "steel", [3] = "d.steel", [4] = "stralite", [5] = "voratun" },
+			battleaxe = { [1] = "iron", [2] = "steel", [3] = "d.steel", [4] = "stralite", [5] = "voratun" },
+			mace = { [1] = "iron", [2] = "steel", [3] = "d.steel", [4] = "stralite", [5] = "voratun" },
+			greatmaul = { [1] = "iron", [2] = "steel", [3] = "d.steel", [4] = "stralite", [5] = "voratun" },
+			longbow = { [1] = "elm", [2] = "ash", [3] = "yew", [4] = "e.wood", [5] = "dragonbone" },
+			staff = { [1] = "elm", [2] = "ash", [3] = "yew", [4] = "e.wood", [5] = "dragonbone" },
+			sling = { [1] = "rough", [2] = "cured", [3] = "hardened", [4] = "reinforced", [5] = "drakeskin" },
+			mindstar = { [1] = "mossy", [2] = "vined", [3] = "thorny", [4] = "pulsing", [5] = "living" },
+		},
+		armor = {
+			shield = { [1] = "iron", [2] = "steel", [3] = "d.steel", [4] = "stralite", [5] = "voratun" },
+			heavy = { [1] = "iron", [2] = "steel", [3] = "d.steel", [4] = "stralite", [5] = "voratun" },
+			massive = { [1] = "iron", [2] = "steel", [3] = "d.steel", [4] = "stralite", [5] = "voratun" },
+			cloth = { [1] = "linen", [2] = "woollen", [3] = "cashmere", [4] = "silk", [5] = "e.silk" },
+			cloak = { [1] = "linen", [3] = "cashmere", [5] = "e.silk" },
+			light = { [1] = "rough", [2] = "cured", [3] = "hardened", [4] = "reinforced", [5] = "drakeskin" },
+			belt = { [1] = "rough", [3] = "hardened", [5] = "drakeskin" },
+			hands = {
+				metal = { [1] = "iron", [2] = "d.steel", [4] = "voratun" },
+				leather = { [1] = "rough", [2] = "hardened", [4] = "drakeskin" },
+			},
+			feet = {
+				metal = { [1] = "iron", [3] = "d.steel", [5] = "voratun" },
+				leather = { [1] = "rough", [3] = "hardened", [5] = "drakeskin" },
+			},
+			head = {
+				metal = { [1] = "iron", [3] = "d.steel", [5] = "voratun" },
+			},
+		},
+		jewelry = {
+			ring = { [1] = "copper", [2] = "steel", [3] = "gold", [4] = "stralite", [5] = "voratun" },
+			amulet = { [1] = "copper", [2] = "steel", [3] = "gold", [4] = "stralite", [5] = "voratun" },
+		},
+	},
 	families = {
 		weapon = {
 			longsword = "blade", greatsword = "blade", dagger = "blade",

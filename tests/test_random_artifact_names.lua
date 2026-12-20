@@ -672,6 +672,376 @@ for _, p in ipairs(pool_names) do
 	end
 end
 
+-- 14. Material prefix display, fallback, old-save V1/V2 auto-prefixing, idempotency, and graceful degradation
+reset_ledger(nil)
+-- 14a. All 27 short_names across metal, wood/bone, leather, cloth, jewelry, mindstar (T1-T5)
+local material_cases = {
+	-- metal weapon/armor
+	{ type = "weapon", subtype = "longsword", short_name = "iron", material_level = 1, expect = "铁长剑" },
+	{ type = "weapon", subtype = "longsword", short_name = "steel", material_level = 2, expect = "钢长剑" },
+	{ type = "weapon", subtype = "longsword", short_name = "d.steel", material_level = 3, expect = "矮人钢长剑" },
+	{ type = "weapon", subtype = "longsword", short_name = "stralite", material_level = 4, expect = "蓝锆石长剑" },
+	{ type = "weapon", subtype = "longsword", short_name = "voratun", material_level = 5, expect = "沃瑞钽长剑" },
+	{ type = "armor", subtype = "massive", short_name = "stralite", material_level = 4, expect = "蓝锆石板甲" },
+	{ type = "armor", subtype = "heavy", short_name = "d.steel", material_level = 3, expect = "矮人钢重甲" },
+	{ type = "armor", subtype = "shield", short_name = "voratun", material_level = 5, expect = "沃瑞钽盾牌" },
+	-- wood / bone
+	{ type = "weapon", subtype = "longbow", short_name = "elm", material_level = 1, expect = "榆木长弓" },
+	{ type = "weapon", subtype = "longbow", short_name = "ash", material_level = 2, expect = "白蜡长弓" },
+	{ type = "weapon", subtype = "longbow", short_name = "yew", material_level = 3, expect = "紫杉长弓" },
+	{ type = "weapon", subtype = "longbow", short_name = "e.wood", material_level = 4, expect = "精灵木长弓" },
+	{ type = "weapon", subtype = "staff", short_name = "dragonbone", material_level = 5, expect = "龙骨法杖" },
+	-- cloth
+	{ type = "armor", subtype = "cloth", short_name = "linen", material_level = 1, expect = "亚麻长袍" },
+	{ type = "armor", subtype = "cloth", short_name = "woollen", material_level = 2, expect = "呢绒长袍" },
+	{ type = "armor", subtype = "cloth", short_name = "cashmere", material_level = 3, expect = "羊绒长袍" },
+	{ type = "armor", subtype = "cloth", short_name = "silk", material_level = 4, expect = "丝绸长袍" },
+	{ type = "armor", subtype = "cloth", short_name = "e.silk", material_level = 5, expect = "精灵丝绸长袍" },
+	{ type = "armor", subtype = "cloak", short_name = "e.silk", material_level = 5, expect = "精灵丝绸斗篷" },
+	-- leather
+	{ type = "armor", subtype = "light", short_name = "rough", material_level = 1, expect = "粗制皮轻甲" },
+	{ type = "armor", subtype = "light", short_name = "cured", material_level = 2, expect = "鞣制皮轻甲" },
+	{ type = "armor", subtype = "light", short_name = "hardened", material_level = 3, expect = "硬化皮轻甲" },
+	{ type = "armor", subtype = "light", short_name = "reinforced", material_level = 4, expect = "强化皮轻甲" },
+	{ type = "armor", subtype = "light", short_name = "drakeskin", material_level = 5, expect = "龙皮轻甲" },
+	{ type = "weapon", subtype = "sling", short_name = "drakeskin", material_level = 5, expect = "龙皮投石索" },
+	{ type = "armor", subtype = "belt", short_name = "hardened", material_level = 3, expect = "硬化皮腰带" },
+	-- jewelry
+	{ type = "jewelry", subtype = "ring", short_name = "copper", material_level = 1, expect = "铜戒指" },
+	{ type = "jewelry", subtype = "ring", short_name = "steel", material_level = 2, expect = "钢戒指" },
+	{ type = "jewelry", subtype = "ring", short_name = "gold", material_level = 3, expect = "金戒指" },
+	{ type = "jewelry", subtype = "amulet", short_name = "stralite", material_level = 4, expect = "蓝锆石护身符" },
+	{ type = "jewelry", subtype = "amulet", short_name = "voratun", material_level = 5, expect = "沃瑞钽护身符" },
+	-- mindstars
+	{ type = "weapon", subtype = "mindstar", short_name = "mossy", material_level = 1, expect = "青苔灵晶" },
+	{ type = "weapon", subtype = "mindstar", short_name = "vined", material_level = 2, expect = "藤蔓灵晶" },
+	{ type = "weapon", subtype = "mindstar", short_name = "thorny", material_level = 3, expect = "荆棘灵晶" },
+	{ type = "weapon", subtype = "mindstar", short_name = "pulsing", material_level = 4, expect = "脉动灵晶" },
+	{ type = "weapon", subtype = "mindstar", short_name = "living", material_level = 5, expect = "生命灵晶" },
+	-- shared subtypes (hands / feet / head)
+	{ type = "armor", subtype = "hands", short_name = "d.steel", material_level = 2, metallic = true, expect = "矮人钢手套" },
+	{ type = "armor", subtype = "hands", short_name = "hardened", material_level = 2, expect = "硬化皮手套" },
+	{ type = "armor", subtype = "feet", short_name = "voratun", material_level = 5, metallic = true, expect = "沃瑞钽靴子" },
+	{ type = "armor", subtype = "feet", short_name = "drakeskin", material_level = 5, expect = "龙皮靴子" },
+	{ type = "armor", subtype = "head", short_name = "iron", material_level = 1, metallic = true, expect = "铁头饰" },
+	{ type = "armor", subtype = "head", short_name = "cashmere", material_level = 3, expect = "羊绒头饰" },
+	{ type = "armor", subtype = "head", short_name = "drakeskin", material_level = 5, expect = "龙皮头饰" },
+	-- case/whitespace normalization on explicit short_name
+	{ type = "weapon", subtype = "longsword", short_name = "  Voratun ", material_level = 1, expect = "沃瑞钽长剑" },
+	-- fallback by (type, subtype, material_level) when short_name is missing
+	{ type = "weapon", subtype = "staff", material_level = 5, expect = "龙骨法杖" },
+	{ type = "armor", subtype = "cloth", material_level = 5, expect = "精灵丝绸长袍" },
+	{ type = "armor", subtype = "massive", material_level = 4, expect = "蓝锆石板甲" },
+	{ type = "jewelry", subtype = "ring", material_level = 3, expect = "金戒指" },
+	{ type = "weapon", subtype = "mindstar", material_level = 4, expect = "脉动灵晶" },
+	{ type = "armor", subtype = "hands", material_level = 4, metallic = true, expect = "沃瑞钽手套" },
+	{ type = "armor", subtype = "hands", material_level = 4, expect = "龙皮手套" },
+	{ type = "armor", subtype = "feet", material_level = 3, metallic = true, expect = "矮人钢靴子" },
+	{ type = "armor", subtype = "feet", material_level = 3, expect = "硬化皮靴子" },
+	{ type = "armor", subtype = "head", material_level = 5, metallic = true, expect = "沃瑞钽头饰" },
+	-- graceful degradation: ambiguous non-metallic head without short_name, unknown short_name, missing/invalid material_level
+	{ type = "armor", subtype = "head", material_level = 3, expect = "头饰" },
+	{ type = "weapon", subtype = "longsword", short_name = "mythril", material_level = 5, expect = "长剑" },
+	{ type = "weapon", subtype = "longsword", material_level = 99, expect = "长剑" },
+	{ type = "weapon", subtype = "longsword", material_level = "5", expect = "长剑" },
+	{ type = "weapon", subtype = "longsword", expect = "长剑" },
+}
+local seen_material_keys = {}
+for i, case in ipairs(material_cases) do
+	if type(case.short_name) == "string" then
+		local key = case.short_name:match("^%s*(.-)%s*$"):lower()
+		if rules.material_names[key] then
+			seen_material_keys[key] = true
+		end
+	end
+	local item = state:generateRandart(artifact{
+		type = case.type,
+		subtype = case.subtype,
+		short_name = case.short_name,
+		material_level = case.material_level,
+		metallic = case.metallic,
+		unique = "MatCase_" .. tostring(i),
+		define_as = "RANDART_MAT_" .. tostring(i),
+	})
+	local base_label = rules.base_names[case.type][case.subtype]
+	local title = assert(item.__chn_randart_name.text:match("「(.-)」"))
+	local disp = item:getName{ no_add_name = true, no_count = true }
+	assert(disp == case.expect .. "「" .. title .. "」", string.format("case #%d got %s, expected %s", i, disp, case.expect .. "「" .. title .. "」"))
+	-- Verify ledger and meta.text remain unprefixed canonical form
+	assert(item.__chn_randart_name.text == base_label .. "「" .. title .. "」")
+	assert(state.__chn_randart_ledger.used[item.__chn_randart_name.text] == true)
+	-- Verify strict idempotency on repeated getName() and nested decorate()
+	assert(item:getName{ no_add_name = true, no_count = true } == disp)
+	assert(names.decorate(item, {}, disp) == disp)
+end
+
+-- 14b. Ensure every key in rules.material_names is exercised and produces no adjacent duplicate char with its base_names
+local total_mat_keys = 0
+for key, mat_zh in pairs(rules.material_names) do
+	total_mat_keys = total_mat_keys + 1
+	assert(seen_material_keys[key], "material_names key not exercised in 14a: " .. tostring(key))
+	assert(type(mat_zh) == "string" and #mat_zh > 0, "invalid material_names value for " .. tostring(key))
+end
+assert(total_mat_keys == 27, "expected 27 material_names keys, got " .. tostring(total_mat_keys))
+
+local function split_utf8(str)
+	local out, i = {}, 1
+	while i <= #str do
+		local b = str:byte(i)
+		local clen = b >= 240 and 4 or b >= 224 and 3 or b >= 192 and 2 or 1
+		out[#out + 1] = str:sub(i, i + clen - 1)
+		i = i + clen
+	end
+	return out
+end
+
+local function check_no_adj_dup(mat_zh, base_zh, ctx)
+	local chars = split_utf8(mat_zh .. base_zh)
+	for i = 2, #chars do
+		assert(chars[i] ~= chars[i - 1], string.format("adjacent duplicate char '%s' in %s (%s)", chars[i], mat_zh .. base_zh, ctx))
+	end
+end
+
+local valid_pair_checks = 0
+for typ, subs in pairs(rules.base_names) do
+	for sub, base in pairs(subs) do
+		local fb = rules.material_fallbacks[typ] and rules.material_fallbacks[typ][sub]
+		assert(type(fb) == "table", "missing material_fallbacks for " .. typ .. "/" .. sub)
+		if fb.metal or fb.leather then
+			for branch, tbl in pairs(fb) do
+				for _, mkey in pairs(tbl) do
+					local mat_zh = assert(rules.material_names[mkey], "unknown fallback material key " .. tostring(mkey))
+					check_no_adj_dup(mat_zh, base, typ .. "/" .. sub .. ":" .. branch .. ":" .. mkey)
+					valid_pair_checks = valid_pair_checks + 1
+				end
+			end
+		else
+			for _, mkey in pairs(fb) do
+				local mat_zh = assert(rules.material_names[mkey], "unknown fallback material key " .. tostring(mkey))
+				check_no_adj_dup(mat_zh, base, typ .. "/" .. sub .. ":" .. mkey)
+				valid_pair_checks = valid_pair_checks + 1
+			end
+		end
+	end
+end
+assert(valid_pair_checks > 0, "expected valid material+base pair checks")
+
+-- 14c. Old save V1 object auto-prefixes material on display without changing original title or meta.text
+local old_v1_mat = artifact{
+	type = "weapon",
+	subtype = "longsword",
+	short_name = "voratun",
+	material_level = 5,
+	wielder = { inc_damage = { [damage_types.FIRE] = 30 } },
+}
+old_v1_mat.__chn_randart_name = {
+	version = 1,
+	text = "长剑「旅人的信物」",
+	original = old_v1_mat.name,
+	unique = old_v1_mat.unique,
+	define_as = old_v1_mat.define_as,
+}
+assert(old_v1_mat:getName{ no_add_name = true, no_count = true } == "沃瑞钽长剑「旅人的信物」")
+assert(old_v1_mat:getName{ no_add_name = true, no_count = true } == "沃瑞钽长剑「旅人的信物」")
+assert(old_v1_mat.__chn_randart_name.text == "长剑「旅人的信物」")
+
+-- 14d. Old save V2 issued object auto-prefixes material on display without mutating meta.text or ledger.used
+reset_ledger({ version = 2, count = 1, used = { ["长剑「古旧之锋芒」"] = true } })
+local old_v2_mat = artifact{
+	type = "weapon",
+	subtype = "longsword",
+	short_name = "stralite",
+	material_level = 4,
+	add_name = " (#COMBAT#)",
+	qty = 2,
+	been_reshaped = "重塑",
+}
+old_v2_mat.__chn_randart_name = {
+	version = 2,
+	issued = true,
+	text = "长剑「古旧之锋芒」",
+	pool = "neutral",
+	family = "blade",
+	original = old_v2_mat.name,
+	unique = old_v2_mat.unique,
+	define_as = old_v2_mat.define_as,
+}
+assert(old_v2_mat:getName{ do_color = true } == "#FFD700#2 !重塑蓝锆石长剑「古旧之锋芒」（数值）#LAST#")
+assert(old_v2_mat:getName{ no_add_name = true, no_count = true } == "蓝锆石长剑「古旧之锋芒」")
+assert(old_v2_mat.__chn_randart_name.text == "长剑「古旧之锋芒」")
+assert(state.__chn_randart_ledger.count == 1 and state.__chn_randart_ledger.used["长剑「古旧之锋芒」"] == true)
+assert(old_v2_mat:getName{ raw_name = true } == old_v2_mat.name)
+assert(old_v2_mat:getName{ trans_only = true } == "倒霉的铁剑")
+old_v2_mat.identified = false
+assert(old_v2_mat:getName{ no_count = true } == "未鉴定长剑")
+old_v2_mat.identified = true
+config.settings.locale = "en_US"
+assert(old_v2_mat:getName{ no_add_name = true, no_count = true } == "倒霉的铁剑")
+config.settings.locale = "zh_hans"
+config.settings.chn_mod = { randart_names = false }
+assert(old_v2_mat:getName{ no_add_name = true, no_count = true } == "倒霉的铁剑")
+config.settings.chn_mod = nil
+assert(old_v2_mat:getName{ no_add_name = true, no_count = true } == "蓝锆石长剑「古旧之锋芒」")
+
+-- 14e. Hypothetical already-prefixed meta.text must never double-prefix
+local pre_prefixed = artifact{
+	type = "weapon",
+	subtype = "longsword",
+	short_name = "voratun",
+	material_level = 5,
+}
+pre_prefixed.__chn_randart_name = {
+	version = 1,
+	text = "沃瑞钽长剑「旅人的信物」",
+	original = pre_prefixed.name,
+	unique = pre_prefixed.unique,
+	define_as = pre_prefixed.define_as,
+}
+assert(pre_prefixed:getName{ no_add_name = true, no_count = true } == "沃瑞钽长剑「旅人的信物」")
+
+-- 15. Cults DLC mutated randarts (mutation-specialist, mutation-plagueshell, mutation-voidweapon)
+--     where CultsDLC.lua renames obj.name to "枯萎之子 <Name>" / "<Name> of the Blightspawn" after generateRandart().
+local cults_cases = {
+	{
+		ego = "mutation-voidweapon",
+		type = "weapon",
+		subtype = "longsword",
+		short_name = "voratun",
+		material_level = 5,
+		post_name = "枯萎之子 Voidbane",
+		expect = "沃瑞钽长剑「枯萎之子·Voidbane」",
+		version = 2,
+		issued = false,
+	},
+	{
+		ego = "mutation-plagueshell",
+		type = "armor",
+		subtype = "massive",
+		short_name = "stralite",
+		material_level = 4,
+		post_name = "枯萎之子 Gloomward",
+		expect = "蓝锆石板甲「枯萎之子·Gloomward」",
+		version = 2,
+		issued = true,
+	},
+	{
+		ego = "mutation-specialist",
+		type = "armor",
+		subtype = "cloth",
+		short_name = "e.silk",
+		material_level = 5,
+		post_name = "枯萎之子 Night's kiss",
+		expect = "精灵丝绸长袍「枯萎之子·Night's kiss」",
+		version = 1,
+	},
+	{
+		-- English-generated Blightspawn artifact loaded under zh_hans
+		ego = "mutation-voidweapon",
+		type = "weapon",
+		subtype = "staff",
+		short_name = "dragonbone",
+		material_level = 5,
+		post_name = "Ashrend of the Blightspawn",
+		expect = "龙骨法杖「枯萎之子·Ashrend」",
+		version = 2,
+		issued = true,
+	},
+	{
+		-- Missing/unknown material on Cults mutation still preserves DLC epithet without material prefix
+		ego = "mutation-specialist",
+		type = "weapon",
+		subtype = "longsword",
+		short_name = "mythril",
+		material_level = 5,
+		post_name = "枯萎之子 Duskbite",
+		expect = "长剑「枯萎之子·Duskbite」",
+		version = 2,
+		issued = false,
+	},
+}
+
+for i, cc in ipairs(cults_cases) do
+	reset_ledger(nil)
+	local item = state:generateRandart(artifact{
+		name = "Pre-mutation sword",
+		type = cc.type,
+		subtype = cc.subtype,
+		short_name = cc.short_name,
+		material_level = cc.material_level,
+		unique = "CultsUnique_" .. tostring(i),
+		define_as = "CULTS_RANDART_" .. tostring(i),
+	})
+	if cc.version == 1 then
+		item.__chn_randart_name = {
+			version = 1,
+			text = rules.base_names[cc.type][cc.subtype] .. "「旅人的信物」",
+			original = "Pre-mutation sword",
+			unique = item.unique,
+			define_as = item.define_as,
+		}
+	else
+		item.__chn_randart_name.issued = cc.issued
+	end
+	local orig_meta_text = item.__chn_randart_name.text
+	-- Simulate Zone:applyEgo + CultsDLC.lua post-rename
+	item.ego_list = { { { name = cc.ego, fake_ego = true }, "object", true } }
+	item.name = cc.post_name
+
+	local disp = item:getName{ no_add_name = true, no_count = true }
+	assert(disp == cc.expect, string.format("cults case #%d got %s, expected %s", i, disp, cc.expect))
+	-- Idempotency on repeated getName() and nested decorate()
+	assert(item:getName{ no_add_name = true, no_count = true } == cc.expect)
+	assert(names.decorate(item, {}, disp) == cc.expect)
+	-- meta.text and ledger must stay uncorrupted
+	assert(item.__chn_randart_name.text == orig_meta_text)
+	assert(state.__chn_randart_ledger == nil or state.__chn_randart_ledger.count == 0)
+	-- Toggle off randart_names reverts to original DLC name
+	config.settings.chn_mod = { randart_names = false }
+	assert(item:getName{ no_add_name = true, no_count = true } == cc.post_name)
+	config.settings.chn_mod = nil
+	-- en_US / raw_name / trans_only / unidentified keep original behavior
+	config.settings.locale = "en_US"
+	assert(item:getName{ no_add_name = true, no_count = true } == cc.post_name)
+	config.settings.locale = "zh_hans"
+	assert(item:getName{ raw_name = true } == cc.post_name)
+	assert(item:getName{ trans_only = true } == cc.post_name)
+	item.identified = false
+	assert(item:getName{ no_count = true } == "未鉴定长剑")
+	item.identified = true
+	assert(item:getName{ no_add_name = true, no_count = true } == cc.expect)
+end
+
+-- 15b. Player rename / non-Cults name change / fake non-fake_ego MUST still be rejected by meta.original == obj.name
+reset_ledger(nil)
+local renamed_non_cults = state:generateRandart(artifact{
+	short_name = "voratun",
+	material_level = 5,
+	unique = "RenamedNonCults",
+	define_as = "RENAMED_NON_CULTS",
+})
+renamed_non_cults.name = "枯萎之子 PlayerRenamed"
+assert(renamed_non_cults:getName{ no_add_name = true, no_count = true } == "枯萎之子 PlayerRenamed")
+
+local renamed_cults_custom = state:generateRandart(artifact{
+	short_name = "voratun",
+	material_level = 5,
+	unique = "RenamedCultsCustom",
+	define_as = "RENAMED_CULTS_CUSTOM",
+})
+renamed_cults_custom.ego_list = { { { name = "mutation-voidweapon", fake_ego = true }, "object", true } }
+renamed_cults_custom.name = "玩家自命名神剑"
+assert(renamed_cults_custom:getName{ no_add_name = true, no_count = true } == "玩家自命名神剑")
+
+local non_fake_ego = state:generateRandart(artifact{
+	short_name = "voratun",
+	material_level = 5,
+	unique = "NonFakeEgo",
+	define_as = "NON_FAKE_EGO",
+})
+non_fake_ego.ego_list = { { { name = "mutation-voidweapon", fake_ego = false }, "object", true } }
+non_fake_ego.name = "枯萎之子 FakeCheck"
+assert(non_fake_ego:getName{ no_add_name = true, no_count = true } == "枯萎之子 FakeCheck")
+
 print(string.format(
 	"random artifact naming V2 tests passed (cohorts=%d, base_pools=%d, min_raw=%d, min_norm=%d, min_core=%d [%s], %s)",
 	total_cohorts, base_pool_combinations, min_raw, min_norm, min_core, tostring(min_cohort), dict_status

@@ -588,6 +588,22 @@ do
 	local dec_on2 = ArtNames.decorate(art2, nil, rendered_orig2, state)
 	check(dec_on2 ~= rendered_orig2 and dec_on2:find("长剑「", 1, true) ~= nil, "randart generated while disabled displays Chinese name once enabled: " .. tostring(dec_on2))
 	check(art2.__chn_randart_name.issued == true and state.__chn_randart_ledger.count == ledger_count_before + 1, "randart committed to ledger upon first enabled decorate")
+
+	-- 6c. Material-prefixed randart toggles cleanly between prefixed Chinese name and original stock string
+	local art3 = make_randart("Voratun Blade", "Voratun Blade", "RANDART_VORATUN_3")
+	art3.short_name = "voratun"
+	art3.material_level = 5
+	ArtNames.annotate(art3, package.loaded["engine.DamageType"], state)
+	local rendered_orig3 = "Voratun Blade (40-55 能量)"
+	local dec_on3 = ArtNames.decorate(art3, nil, rendered_orig3, state)
+	local expected_title3 = assert(art3.__chn_randart_name.text:match("「(.-)」"))
+	local expected_disp3 = "沃瑞钽长剑「" .. expected_title3 .. "」 (40-55 能量)"
+	check(dec_on3 == expected_disp3, "material-prefixed randart decorated when enabled: " .. tostring(dec_on3))
+	check(ArtNames.decorate(art3, nil, dec_on3, state) == dec_on3, "material-prefixed randart decorate is idempotent")
+	ChnOptions.set_randart_enabled(false, _G.game)
+	check(ArtNames.decorate(art3, nil, rendered_orig3, state) == rendered_orig3, "material-prefixed randart reverts to original when disabled")
+	ChnOptions.set_randart_enabled(true, _G.game)
+	check(ArtNames.decorate(art3, nil, rendered_orig3, state) == expected_disp3, "material-prefixed randart restores identical prefixed name when re-enabled")
 end
 
 print("ALL test_chn_options TESTS PASSED")

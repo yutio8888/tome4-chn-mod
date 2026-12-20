@@ -98,6 +98,100 @@ local function base_and_family(obj)
 	return base, family
 end
 
+function M.material_name(obj)
+	if type(obj) ~= "table" then
+		return nil
+	end
+	local mat_map = type(rules.material_names) == "table" and rules.material_names or nil
+	if not mat_map then
+		return nil
+	end
+	local sn = obj.short_name
+	local key = nil
+	if type(sn) == "string" then
+		local trimmed = sn:match("^%s*(.-)%s*$")
+		if trimmed ~= "" then
+			-- Explicit short_name is authoritative; never mislabel an unknown mod material via material_level.
+			local mat = mat_map[trimmed:lower()]
+			return plain_label(mat) and mat or nil
+		end
+	end
+	local ml = obj.material_level
+	if type(ml) ~= "number" then
+		return nil
+	end
+	local fb_by_type = type(rules.material_fallbacks) == "table" and rules.material_fallbacks[obj.type]
+	local fb = fb_by_type and fb_by_type[obj.subtype]
+	if type(fb) ~= "table" then
+		return nil
+	end
+	if fb.metal or fb.leather then
+		if obj.metallic == true then
+			key = fb.metal and fb.metal[ml] or nil
+		elseif obj.metallic == nil or obj.metallic == false then
+			key = fb.leather and fb.leather[ml] or nil
+		else
+			return nil
+		end
+	else
+		key = fb[ml]
+	end
+	local mat = key and mat_map[key] or nil
+	return plain_label(mat) and mat or nil
+end
+
+local CULTS_MUTATION_EGOS = {
+	["mutation-specialist"] = true,
+	["mutation-plagueshell"] = true,
+	["mutation-voidweapon"] = true,
+}
+
+local function cults_mutation_title(obj)
+	if type(obj) ~= "table" or type(obj.name) ~= "string" or type(obj.ego_list) ~= "table" then
+		return nil
+	end
+	local matched_ego = false
+	for i = 1, #obj.ego_list do
+		local entry = obj.ego_list[i]
+		local ego = type(entry) == "table" and entry[1] or nil
+		if type(ego) == "table" and ego.fake_ego == true and CULTS_MUTATION_EGOS[ego.name] then
+			matched_ego = true
+			break
+		end
+	end
+	if not matched_ego then
+		return nil
+	end
+	local blight_name = obj.name:match("^枯萎之子 (.+)$") or obj.name:match("^(.+) of the Blightspawn$")
+	if type(blight_name) ~= "string" then
+		return nil
+	end
+	blight_name = blight_name:match("^%s*(.-)%s*$")
+	if not plain_label(blight_name) then
+		return nil
+	end
+	return "枯萎之子·" .. blight_name
+end
+
+local function format_display_text(text, obj, base)
+	if not plain_label(base) or not plain_label(text) then
+		return text
+	end
+	local material = M.material_name(obj)
+	if not material then
+		return text
+	end
+	local prefixed_head = material .. base .. "「"
+	if text:sub(1, #prefixed_head) == prefixed_head then
+		return text
+	end
+	local base_head = base .. "「"
+	if text:sub(1, #base_head) == base_head then
+		return material .. text
+	end
+	return text
+end
+
 local function hash31(key)
 	-- Small integer arithmetic, exact under the Lua 5.1 number model.
 	local h = 0
@@ -337,8 +431,15 @@ function M.decorate(obj, opts, rendered, state)
 		or type(obj.isIdentified) ~= "function" or not obj:isIdentified() then return rendered end
 	local meta = rawget(obj, "__chn_randart_name")
 	if type(meta) ~= "table" or (meta.version ~= 1 and meta.version ~= 2)
-		or meta.original ~= obj.name or meta.unique ~= obj.unique
+		or meta.unique ~= obj.unique
 		or meta.define_as ~= obj.define_as or not plain_label(obj.name) then return rendered end
+
+	local is_name_match = (meta.original == obj.name)
+	local mutation_title = nil
+	if not is_name_match then
+		mutation_title = cults_mutation_title(obj)
+		if not mutation_title then return rendered end
+	end
 
 	local original = type(_G._t) == "function" and _G._t(obj.name, "entity name") or obj.name
 	if not plain_label(original) then return rendered end
@@ -347,6 +448,11 @@ function M.decorate(obj, opts, rendered, state)
 	if not first or rendered:find(original, first + 1, true) then return rendered end
 
 	local base, family = base_and_family(obj)
+	if mutation_title then
+		if not base then return rendered end
+		local display_text = format_display_text(base .. "「" .. mutation_title .. "」", obj, base)
+		return rendered:sub(1, first - 1) .. display_text .. rendered:sub(last + 1)
+	end
 	if meta.version == 2 then
 		if not base or not family then return rendered end
 		local st = active_state(state)
@@ -381,7 +487,7 @@ function M.decorate(obj, opts, rendered, state)
 		if not plain_label(meta.text) then return rendered end
 	end
 
-	return rendered:sub(1, first - 1) .. meta.text .. rendered:sub(last + 1)
+	return rendered:sub(1, first - 1) .. format_display_text(meta.text, obj, base) .. rendered:sub(last + 1)
 end
 
 return M
