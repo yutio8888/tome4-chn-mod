@@ -1,6 +1,13 @@
 -- Full test suite for ToME4 Random Rare / Epic Boss Chinese Naming V1 (§7 T01–T19 & §6.5 E01–E32).
 -- Run from addon root with LuaJIT or Lua 5.1.
 
+-- TENGINE4_DIR selects the Git repository. Without its history, point TOME_BASELINE_DIR
+-- at an extracted 1.7.6 game/modules/tome directory containing data/ and class/.
+local function run_tests(tome_dir)
+
+local tome_data = os.getenv("TOME_DATA_DIR") or tome_dir .. "/data"
+local tome_zh = os.getenv("TOME_ZH_HANS_LUA") or tome_data .. "/locales/zh_hans.lua"
+
 local real_dofile = dofile
 local cached_modules = {}
 dofile = function(path)
@@ -285,7 +292,14 @@ local function build_fast_sub_matcher(sub_list_a, sub_list_b)
 	end
 end
 
-local live_collision = GenTokens.build_collision_tables(rules)
+-- Keep the source validation cases on the same snapshot as the collision audit.
+local function collect_sources(opts)
+	opts = opts or {}
+	opts.tome_data_dir = opts.tome_data_dir or tome_data
+	opts.tome_zh = tome_zh
+	return GenTokens.collect_sources(opts)
+end
+local live_collision = GenTokens.build_collision_tables(rules, collect_sources())
 
 do
 	assert(type(rules.banned_substrings) == "table" and #rules.banned_substrings == 204, "banned_substrings must have 204 entries")
@@ -475,7 +489,8 @@ do
 	assert(counts.S1 + counts.S3 >= 3000, "S1 + S3 must be >= 3000")
 	assert(counts.S6 >= 200, "S6 unique entity zh names must be >= 200")
 	assert(counts.S6_core_defs > 0 and counts.S6_dlc_defs > 0, "S6 must find definitions in both core and DLCs")
-	assert(#rules.fixed_name_tokens == 105 and #live_collision.fixed_name_tokens == 105, "expected 105 fixed_name_tokens")
+	assert(#rules.fixed_name_tokens == 105 and #live_collision.fixed_name_tokens == 105,
+		string.format("expected 105 fixed_name_tokens, got %d baked and %d computed", #rules.fixed_name_tokens, #live_collision.fixed_name_tokens))
 	local baked_ex_count, live_ex_count = 0, 0
 	for _ in pairs(rules.excluded_exact) do baked_ex_count = baked_ex_count + 1 end
 	for _ in pairs(live_collision.excluded_exact) do live_ex_count = live_ex_count + 1 end
@@ -488,14 +503,14 @@ do
 
 	-- Negative tests for B4 source validation:
 	-- 1) Missing core tome_data_dir must fail
-	local ok_missing_core = pcall(GenTokens.collect_sources, { tome_data_dir = "/nonexistent_tome_data_dir_12345" })
+	local ok_missing_core = pcall(collect_sources, { tome_data_dir = "/nonexistent_tome_data_dir_12345" })
 	assert(not ok_missing_core, "collect_sources must fail when tome_data_dir does not exist")
 	-- 2) Missing DLC root must fail
-	local ok_missing_dlc = pcall(GenTokens.collect_sources, { dlc_root = "/nonexistent_dlc_root_12345" })
+	local ok_missing_dlc = pcall(collect_sources, { dlc_root = "/nonexistent_dlc_root_12345" })
 	assert(not ok_missing_dlc, "collect_sources must fail when dlc_root does not exist")
 	-- 3) Duplicate DLC locale files must fail
 	local cults_zh = (os.getenv("DLC_ROOT") or "/workspace/tome4-dlcs") .. "/cults/tome-cults/data/locales/zh_hans.lua"
-	local ok_dup_dlc = pcall(GenTokens.collect_sources, { dlc_paths = { cults_zh, cults_zh, cults_zh } })
+	local ok_dup_dlc = pcall(collect_sources, { dlc_paths = { cults_zh, cults_zh, cults_zh } })
 	assert(not ok_dup_dlc, "collect_sources must fail when duplicate DLC locale files are provided")
 	-- 4) Lexical S6 parser must ignore comments, nested tables, non-literal unique, and unided_name
 	local synthetic_lua = [=[
@@ -529,27 +544,26 @@ do
 		"S6 lexical extractor failed synthetic boundary check: got " .. table.concat(extracted_syn, ","))
 
 	-- B4 negative check 3: physical directory aliasing (tome_data_dir and dlc_root pointing to same physical directory via "/.")
-	local real_tome_data = os.getenv("TOME_DATA_DIR") or "/workspace/t-engine4/game/modules/tome/data"
 	local real_dlc_root = os.getenv("DLC_ROOT") or "/workspace/tome4-dlcs"
 	local dlc_a = real_dlc_root .. "/ashes-urhrok/tome-ashes-urhrok/data/locales/zh_hans.lua"
 	local dlc_c = real_dlc_root .. "/cults/tome-cults/data/locales/zh_hans.lua"
 	local dlc_o = real_dlc_root .. "/orcs/tome-orcs/data/locales/zh_hans.lua"
-	local ok_alias = pcall(GenTokens.collect_sources, {
-		tome_data_dir = real_tome_data,
-		dlc_root = real_tome_data .. "/.",
+	local ok_alias = pcall(collect_sources, {
+		tome_data_dir = tome_data,
+		dlc_root = tome_data .. "/.",
 		dlc_paths = { dlc_a, dlc_c, dlc_o },
 	})
 	assert(not ok_alias, "B4: collect_sources must fail when tome_data_dir and dlc_root resolve to the same physical directory")
 
 	-- B4 negative check 4: missing DLC locale replaced by an unrelated locale file
-	local ok_fake_dlc = pcall(GenTokens.collect_sources, {
+	local ok_fake_dlc = pcall(collect_sources, {
 		dlc_paths = { dlc_a, dlc_c, os.getenv("ADDON_ZH_HANS_LUA") or "data/locales/zh_hans.lua" },
 	})
 	assert(not ok_fake_dlc, "B4: collect_sources must fail when a required DLC locale (Orcs) is replaced by another file")
 
 	-- B4 negative check 5: non-zh_hans locale file (e.g. official ko_KR.lua) must be rejected with zh_hans locale error
 	local dlc_o_kr = real_dlc_root .. "/orcs/tome-orcs/data/locales/ko_KR.lua"
-	local ok_kr, err_kr = pcall(GenTokens.collect_sources, {
+	local ok_kr, err_kr = pcall(collect_sources, {
 		dlc_paths = { dlc_a, dlc_c, dlc_o_kr },
 	})
 	assert(not ok_kr and tostring(err_kr):find('must declare locale "zh_hans"', 1, true),
@@ -557,15 +571,14 @@ do
 
 	-- B4 negative check 6: forged empty Orcs section header prepended to another zh_hans locale must be rejected
 	local forged_locale_path = os.tmpname()
-	local core_zh_path = os.getenv("TOME_ZH_HANS_LUA") or "/workspace/t-engine4/game/modules/tome/data/locales/zh_hans.lua"
-	local cf = assert(io.open(core_zh_path, "rb"))
+	local cf = assert(io.open(tome_zh, "rb"))
 	local core_zh_bytes = cf:read("*a")
 	cf:close()
 	local ff = assert(io.open(forged_locale_path, "wb"))
 	ff:write('section "tome-orcs/data/general/npcs/orc.lua"\n')
 	ff:write(core_zh_bytes)
 	ff:close()
-	local ok_forged, err_forged = pcall(GenTokens.collect_sources, {
+	local ok_forged, err_forged = pcall(collect_sources, {
 		dlc_paths = { dlc_a, dlc_c, forged_locale_path },
 	})
 	os.remove(forged_locale_path)
@@ -580,6 +593,7 @@ do
 	for _, tok in ipairs(live_collision.fixed_name_tokens) do
 		assert(baked_tokens_set[tok], "live fixed_name_token missing from baked data/chn_randboss_names.lua: " .. tok)
 	end
+	print(string.format("       T05 verified %d fixed_name_tokens against baked data", #live_collision.fixed_name_tokens))
 	for ex in pairs(live_collision.excluded_exact) do
 		assert(rules.excluded_exact[ex] == true, "live excluded_exact entry missing from baked data/chn_randboss_names.lua: " .. ex)
 	end
@@ -813,7 +827,7 @@ local colors = { VIOLET = "VIOLET" }
 local Actor = {}
 Actor.__index = Actor
 do
-	local actor_lua_path = os.getenv("TOME_ACTOR_LUA") or "/workspace/t-engine4/game/modules/tome/class/Actor.lua"
+	local actor_lua_path = os.getenv("TOME_ACTOR_LUA") or tome_dir .. "/class/Actor.lua"
 	local f = assert(io.open(actor_lua_path, "rb"), "missing TOME_ACTOR_LUA: " .. tostring(actor_lua_path))
 	local src = f:read("*a")
 	f:close()
@@ -856,7 +870,7 @@ end
 -- Extract real createRandomBoss and createRandomBossNew from TOME_GAMESTATE_LUA (T06, T17)
 local raw_createRandomBoss, raw_createRandomBossNew
 do
-	local gs_lua_path = os.getenv("TOME_GAMESTATE_LUA") or "/workspace/t-engine4/game/modules/tome/class/GameState.lua"
+	local gs_lua_path = os.getenv("TOME_GAMESTATE_LUA") or tome_dir .. "/class/GameState.lua"
 	local f = assert(io.open(gs_lua_path, "rb"), "missing TOME_GAMESTATE_LUA: " .. tostring(gs_lua_path))
 	local src = f:read("*a")
 	f:close()
@@ -927,7 +941,7 @@ do
 	-- Load all real #rng# templates from the actual locale sources (S1, S2, S3, S4)
 	local dlc_root = os.getenv("DLC_ROOT") or "/workspace/tome4-dlcs"
 	local locale_paths = {
-		os.getenv("TOME_ZH_HANS_LUA") or "/workspace/t-engine4/game/modules/tome/data/locales/zh_hans.lua",
+		tome_zh,
 		dlc_root .. "/ashes-urhrok/tome-ashes-urhrok/data/locales/zh_hans.lua",
 		dlc_root .. "/cults/tome-cults/data/locales/zh_hans.lua",
 		dlc_root .. "/orcs/tome-orcs/data/locales/zh_hans.lua",
@@ -2703,7 +2717,6 @@ do
 		return entities
 	end
 
-	local tome_data = os.getenv("TOME_DATA_DIR") or "/workspace/t-engine4/game/modules/tome/data"
 	local dlc_root = os.getenv("DLC_ROOT") or "/workspace/tome4-dlcs"
 	local scan_specs = {
 		{ tag = "core", dir = tome_data .. "/general/npcs" },
@@ -2987,3 +3000,30 @@ print(string.format(
 	"ALL 23 RANDOM BOSS NAMING V1.1 TESTS PASSED (cohorts=30, min_rare_core=%d [%s], min_sur_core=%d [%s], min_epic_lb=%d [%s])",
 	min_rare_core, min_rare_cohort.key, min_sur_core, min_sur_culture, min_epic_lb, min_epic_cohort
 ))
+
+end
+
+local baseline_dir = os.getenv("TOME_BASELINE_DIR")
+if baseline_dir then
+	print("ToME baseline: " .. baseline_dir)
+	return run_tests(baseline_dir)
+end
+
+-- S6 and T21 walk entire directory trees. Export all their Lua files together
+-- with the locale and the two classes, without touching the engine checkout.
+local repo = os.getenv("TENGINE4_DIR") or "/workspace/t-engine4"
+local revision = "624a67329fe2ad440c5b344785a9c73fcf22ae63"
+local tmp = assert(io.popen("mktemp -d /tmp/tome-randboss.XXXXXXXX", "r"))
+local dir = assert(tmp:read("*l"), "cannot create temporary ToME baseline directory")
+tmp:close()
+local ok, err = xpcall(function()
+	local export = string.format(
+		"git -C '%s' archive %s:game/modules/tome -- 'data/*.lua' class/Actor.lua class/GameState.lua | tar -xf - -C %q",
+		repo:gsub("'", "'\\''"), revision, dir)
+	assert(os.execute(export) == 0, "Cannot export " .. revision .. " from " .. repo ..
+		". Set TENGINE4_DIR to a repo with this commit or TOME_BASELINE_DIR to an extracted 1.7.6 game/modules/tome.")
+	print("ToME baseline: " .. revision)
+	run_tests(dir)
+end, debug.traceback)
+os.execute(string.format("rm -rf -- %q", dir))
+if not ok then error(err, 0) end
