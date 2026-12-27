@@ -494,7 +494,7 @@ do
 	local baked_ex_count, live_ex_count = 0, 0
 	for _ in pairs(rules.excluded_exact) do baked_ex_count = baked_ex_count + 1 end
 	for _ in pairs(live_collision.excluded_exact) do live_ex_count = live_ex_count + 1 end
-	assert(baked_ex_count == 874 and live_ex_count == 815, string.format("expected 874 baked and 815 live excluded_exact entries, got %d and %d", baked_ex_count, live_ex_count))
+	assert(baked_ex_count == 876 and live_ex_count == 817, string.format("expected 876 baked and 817 live excluded_exact entries, got %d and %d", baked_ex_count, live_ex_count))
 
 	-- B4 verification: all-context translations included, unided_name excluded, missing/duplicate sources rejected
 	assert(D["炎华月"] and D["霜华月"] and D["灭族之举"], "S6 must include all translation contexts from S1-S4")

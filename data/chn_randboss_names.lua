@@ -522,5 +522,8 @@ return {
 		["米诺陶扰心者"] = true,
 		["翻腾的瓦莎"] = true,
 		["黏滑的夏克斯"] = true,
+		-- V0.3.23 fixed-name exclusions from the refreshed locale
+		["写给威斯曼的信（4）"] = true,
+		["写给罗尔夫的信（3）"] = true,
 	},
 }
