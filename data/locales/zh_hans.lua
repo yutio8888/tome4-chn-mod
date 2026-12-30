@@ -4294,6 +4294,7 @@ t("replaced by a time clone (and no one ever knew the difference)", "被一个�
 t("grandfathered", "被祖父悖论抹去", "_t")
 t("time dilated", "因时间膨胀", "_t")
 t("blinding ink", "致盲墨汁", "damage type")
+t("flameshock", "火焰冲击", "damage type")
 t("ice storm", "冰雪风暴", "damage type")
 t("glacial vapour", "寒霜冰雾", "damage type")
 t("Frozen!", "冻结！", "_t")
@@ -4662,7 +4663,8 @@ t("An elven mage, dressed in crackling blue robes, and smelling of ozone.", "一
 t("elven cultist", "精灵邪教徒", "entity name")
 t("An elven cultist, dressed in sickening green robes.", "一位精灵邪教徒，身着令人作呕的绿色长袍。", "_t")
 t("An elven blood mage, dressing in dark, bloodied robes.", "一位精灵血法师，身着血迹斑斑的深色长袍。", "_t")
-t("An elven corruptor, drawn to these blighted lands.", "一位精灵堕落者，受这片枯萎之地吸引而来。", "_t")
+t("elven corruptor", "精灵腐化者", "entity name")
+t("An elven corruptor, drawn to these blighted lands.", "一位精灵腐化者，被这片枯萎之地所吸引。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/general/npcs/faeros.lua"
@@ -5794,7 +5796,7 @@ section "mod-tome/data/general/objects/lore/fun.lua"
 
 t("A poem written by a... troll?", "一首……巨魔写的诗？", "_t")
 t("A poem written by a... Necromancer?", "一首……死灵法师写的诗？", "_t")
-t("rogues do it from behind", "盗贼从背后下手", "entity name")
+t("rogues do it from behind", "盗贼从背后来", "entity name")
 t("A poem written for a rogue?", "写给盗贼的一首诗？", "_t")
 t("How to become a powerful Necromancer!", "如何成为强大的死灵法师！", "_t")
 t("\"Dust to Dust\", an undead hunter's guide, by Aslabor Borys", "“尘归尘”，亡灵猎手指南，作者：阿斯拉伯·波利斯", "entity name")
@@ -6602,6 +6604,15 @@ The charges decay at a rate of 1 per turn. Max 10 charges.]], [[受到闪电伤�
 充能每回合衰减 1 点，最多 10 点充能。]], "_t")
 
 ------------------------------------------------
+section "mod-tome/data/general/stores/basic.lua"
+
+t("axe smith", "制斧铁匠铺", "entity name")
+t("mace smith", "制锤铁匠铺", "entity name")
+t("staff carver", "法杖雕刻者", "entity name")
+t("shady library", "幽暗图书馆", "entity name")
+t("gladiator's wares", "角斗士商店", "entity name")
+
+------------------------------------------------
 section "mod-tome/data/general/traps/alarm.lua"
 
 t("@Target@ triggers an alarm!", "@Target@触发了警报！", "_t")
@@ -6985,7 +6996,7 @@ The military are annoying me to no end. I told them to find me more test subject
 
 军方真是把我烦透了。我让他们立即给我找来更多试验品，他们却用附近有敌方巡逻队这种借口推脱。他们以为我会在乎这种琐事吗？！现在我又听见他们在走廊里练习战斗。他们甚至像蠢孩子一样哼哼哈哈，故意发出战斗时的吼叫声。他们难道不知道这座设施有多重要吗？他们难道不明白，这有多打扰我这位天才——
 ]], "_t")
-t("order for director Hompalan", "给主管红帕兰的命令", "_t")
+t("order for director Hompalan", "致红帕兰主管的命令", "_t")
 t([[#{italic}#To: Research Director Hompalan - #{bold}#TOP PRIORITY#{normal}#
 
 Thanks to one of our scouting parties catching a Conclave lieutenant's squad off-guard, we have found directions to a noteworthy laboratory hidden underground, in what's newly Nargol territory.  Unfortunately, the long-legs scuttled the entrances before we could arrive, and it'd take us years to dig ourselves in, even if we could afford recalling our geomancers from the front lines to work on it - which we can't.  
@@ -8809,7 +8820,7 @@ And lo, 'tis little mystery why halflings do look upon humans and say "The Big F
 可女人们却看着男人们，直斥他们愚蠢：“半身人的脚怎么可能象征幸运？瞧他们那双难看的大脚，根本穿不了工艺精湛、用料华美的鞋履。尤其倒霉的是，他们个头矮小，明明最需要一双像样的高跟鞋……”
 
 所以，半身人为何会看着人类说“这些大个子真蠢”，也就不难理解了。]], "_t")
-t("Rogues do it from behind", "盗贼总爱从背后来", "_t")
+t("Rogues do it from behind", "盗贼从背后来", "_t")
 t([[An archer from the northern lands
 Claimed of his great renown
 With peerless skill and countless trials
@@ -9136,7 +9147,8 @@ Forgive me, Eyal.]], [[今晨我早早醒来，看见挚爱正在改动我们共
 ------------------------------------------------
 section "mod-tome/data/lore/infinite-dungeon.lua"
 
-t("clue (ruined dungeon)", "线索（地城废墟）", "_t")
+t("ruined dungeon", "废弃地城", "newLore category")
+t("clue (ruined dungeon)", "线索（废弃地城）", "_t")
 t([[There is an inscription here:
 #{italic}#The river flows in its bed of stone...#{normal}#]], [[这里有一段铭文：
 #{italic}#河水流淌于石床之上……#{normal}#]], "_t")
@@ -9163,7 +9175,7 @@ t([[There is an inscription here:
 Upon this blighted land!#{normal}#]], [[这里有一段铭文：
 #{italic}#……释放黑暗意念，
 笼罩这片枯萎之地！#{normal}#]], "_t")
-t("infinite dungeon (ruined dungeon)", "无尽地下城（地城废墟）", "_t")
+t("infinite dungeon (ruined dungeon)", "无尽地下城（废弃地城）", "_t")
 t([[There is an inscription here:
 The deceptive god Ralkur fled before the wrath of the godslayer Branzir and his dark blade Madrath. But though he fled to the depths of the dungeon he came to an end. Seeing himself cornered he used his power to delve deeper into the ground, laying traps and summoning enemies to confound his enemy. But Branzir would not be lost. He pursued his prey ever on, hunting him ever deeper. And Ralkur fled further, and faster, delving to fathoms beyond knowledge, with the godslayer always behind him, hunting relentlessly.
 
@@ -10791,6 +10803,7 @@ Aye, and Gerlyk did walk abroad that night, into Darkness beyond, and has ne'er 
 因为这便是平衡之日，此时黑暗涌起得最为深沉，一切生灵皆身处险境。
 是啊，盖里克确曾说道：“今夜切莫有人外出，免得黑暗抓住他，将他永远带走。”
 是啊，盖里克却在那夜外出了，步入了彼方的黑暗之中，从此再未现身。]], "_t")
+t("ancient elven ruins", "远古精灵遗迹", "newLore category")
 t([[Death is nearing. I can feel her chilling breath down the back of my neck. So many of us firstborn have passed on already. I cannot allow it... I will not let myself rot into dirt like the others. I am the mightiest of the Shaloren - I have a right to life!
 ]], [[死亡正在逼近。我能感到她冰冷的气息拂过我的后颈。我们这些首生者中已有许多人逝去。我不能容忍……我不会让自己像其他人一样化为尘土。我是最强大的永恒精灵——我有权活下去！
 ]], "_t")
@@ -12077,7 +12090,6 @@ Your dearest love]], [[我最亲爱的，
 ------------------------------------------------
 section "mod-tome/data/lore/sandworm.lua"
 
-t("song of the sands", "沙之歌", "_t")
 t([[I have stared in the mouths of crimson wyrms
 And felt the claws of drakes so sleek
 But through deserts dry and sandy storms
@@ -15082,7 +15094,7 @@ Mastering a new tool places it (and its special effects, as appropriate) on cool
 掌握一件新工具会使该工具（及其相应的特殊效果）进入冷却。]], "tformat")
 t("#Source# strikes #target# with hidden blades!", "#Source#用隐匿刀锋击中了#target#！", "logCombat")
 t("Melee criticals trigger an extra unarmed attack, inflicting %d%% damage. 4 turn cooldown.", "物理暴击时触发一次额外的徒手攻击，造成 %d%% 伤害，4 回合冷却。", "tformat")
-t("not prepared", "未装备", "_t")
+t("not prepared", "未准备", "_t")
 t([[You conceal spring loaded blades within your equipment. On scoring a critical strike, you follow up with your blades for %d%% damage (as an unarmed attack).
 This talent has a cooldown.
 #YELLOW#Prepared with: %s#LAST#]], [[你将刀片隐藏在装备中，当你造成暴击时，刀片自动弹出，造成 %d%% 徒手武器伤害。
@@ -25588,7 +25600,10 @@ t("#Target#'s brain isn't quite working right!", "#Target#的头脑不太灵光�
 t("#Target# regains their concentration.", "#Target#恢复了专注。", "_t")
 t("Huge cut that bleeds, doing %0.2f physical damage per turn.", "巨大的伤口不断流血，每回合造成 %0.2f 物理伤害。", "tformat")
 t("Huge cut that bleeds, doing %0.2f physical damage per turn and decreasing all heals received by %d%%.", "巨大的伤口不断流血，每回合造成 %0.2f 物理伤害，并使受到的治疗效果降低 %d%%。", "tformat")
+t("Spydric Poison", "蜘蛛毒素", "_t")
 t("The target is poisoned, taking %0.2f nature damage per turn and unable to move (but can otherwise act freely).", "目标中毒，每回合受到 %0.2f 自然伤害，且无法移动（但其他行动不受影响）。", "tformat")
+t("+Spydric Poison", "+蜘蛛毒素", "_t")
+t("-Spydric Poison", "-蜘蛛毒素", "_t")
 t("The target is poisoned, taking %0.2f nature damage per turn and decreasing all heals received by %d%%.", "目标中毒，每回合受到 %0.2f 自然伤害，受到的所有治疗效果降低 %d%%。", "tformat")
 t("The target is poisoned and sick, doing %0.2f nature damage per turn. Each time it tries to use a talent there is %d%% chance of failure.", "目标中毒且患病，每回合受到 %0.2f 自然伤害，每次使用技能时有 %d%% 概率失败。", "tformat")
 t("Numbing Poison", "麻木毒素", "_t")
@@ -26311,6 +26326,7 @@ t("and fed to the hatchlings", "并将其喂给幼龙们分食", "_t")
 section "mod-tome/data/zones/grushnak-pride/grids.lua"
 
 t("entrance to a slimy pit", "黏液坑入口", "entity name")
+t("training dummy", "训练假人", "entity name")
 
 ------------------------------------------------
 section "mod-tome/data/zones/grushnak-pride/npcs.lua"
@@ -26522,6 +26538,7 @@ Carefully weaving magic around it to keep it beating.]], [[当你挥出最后一
 ------------------------------------------------
 section "mod-tome/data/zones/last-hope-graveyard/objects.lua"
 
+t("creased letter", "皱巴巴的信", "entity name")
 t("bloody heart", "血淋淋的心脏", "_t")
 t("The living heart of the necromancer Celia, carved out of her chest and preserved with magic.", "死灵法师赛利亚仍在跳动的心脏，从她胸膛中挖出，并以魔法加以保存。", "_t")
 t("extract a tiny part of Celia's soul", "抽取赛利亚的一小缕灵魂", "_t")
@@ -26551,7 +26568,7 @@ t("#GREEN#You put the heart on the altar. The heart shrivels and shakes, vibrati
 ------------------------------------------------
 section "mod-tome/data/zones/mark-spellblaze/objects.lua"
 
-t("draft letter", "草稿信", "entity name")
+t("draft letter", "信件草稿", "entity name")
 t("The heart of the Sandworm Queen, ripped from her dead body and corrupted in the mark of the spellblaze altar. You could ... consume it, should you feel mad enough.", "从沙虫女皇尸体上割下的心脏，被魔法大爆炸之痕的祭坛所腐化。如果你够疯的话，你大可以……吃掉它。", "_t")
 t("#00FFFF#You consume the heart and feel the corruption fill you!", "#00FFFF#你吃下了心脏，感到腐化的力量充盈全身！", "logPlayer")
 t("#00FF00#You gain an affinity for blight. You can now learn new Vile Life talents (press p).", "#00FF00#你获得了对枯萎之力的亲和，现在可以学习新的邪恶生命技能（按 P 键）。", "logPlayer")
@@ -26743,6 +26760,7 @@ t("and hung from the rafters", "并将其挂在了椽子上", "_t")
 section "mod-tome/data/zones/rhaloren-camp/objects.lua"
 
 t("A letter.", "一封信。", "_t")
+t("a carefully preserved letter", "珍藏的信件", "entity name")
 
 ------------------------------------------------
 section "mod-tome/data/zones/ring-of-blood/npcs.lua"
@@ -26855,6 +26873,11 @@ t("A formation of purple crystal. It seems strangely aware.", "一团紫色结�
 t("and vaporised into nothingness", "并将其蒸发成虚无", "_t")
 t("I heard that some old crystals are nearly alive now in the scintillating caves.", "我听说闪光洞穴里的一些古老水晶几乎活了过来。", "_t")
 t("A formation of purple crystal, but where the others could only be described as polyhedral, this construct seems to strangely resemble... you, if you were much, much larger.", "一团紫色结晶。其他结晶只能用多面体来形容，而这个构造体却奇异地像……你，只不过要大上许多许多。", "_t")
+
+------------------------------------------------
+section "mod-tome/data/zones/scintillating-caves/objects.lua"
+
+t("exploration log", "探索日志", "entity name")
 
 ------------------------------------------------
 section "mod-tome/data/zones/scintillating-caves/zone.lua"
@@ -27096,6 +27119,7 @@ section "mod-tome/data/zones/thieves-tunnels/npcs.lua"
 t("Assassin Lord", "刺客领主", "entity name")
 t("#DARK_GREY#The assassin lord throws a smoke bomb and disappears!", "#DARK_GREY#刺客领主扔下了一个烟雾弹，消失了！", "logPlayer")
 t("As the assassin dies the magical veil protecting the stairs out vanishes.", "刺客死后，笼罩出口楼梯的魔法封印消失了。", "logSeen")
+t("Lost Merchant", "迷路的商人", "entity name")
 
 ------------------------------------------------
 section "mod-tome/data/zones/town-angolwen/npcs.lua"
@@ -29329,7 +29353,7 @@ t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving a nast
 t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving a nasty effect upon you.", "#CRIMSON#恶魔空间的力量触及了%s，然后消褪了，在你身上留下了一个负面效果。", "logPlayer")
 t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving a strange effect upon you.", "#CRIMSON#恶魔空间的力量触及了%s，然后消褪了，在你身上留下了一个奇怪的效果。", "logPlayer")
 t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving a strange item behind.", "#CRIMSON#恶魔空间的力量触及了%s，然后消褪了，留下一个奇怪的物品。", "logSeen")
-t("fire haven", "火焰避难所", "_t")
+t("fire haven", "火焰庇护", "_t")
 t("Rogroth, Eater of Souls", "罗格洛斯，灵魂吞噬者", "_t")
 t("a champion of Urh'Rok", "乌鲁洛克的一名精英卫兵", "_t")
 t("the Corrupted Daelach", "堕落达莱奇", "_t")
@@ -35188,7 +35212,7 @@ t("fiery vapour", "火焰蒸汽", "damage type")
 t("repairing", "修复", "damage type")
 t("mind drone", "精神无人机", "damage type")
 t("20% chance of physical repulsion", "20% 几率物理排斥", "damage type")
-t("temporal ripples", "时空波纹", "damage type")
+t("temporal ripples", "时空涟漪", "damage type")
 t("curse of amakthel", "阿马克泰尔的诅咒", "damage type")
 t("psionic searing", "灵能焦灼", "damage type")
 t("resource shock", "资源冲击", "damage type")
@@ -35720,7 +35744,7 @@ t("On hitting with a mindstar, deal physical damage equal to your steampower in 
 t("Spider's Fangs", "蜘蛛毒牙", "entity name")
 t("pouch of envenomed shots", "一袋有毒的弹丸", "_t")
 t("A dedicated technician seems to have built pockets of spider venom into these rounds. It's not clear how happy the spiders were about this.", "看来有位执着的技师在这些子弹里嵌入了蜘蛛毒囊。至于蜘蛛们乐不乐意，就不得而知了。", "_t")
-t("(cooling down: %d turns)", "（冷却时间：%d 回合）", "tformat")
+t("(cooling down: %d turns)", "（冷却中：%d 回合）", "tformat")
 t("Ready to trigger!", "可以触发！", "_t")
 t("bursts into an cloud of spydric poison, pinning those inside (with a 10 turn cooldown)", "爆发出一团蜘蛛毒云，定身其中的目标（10 回合冷却）", "_t")
 t("Scattermind", "破碎意志", "entity name")
@@ -36006,7 +36030,7 @@ t("mechanical core", "机械核", "entity name")
 t("The core unit of the Automated Defense System.", "自动防御系统的核心元件。", "_t")
 t("primal core", "原始之核", "entity name")
 t("The core wood of a great tree.", "巨树的心材。", "_t")
-t("kaltor's shop", "卡托尔商店", "newLore category")
+t("kaltor's shop", "卡托尔的商店", "newLore category")
 t([[INTRODUCING!
 
 The most powerful, most fearsome, most awesome weapon ever conceived by giants, men, nature, or anything before us:
@@ -36323,7 +36347,7 @@ t("Too many of them.  Couldn't pull more Atmos back in, wasn't safe, couldn't te
 t("What have we done...  why didn't I stop it?", "我们到底做了什么……为什么我没有阻止它？", "_t")
 t("nothing living should have that many", "任何活物都不该长着那么多……", "_t")
 t("so that's what it looks like.  what THEY look like.  now I see why so many depictions were destroyed", "原来这就是它的样子。这就是它们的样子。我现在终于明白，为什么那么多描绘它们的图像都被毁掉了。", "_t")
-t("internment camp", "兽人拘留营", "newLore category")
+t("internment camp", "拘留营", "newLore category")
 t("internment camp correspondence (1)", "拘留营信件（1）", "_t")
 t([[#{italic}#To: Guard Captain Galsamae
 From: Administrator Quellop#{normal}#

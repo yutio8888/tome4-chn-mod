@@ -525,5 +525,7 @@ return {
 		-- V0.3.23 fixed-name exclusions from the refreshed locale
 		["写给威斯曼的信（4）"] = true,
 		["写给罗尔夫的信（3）"] = true,
+		-- V0.3.24 fixed-name exclusions from the refreshed locale
+		["皱巴巴的信"] = true,
 	},
 }
