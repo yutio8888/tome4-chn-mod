@@ -13,6 +13,16 @@ local chn_options = dofile("/hooks/chn-mod/chn_options.lua")
 talent_description_diff.install()
 chn_options.install()
 
+-- The engine shares "her" with his_her, where the possessive is correct.
+if string.him_her and not string.__chn_him_her then
+    local him_her = string.him_her
+    function string.him_her(actor)
+        if dynamic_desc_fixes.is_zh() and actor and actor.female then return _t"she" end
+        return him_her(actor)
+    end
+    string.__chn_him_her = true
+end
+
 local _popup = engine.ui.Dialog.listPopup
 function engine.ui.Dialog:listPopup(title, text, list, ...)
     title = _t(title) or title

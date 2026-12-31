@@ -27,8 +27,21 @@ local _M = loadPrevious(...)
 if not rawget(_M, "__chn_doEmote") then
     _M.__chn_doEmote = true
     local _doEmote = _M.doEmote
+    -- checkAngered substitutes "her" directly, bypassing string.him_her.
+    local guard_emotes = {"Catch @himher@!", "Remove @himher@!", "Destroy @himher@!"}
     function _M:doEmote(text, ...)
-        if type(text) == "string" then text = _t(text) end
+        if type(text) == "string" then
+            text = _t(text)
+            if config and config.settings and config.settings.locale == "zh_hans" and text:find(_t"her", 1, true) then
+                for _, key in ipairs(guard_emotes) do
+                    local template = _t(key)
+                    if text == template:gsub("@himher@", _t"her") then
+                        text = template:gsub("@himher@", _t"she")
+                        break
+                    end
+                end
+            end
+        end
         return _doEmote(self, text, ...)
     end
 end
